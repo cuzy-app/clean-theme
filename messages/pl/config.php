@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Resetowanie powiodło się!',
     'Secondary background color used for tabs, etc.' => 'Dodatkowy kolor tła używany w zakładkach itp.',
     'Secondary text color for some icons, buttons, etc.' => 'Dodatkowy kolor tekstu dla niektórych ikon, przycisków itp.',
+    'Single-row top bar' => 'Górny pasek w jednym wierszu',
+    'Soft highlight background with primary color text for active items' => 'Delikatne wyróżnione tło z tekstem w kolorze podstawowym dla aktywnych elementów',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Miękki kolor podświetlenia tła informacyjnego (np. aktywna kategoria Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Kolor miękkiego tekstu 2 dla innych informacji pobocznych, takich jak linki do wpisów na ścianie (polubienie/komentarz), bloki pomocy w formularzach itp.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Miękki kolor tekstu 3 dla symboli zastępczych, podsumowania widoku siatki itp.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Musisz zezwolić HumHub na pobranie czcionek Google Fonts w pliku konfiguracyjnym: {seeDocumentationLink}',
     'documentation' => 'dokumentacja',
     'see documentation' => 'zobacz dokumentację',
-    'Soft highlight background with primary color text for active items' => 'Delikatne wyróżnione tło z tekstem w kolorze podstawowym dla aktywnych elementów',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, nawigacja i menu konta w jednym pasku. Jeśli nie jest zaznaczone, na komputerach i tabletach używany jest standardowy dwuwierszowy górny pasek HumHub; telefony i aplikacja mobilna zachowują jednowierszowy górny pasek i dolne menu.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

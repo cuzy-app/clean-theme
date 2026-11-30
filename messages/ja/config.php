@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'リセットに成功しました!',
     'Secondary background color used for tabs, etc.' => 'タブなどに使用される二次背景色。',
     'Secondary text color for some icons, buttons, etc.' => '一部のアイコン、ボタンなどの二次テキスト色。',
+    'Single-row top bar' => '1行のトップバー',
+    'Soft highlight background with primary color text for active items' => 'アクティブなアイテムに、控えめなハイライト背景と原色のテキスト',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => '情報を伝える背景のソフトハイライトカラー（例：Wiki アクティブ カテゴリ）',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'ウォールのエントリ リンク (いいね/コメント)、フォーム内のヘルプ ブロックなどのその他のサイド情報用のソフト テキスト カラー 2。',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'プレースホルダー、グリッド ビューの概要などに使用するソフト テキスト カラー 3。',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => '設定ファイルでHumHubにGoogle Fontsのダウンロードを許可する必要があります: {seeDocumentationLink}',
     'documentation' => 'ドキュメンテーション',
     'see documentation' => 'ドキュメントを参照',
-    'Soft highlight background with primary color text for active items' => 'アクティブなアイテムに、控えめなハイライト背景と原色のテキスト',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'ロゴ、ナビゲーション、アカウントメニューを1つのバーに表示します。チェックしない場合、パソコンとタブレットではHumHub標準の2行のトップバーが使用され、スマートフォンとモバイルアプリでは1行のトップバーとボトムメニューが維持されます。',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

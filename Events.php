@@ -30,11 +30,11 @@ class Events
         $view = $event->sender;
 
         $module = static::getModuleIfThemeActive();
-        if (!$module) {
+        if (!$module?->configuration->isTopBarSingleRowRendered()) {
             return;
         }
 
-        // Unregister the core TopNavigationAsset to prevent conflicts with the Clean Theme
+        // Unregister the core TopNavigationAsset to prevent conflicts with the Clean Theme single-row top bar
         unset($view->assetBundles[TopNavigationAsset::class]);
     }
 
@@ -60,11 +60,15 @@ class Events
 
         // Register the Clean Theme Assets instead
         CleanThemeAsset::register($view);
-        CleanThemeTopNavigationAsset::register($view);
-        $view->registerJsConfig('cleanTheme.topNavigation', [
-            'hideTopMenuOnScrollDown' => $module?->configuration->hideTopMenuOnScrollDown ?? false,
-            'hideBottomMenuOnScrollDown' => $module?->configuration->hideBottomMenuOnScrollDown ?? false,
-        ]);
+
+        // The two-row top bar is the HumHub core one, handled by the core TopNavigationAsset
+        if ($module->configuration->isTopBarSingleRowRendered()) {
+            CleanThemeTopNavigationAsset::register($view);
+            $view->registerJsConfig('cleanTheme.topNavigation', [
+                'hideTopMenuOnScrollDown' => $module->configuration->hideTopMenuOnScrollDown,
+                'hideBottomMenuOnScrollDown' => $module->configuration->hideBottomMenuOnScrollDown,
+            ]);
+        }
     }
 
     /**

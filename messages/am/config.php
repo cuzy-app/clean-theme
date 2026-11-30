@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'ዳግም ማስጀመር ተሳክቷል!',
     'Secondary background color used for tabs, etc.' => 'ሁለተኛ የበስተጀርባ ቀለም ለትሮች ጥቅም ላይ ይውላል, ወዘተ.',
     'Secondary text color for some icons, buttons, etc.' => 'ሁለተኛ ደረጃ የጽሑፍ ቀለም ለአንዳንድ አዶዎች፣ አዝራሮች፣ ወዘተ.',
+    'Single-row top bar' => 'ባለ አንድ ረድፍ የላይኛው አሞሌ',
+    'Soft highlight background with primary color text for active items' => 'ለንቁ ንጥሎች ለስላሳ የማድመቂያ ዳራ ከዋና ቀለም ጽሑፍ ጋር',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'ለስላሳ የድምቀት ቀለም ለመረጃ ሰጭ ዳራ (ለምሳሌ የዊኪ ንቁ ምድብ)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'ለስላሳ የጽሁፍ ቀለም 2 ለሌላ የጎን መረጃ እንደ ግድግዳ መግቢያ ማያያዣዎች (መውደድ/አስተያየት)፣ በቅጾች ውስጥ እገዛ ማገድ፣ ወዘተ.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'ለስላሳ የጽሑፍ ቀለም 3 ለቦታ ያዥ፣ የፍርግርግ እይታ ማጠቃለያ፣ ወዘተ',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'ጉግል ፎንቶችን በማዋቀር ፋይሉ ውስጥ እንዲያወርድ HumHub መፍቀድ አለብህ {seeDocumentationLink}',
     'documentation' => 'ሰነዶች',
     'see documentation' => 'ሰነዶችን ይመልከቱ',
-    'Soft highlight background with primary color text for active items' => 'ለንቁ ንጥሎች ለስላሳ የማድመቂያ ዳራ ከዋና ቀለም ጽሑፍ ጋር',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'አርማ፣ ዳሰሳ እና የመለያ ምናሌ በአንድ አሞሌ ውስጥ። ምልክት ካልተደረገበት፣ የHumHub መደበኛ ባለ ሁለት ረድፍ የላይኛው አሞሌ በኮምፒውተሮች እና በታብሌቶች ላይ ጥቅም ላይ ይውላል፤ ስልኮች እና የሞባይል መተግበሪያው ባለ አንድ ረድፍ የላይኛውን አሞሌ እና የታችኛውን ምናሌ ይይዛሉ።',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

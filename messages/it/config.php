@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Ripristino riuscito!',
     'Secondary background color used for tabs, etc.' => 'Colore di sfondo secondario utilizzato per le schede, ecc.',
     'Secondary text color for some icons, buttons, etc.' => 'Colore del testo secondario per alcune icone, pulsanti, ecc.',
+    'Single-row top bar' => 'Barra superiore su una riga',
+    'Soft highlight background with primary color text for active items' => 'Sfondo evidenziato tenue con testo nel colore primario per gli elementi attivi',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Colore di evidenziazione morbido per sfondi informativi (ad es. Categoria attiva Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Colore testo soft 2 per altre informazioni secondarie come i link delle voci della bacheca (mi piace/commento), blocchi di aiuto nei moduli, ecc.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Colore del testo soft 3 per segnaposto, riepilogo della vista griglia, ecc.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Devi autorizzare HumHub a scaricare Google Fonts nel file di configurazione: {seeDocumentationLink}',
     'documentation' => 'documentazione',
     'see documentation' => 'vedi documentazione',
-    'Soft highlight background with primary color text for active items' => 'Sfondo evidenziato tenue con testo nel colore primario per gli elementi attivi',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigazione e menu dell\'account in un\'unica barra. Se non selezionata, su computer e tablet viene usata la barra superiore standard di HumHub su due righe; i telefoni e l\'app mobile mantengono la barra superiore su una riga e il menu inferiore.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

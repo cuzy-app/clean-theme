@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Reset succesvol!',
     'Secondary background color used for tabs, etc.' => 'Secundaire achtergrondkleur gebruikt voor tabbladen, enz.',
     'Secondary text color for some icons, buttons, etc.' => 'Secundaire tekstkleur voor sommige pictogrammen, knoppen, enz.',
+    'Single-row top bar' => 'Bovenbalk op één rij',
+    'Soft highlight background with primary color text for active items' => 'Zachte gemarkeerde achtergrond met tekst in de primaire kleur voor actieve items',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Zachte markeringskleur voor informatieve achtergronden (bijv. Wiki actieve categorie)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Zachte tekstkleur 2 voor overige zij-informatie, zoals links bij berichten (vind ik leuk/reageren), helpblokken in formulieren, enz.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Zachte tekstkleur 3 voor tijdelijke aanduidingen, samenvatting in rasterweergave, enz.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'U moet HumHub toestemming geven om Google Fonts te downloaden in het configuratiebestand: {seeDocumentationLink}',
     'documentation' => 'documentatie',
     'see documentation' => 'zie documentatie',
-    'Soft highlight background with primary color text for active items' => 'Zachte gemarkeerde achtergrond met tekst in de primaire kleur voor actieve items',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigatie en accountmenu in één balk. Indien niet aangevinkt, wordt op computers en tablets de standaard bovenbalk van HumHub met twee rijen gebruikt; telefoons en de mobiele app behouden de bovenbalk op één rij en het ondermenu.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

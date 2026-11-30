@@ -1,6 +1,10 @@
 Changelog
 =========
 
+2.7.0 (Unreleased)
+------------------
+- Enh: New "Single-row top bar" option (Top menu), checked by default. If unchecked, the standard two-row top bar of HumHub, with the HumHub core look, is used on computers and tablets, with the top menu colors of the configuration (the top bar height, button font size and navigation alignment options are then hidden); phones and the mobile app keep the single-row top bar and the bottom menu (the top bar is chosen from the device, so a resized window keeps a working top bar until the next page load). With the two-row top bar, the `--hh-ct-top-bar-height` CSS variable is the height of both rows (100px), for child themes positioning elements below it
+
 2.6.1 (November 25, 2026)
 ------------------
 - Fix: The search icon of the top bar was not highlighted on the search page (its route is now `content/search`)

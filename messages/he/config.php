@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'האיפוס הצליח!',
     'Secondary background color used for tabs, etc.' => 'צבע רקע משני המשמש לכרטיסיות וכו\'.',
     'Secondary text color for some icons, buttons, etc.' => 'צבע טקסט משני עבור כמה סמלים, לחצנים וכו\'.',
+    'Single-row top bar' => 'סרגל עליון בשורה אחת',
+    'Soft highlight background with primary color text for active items' => 'רקע הדגשה עדין עם טקסט בצבע הראשי לפריטים פעילים',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'צבע הדגשה רך עבור רקע אינפורמטיבי (למשל קטגוריה פעילה של Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'צבע טקסט רך 2 למידע צדדי אחר כמו קישורים לכניסה לקיר (לייק/הערה), חסימות עזרה בטפסים וכו\'.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'צבע טקסט רך 3 עבור מצייני מיקום, סיכום תצוגת רשת וכו\'.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'עליך לאשר ל-HumHub להוריד גופנים של Google בקובץ התצורה: {seeDocumentationLink}',
     'documentation' => 'תיעוד',
     'see documentation' => 'ראה תיעוד',
-    'Soft highlight background with primary color text for active items' => 'רקע הדגשה עדין עם טקסט בצבע הראשי לפריטים פעילים',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'לוגו, ניווט ותפריט החשבון בסרגל אחד. אם האפשרות לא מסומנת, במחשבים ובטאבלטים נעשה שימוש בסרגל העליון הרגיל של HumHub בשתי שורות; טלפונים והאפליקציה לנייד שומרים על הסרגל העליון בשורה אחת ועל התפריט התחתון.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

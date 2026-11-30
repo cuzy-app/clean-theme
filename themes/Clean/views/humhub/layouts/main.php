@@ -29,6 +29,9 @@ $googleFontsCss2Url = $googleFontsService && $googleFontsService->getKey() === n
 
 AppAsset::register($this);
 
+// Single-row top bar, or the two-row top bar of HumHub (see `Configuration::isTopBarSingleRowRendered()`)
+$topBarSingleRow = $module?->configuration->isTopBarSingleRowRendered() ?? true;
+
 $bodyClasses = DeviceDetectorHelper::getBodyClasses();
 $bodyClasses[] = 'clean-theme';
 $bodyClasses[] = 'hh-ct-menu-style-' . ($module?->configuration->menuStyle ?? Configuration::MENU_STYLE_BACKGROUND);
@@ -39,7 +42,7 @@ if (Yii::$app->user->isGuest) {
 
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
-<html lang="<?= Yii::$app->language ?>">
+<html lang="<?= Yii::$app->language ?>" class="<?= $topBarSingleRow ? Configuration::HTML_CLASS_TOP_BAR_SINGLE_ROW : Configuration::HTML_CLASS_TOP_BAR_TWO_ROWS ?>">
     <head>
         <title><?= Html::encode($this->pageTitle) ?></title>
         <meta charset="<?= Yii::$app->charset ?>">
@@ -57,6 +60,7 @@ if (Yii::$app->user->isGuest) {
     <?= Html::beginTag('body', ['class' => $bodyClasses]) ?>
     <?php $this->beginBody() ?>
 
+        <?php if ($topBarSingleRow) : ?>
         <!-- start: top navigation bar -->
         <div id="topbar" class="topbar fixed-top navbar">
             <div class="container flex-nowrap">
@@ -86,6 +90,45 @@ if (Yii::$app->user->isGuest) {
             </div>
         </div>
         <!-- end: top navigation bar -->
+        <?php else : ?>
+        <?php // Copy of the HumHub core top bars (`@humhub/views/layouts/main.php`), keep in sync ?>
+        <!-- start: first top navigation bar -->
+        <div id="topbar-first" class="topbar fixed-top navbar">
+            <div class="container position-relative">
+                <div class="topbar-brand d-none d-md-block">
+                    <?= SiteLogo::widget() ?>
+                </div>
+
+                <?php // "notifications" is centered independently of "brand" and "actions" block widths?>
+                <div class="notifications position-absolute start-50 translate-middle-x">
+                    <?= NotificationArea::widget() ?>
+                </div>
+
+                <div class="topbar-actions">
+                    <?= AccountTopMenu::widget() ?>
+                </div>
+            </div>
+        </div>
+        <!-- end: first top navigation bar -->
+
+        <!-- start: second top navigation bar -->
+        <div id="topbar-second" class="topbar fixed-top navbar">
+            <div class="container">
+                <ul class="nav" id="top-menu-nav">
+                    <!-- load space chooser widget -->
+                    <?= Chooser::widget() ?>
+
+                    <!-- load navigation from widget -->
+                    <?= TopMenu::widget() ?>
+                </ul>
+
+                <ul class="nav float-end" id="search-menu-nav">
+                    <?= TopMenuRightStack::widget() ?>
+                </ul>
+            </div>
+        </div>
+        <!-- end: second top navigation bar -->
+        <?php endif; ?>
 
         <?= $content ?>
 

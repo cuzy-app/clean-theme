@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Atiestatīšana ir veiksmīga!',
     'Secondary background color used for tabs, etc.' => 'Sekundārā fona krāsa, ko izmanto cilnēm utt.',
     'Secondary text color for some icons, buttons, etc.' => 'Sekundārā teksta krāsa dažām ikonām, pogām utt.',
+    'Single-row top bar' => 'Vienas rindas augšējā josla',
+    'Soft highlight background with primary color text for active items' => 'Maigs izcelšanas fons ar pamatkrāsas tekstu aktīvajiem elementiem',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Mīksta izcelšanas krāsa informatīviem foniem (piemēram, Wiki aktīvā kategorija)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Mīkstā teksta krāsa 2 citai sānu informācijai, piemēram, sienu ievades saitēm (patīk/komentēt), palīdzības blokiem veidlapās utt.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Mīkstā teksta krāsa 3 vietturiem, režģa skata kopsavilkumam utt.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Jums ir jāpilnvaro HumHub lejupielādēt Google fontus konfigurācijas failā: {seeDocumentationLink}',
     'documentation' => 'dokumentācija',
     'see documentation' => 'skatiet dokumentāciju',
-    'Soft highlight background with primary color text for active items' => 'Maigs izcelšanas fons ar pamatkrāsas tekstu aktīvajiem elementiem',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotips, navigācija un konta izvēlne vienā joslā. Ja nav atzīmēts, datoros un planšetdatoros tiek izmantota HumHub standarta divu rindu augšējā josla; tālruņos un mobilajā lietotnē saglabājas vienas rindas augšējā josla un apakšējā izvēlne.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

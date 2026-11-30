@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'بازنشانی با موفقیت انجام شد!',
     'Secondary background color used for tabs, etc.' => 'رنگ پس زمینه ثانویه مورد استفاده برای برگه ها و غیره',
     'Secondary text color for some icons, buttons, etc.' => 'رنگ متن ثانویه برای برخی از نمادها، دکمه ها و غیره',
+    'Single-row top bar' => 'نوار بالایی تک‌ردیفه',
+    'Soft highlight background with primary color text for active items' => 'پس‌زمینه برجسته ملایم با متن به رنگ اصلی برای آیتم‌های فعال',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'رنگ هایلایت ملایم برای پس زمینه های آموزنده (به عنوان مثال دسته فعال ویکی)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'رنگ متن نرم 2 برای سایر اطلاعات جانبی مانند پیوندهای ورودی دیوار (لایک/نظر)، بلوک های راهنما در فرم ها و غیره.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'رنگ متن نرم 3 برای متغیرهایی، خلاصه نمای شبکه و غیره.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'باید به HumHub اجازه دهید تا فونت های Google را در فایل پیکربندی دانلود کند: {seeDocumentationLink}',
     'documentation' => 'مستندات',
     'see documentation' => 'مستندات را ببینید',
-    'Soft highlight background with primary color text for active items' => 'پس‌زمینه برجسته ملایم با متن به رنگ اصلی برای آیتم‌های فعال',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'لوگو، ناوبری و منوی حساب در یک نوار. اگر علامت نخورده باشد، نوار بالایی استاندارد دو ردیفه HumHub در رایانه‌ها و تبلت‌ها استفاده می‌شود؛ تلفن‌ها و برنامه موبایل نوار بالایی تک‌ردیفه و منوی پایین را حفظ می‌کنند.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

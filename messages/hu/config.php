@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Sikeres visszaállítás!',
     'Secondary background color used for tabs, etc.' => 'A lapokhoz stb. használt másodlagos háttérszín.',
     'Secondary text color for some icons, buttons, etc.' => 'Másodlagos szövegszín egyes ikonokhoz, gombokhoz stb.',
+    'Single-row top bar' => 'Egysoros felső sáv',
+    'Soft highlight background with primary color text for active items' => 'Lágy kiemelő háttér elsődleges színű szöveggel az aktív elemekhez',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Lágy kiemelő szín az informatív hátterekhez (pl. Wiki aktív kategória)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Puha szöveg színe 2 az egyéb oldalsó információkhoz, mint például a falbemeneti linkek (lájkold/hozzászólás), az űrlapokon lévő súgóblokkok stb.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Puha szöveg színe 3 helyőrzőkhöz, rácsnézet összefoglalóhoz stb.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Engedélyeznie kell a HumHubot a Google Fonts letöltéséhez a konfigurációs fájlban: {seeDocumentationLink}',
     'documentation' => 'dokumentáció',
     'see documentation' => 'lásd a dokumentációt',
-    'Soft highlight background with primary color text for active items' => 'Lágy kiemelő háttér elsődleges színű szöveggel az aktív elemekhez',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logó, navigáció és fiókmenü egy sávban. Ha nincs bejelölve, számítógépeken és táblagépeken a HumHub szabványos kétsoros felső sávja jelenik meg; a telefonok és a mobilalkalmazás megtartják az egysoros felső sávot és az alsó menüt.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

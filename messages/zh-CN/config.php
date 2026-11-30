@@ -68,6 +68,8 @@ return [
     'Reset successful!' => '重置成功！',
     'Secondary background color used for tabs, etc.' => '用于标签等的次要背景颜色。',
     'Secondary text color for some icons, buttons, etc.' => '一些图标、按钮等的次要文本颜色。',
+    'Single-row top bar' => '单行顶栏',
+    'Soft highlight background with primary color text for active items' => '活动项目使用柔和的高亮背景和原色文字',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => '信息背景的柔和高亮颜色（例如 Wiki 活动类别）',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => '软文本颜色 2 用于其他侧面信息，如墙入口链接（喜欢/评论）、表单中的帮助块等。',
     'Soft text color 3 for placeholders, grid view summary, etc.' => '软文本颜色 3 用于占位符、网格视图摘要等。',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => '您必须在配置文件中授权HumHub下载Google字体： {seeDocumentationLink}',
     'documentation' => '文档',
     'see documentation' => '查看文档',
-    'Soft highlight background with primary color text for active items' => '活动项目使用柔和的高亮背景和原色文字',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '徽标、导航和账户菜单位于同一栏中。如果未勾选，电脑和平板电脑将使用 HumHub 标准的两行顶栏；手机和移动应用保留单行顶栏和底部菜单。',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

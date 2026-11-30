@@ -1,13 +1,18 @@
 //
 // Topbar
 // --------------------------------------------------
+// Single-row top bar (`#topbar`). The two-row top bar (`#topbar-first` and `#topbar-second`, see the
+// `topBarSingleRow` configuration) is the HumHub core one, styled by the core `_topbar.scss`: only its
+// colors are overwritten, at the end of this file.
+// Every single-row rule is scoped to `#topbar`, so that none of them applies to the core two-row top bar,
+// and the core generic `.topbar` rules don't win over these ones.
 
-.navbar.topbar {
+#topbar.navbar {
     --bs-navbar-padding-x: 0;
     --bs-navbar-padding-y: 0;
 }
 
-.topbar {
+#topbar {
     position: fixed;
     height: var(--hh-ct-top-bar-height);
     // Not `width: 100%`: a fixed element resolves percentages against the initial containing
@@ -443,5 +448,74 @@ body.hh-ct-menu-style-soft {
             color: var(--bs-primary);
             border-bottom: none;
         }
+    }
+}
+
+
+//
+// Two-row top bar of HumHub: the top menu colors of the configuration
+// --------------------------------------------------
+// Only the colors of the core `_topbar.scss` are overwritten, with the same selectors (this file is
+// compiled after it). The core layout and the accent border of the active item are kept.
+
+#topbar-first,
+#topbar-second {
+    background-color: var(--hh-ct-top-menu-background-color);
+    color: var(--hh-ct-top-menu-text-color);
+}
+
+#topbar-first {
+    a:not(.dropdown-menu a) {
+        color: var(--hh-ct-top-menu-text-color);
+    }
+
+    .caret {
+        border-top-color: var(--hh-ct-top-menu-text-color);
+    }
+
+    // Icon buttons (notifications, messages…)
+    .btn-group > a {
+        background-color: var(--hh-ct-top-menu-button-hover-background-color);
+    }
+
+    // The guest "Sign in / up" button (`btn-primary`) keeps its Bootstrap colors, instead of the core
+    // tint of the primary color made for a row in the primary color
+    .btn-enter {
+        background-color: var(--bs-btn-bg);
+    }
+
+    .btn-enter:hover {
+        background-color: var(--bs-btn-hover-bg);
+    }
+
+    .nav > li > a:hover,
+    .nav > .open > a,
+    .btn-group > a:hover,
+    .btn-group > a.show {
+        background-color: var(--hh-ct-top-menu-button-hover-background-color);
+        color: var(--hh-ct-top-menu-button-hover-text-color);
+    }
+
+    .dropdown.account > a,
+    .dropdown.account.open > a,
+    .dropdown.account > a:hover,
+    .dropdown.account.open > a:hover {
+        background-color: var(--hh-ct-top-menu-background-color);
+    }
+}
+
+#topbar-second .nav > li.nav-item > a.nav-link {
+    color: var(--hh-ct-top-menu-text-color);
+
+    &.active,
+    &:hover,
+    &:active,
+    &:focus {
+        background-color: var(--hh-ct-top-menu-button-hover-background-color);
+        color: var(--hh-ct-top-menu-button-hover-text-color);
+    }
+
+    .caret {
+        border-top-color: var(--hh-ct-top-menu-text-color);
     }
 }

@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Imeweka upya!',
     'Secondary background color used for tabs, etc.' => 'Rangi ya usuli ya pili inayotumika kwa vichupo, n.k.',
     'Secondary text color for some icons, buttons, etc.' => 'Rangi ya maandishi ya upili kwa baadhi ya ikoni, vitufe, n.k.',
+    'Single-row top bar' => 'Upau wa juu wa safu moja',
+    'Soft highlight background with primary color text for active items' => 'Mandharinyuma laini ya kuangazia yenye maandishi ya rangi msingi kwa vipengee vinavyotumika',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Rangi laini ya kuangazia kwa mandharinyuma (km kitengo kinachotumika cha Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Rangi laini ya maandishi 2 kwa maelezo mengine ya upande kama vile viungo vya kuingilia ukutani (kama/maoni), vizuizi vya usaidizi katika fomu, n.k.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Nakala laini ya rangi 3 kwa vishika nafasi, muhtasari wa mwonekano wa gridi, n.k.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Lazima uidhinishe HumHub kupakua Fonti za Google katika faili ya usanidi: {seeDocumentationLink}',
     'documentation' => 'nyaraka',
     'see documentation' => 'tazama nyaraka',
-    'Soft highlight background with primary color text for active items' => 'Mandharinyuma laini ya kuangazia yenye maandishi ya rangi msingi kwa vipengee vinavyotumika',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Nembo, urambazaji na menyu ya akaunti katika upau mmoja. Ikiwa haijachaguliwa, upau wa juu wa kawaida wa HumHub wenye safu mbili hutumika kwenye kompyuta na kompyuta kibao; simu na programu ya simu huhifadhi upau wa juu wa safu moja na menyu ya chini.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

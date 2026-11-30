@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Réinitialisation réussie !',
     'Secondary background color used for tabs, etc.' => 'Couleur d\'arrière-plan secondaire utilisée pour les onglets, etc.',
     'Secondary text color for some icons, buttons, etc.' => 'Couleur du texte secondaire pour certaines icônes, boutons, etc.',
+    'Single-row top bar' => 'Barre supérieure sur une seule ligne',
+    'Soft highlight background with primary color text for active items' => 'Arrière-plan de surbrillance léger avec texte de couleur primaire pour les éléments actifs',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Couleur de surbrillance douce pour les arrière-plans informatifs (par exemple, catégorie active Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Couleur de texte douce 2 pour d\'autres informations secondaires telles que les liens des contenus du fil d\'actualités (j\'aime/commenter), les blocs d\'aide dans les formulaires, etc.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Couleur de texte douce 3 pour les espaces réservés, le résumé de la vue en grille, etc.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Vous devez autoriser HumHub à télécharger les polices Google dans le fichier de configuration : {seeDocumentationLink}',
     'documentation' => 'documentation',
     'see documentation' => 'voir la documentation',
-    'Soft highlight background with primary color text for active items' => 'Arrière-plan de surbrillance léger avec texte de couleur primaire pour les éléments actifs',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigation et menu du compte dans une seule barre. Si décoché, la barre supérieure standard de HumHub sur deux lignes est utilisée sur les ordinateurs et tablettes ; les téléphones et l\'application mobile gardent la barre supérieure sur une seule ligne et le menu inférieur.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

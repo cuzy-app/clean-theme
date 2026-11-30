@@ -116,7 +116,8 @@ humhub.module('cleanTheme.leftNavigation', function (module, require, $) {
             }
 
             // Get new values
-            const $topBar = $('#topbar');
+            // Single-row top bar, or the second row of the two-row top bar (HumHub core)
+            const $topBar = $('#topbar').length ? $('#topbar') : $('#topbar-second');
             $topBarHeight = parseInt($topBar.css('top')) + $topBar.height();
             $leftNavTop = $leftNav.offset().top;
 

@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Επιτυχής επαναφορά!',
     'Secondary background color used for tabs, etc.' => 'Δευτερεύον χρώμα φόντου που χρησιμοποιείται για καρτέλες κ.λπ.',
     'Secondary text color for some icons, buttons, etc.' => 'Δευτερεύον χρώμα κειμένου για ορισμένα εικονίδια, κουμπιά κ.λπ.',
+    'Single-row top bar' => 'Επάνω γραμμή μίας σειράς',
+    'Soft highlight background with primary color text for active items' => 'Απαλό φόντο επισήμανσης με κείμενο στο βασικό χρώμα για ενεργά στοιχεία',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Απαλό χρώμα επισήμανσης για ενημερωτικά φόντο (π.χ. ενεργή κατηγορία Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Μαλακό χρώμα κειμένου 2 για άλλες πλευρικές πληροφορίες, όπως συνδέσμους εισόδου τοίχου (μου αρέσει/σχόλιο), μπλοκ βοήθειας σε φόρμες κ.λπ.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Απαλό χρώμα κειμένου 3 για σύμβολα κράτησης θέσης, περίληψη προβολής πλέγματος κ.λπ.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Πρέπει να εξουσιοδοτήσετε το HumHub για τη λήψη των γραμματοσειρών Google στο αρχείο διαμόρφωσης: {seeDocumentationLink}',
     'documentation' => 'τεκμηρίωση',
     'see documentation' => 'δείτε τεκμηρίωση',
-    'Soft highlight background with primary color text for active items' => 'Απαλό φόντο επισήμανσης με κείμενο στο βασικό χρώμα για ενεργά στοιχεία',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Λογότυπο, πλοήγηση και μενού λογαριασμού σε μία γραμμή. Αν δεν είναι επιλεγμένο, σε υπολογιστές και tablet χρησιμοποιείται η τυπική επάνω γραμμή δύο σειρών του HumHub· τα τηλέφωνα και η εφαρμογή για κινητά διατηρούν την επάνω γραμμή μίας σειράς και το κάτω μενού.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

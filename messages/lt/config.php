@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Iš naujo nustatyti pavyko!',
     'Secondary background color used for tabs, etc.' => 'Antrinė fono spalva, naudojama skirtukams ir kt.',
     'Secondary text color for some icons, buttons, etc.' => 'Kai kurių piktogramų, mygtukų ir kt. antrinė teksto spalva.',
+    'Single-row top bar' => 'Vienos eilutės viršutinė juosta',
+    'Soft highlight background with primary color text for active items' => 'Švelnus paryškinimo fonas su pagrindinės spalvos tekstu aktyviems elementams',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Švelni paryškinimo spalva informatyviems fonams (pvz., Wiki aktyvi kategorija)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Švelni teksto spalva 2 skirta kitai šoninei informacijai, pvz., sienų įėjimo nuorodoms (patinka / komentuoti), pagalbos blokams formose ir kt.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => '3 minkšto teksto spalva, skirta vietos žymėtojams, tinklelio rodinio santraukai ir kt.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Turite įgalioti „HumHub“ atsisiųsti „Google“ šriftus konfigūracijos faile: {seeDocumentationLink}',
     'documentation' => 'dokumentacija',
     'see documentation' => 'žiūrėti dokumentaciją',
-    'Soft highlight background with primary color text for active items' => 'Švelnus paryškinimo fonas su pagrindinės spalvos tekstu aktyviems elementams',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipas, naršymas ir paskyros meniu vienoje juostoje. Jei nepažymėta, kompiuteriuose ir planšetėse naudojama standartinė dviejų eilučių HumHub viršutinė juosta; telefonuose ir mobiliojoje programėlėje lieka vienos eilutės viršutinė juosta ir apatinis meniu.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -1,6 +1,10 @@
-body {
+// Single-row top bar only: the two-row top bar keeps the core paddings (`--hh-fixed-header-height`)
+html.hh-ct-top-bar-single-row body {
     padding-top: calc(var(--hh-ct-top-bar-height) + var(--hh-ct-top-bar-bottom-spacing)); // Don't replace with --hh-fixed-header-height as its value changes to zero on mobile scroll down which creates a jump
     padding-bottom: calc(var(--hh-fixed-footer-height) + var(--hh-mobile-app-safe-area-inset-bottom, env(safe-area-inset-bottom)));
+}
+
+body {
     font-family: var(--hh-ct-font-family), serif;
     font-size: var(--hh-ct-font-size);
     font-weight: var(--hh-ct-font-weight);

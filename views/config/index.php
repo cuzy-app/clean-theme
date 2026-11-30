@@ -32,6 +32,14 @@ $darkColorInputOptions['options']['class'] .= ' ms-5 pb-3';
 $colorInputLabelOptions = ['class' => 'm-0'];
 $darkColorInputLabelOptions = $colorInputLabelOptions;
 $darkColorInputLabelOptions['class'] .= ' fw-normal';
+
+// Without the single-row top bar, its size and alignment only apply to phones held sideways: hidden (but kept)
+$topBarSingleRowInputId = Html::getInputId($model, 'topBarSingleRow');
+$this->registerJs(<<<JS
+    $('#{$topBarSingleRowInputId}').on('change', function () {
+        $('#clean-theme-top-bar-single-row-fields').toggleClass('d-none', !this.checked);
+    }).trigger('change');
+JS);
 ?>
 
 <div class="panel panel-default">
@@ -164,9 +172,12 @@ $darkColorInputLabelOptions['class'] .= ' fw-normal';
             <?= $form->endCollapsibleFields() ?>
 
             <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Top menu')) ?>
+            <?= $form->field($model, 'topBarSingleRow')->checkbox() ?>
+            <div id="clean-theme-top-bar-single-row-fields">
             <?= $form->field($model, 'topBarHeight')->textInput(['type' => 'number', 'step' => 1, 'min' => 50, 'max' => 150]) ?>
             <?= $form->field($model, 'topBarFontSize')->textInput(['type' => 'number', 'step' => 1, 'min' => 4]) ?>
             <?= $form->field($model, 'topMenuNavJustifyContent')->dropDownList(Configuration::getJustifyContentOptions()) ?>
+            </div>
             <?= $form->field($model, 'topMenuBackgroundColor', $colorInputOptions)->colorInput()->label(null, $colorInputLabelOptions) ?>
             <?= $form->field($model, 'topMenuBackgroundColorDark', $darkColorInputOptions)->colorInput()->label(null, $darkColorInputLabelOptions) ?>
             <?= $form->field($model, 'topMenuTextColor', $colorInputOptions)->colorInput()->label(null, $colorInputLabelOptions) ?>

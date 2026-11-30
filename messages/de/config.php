@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Zurücksetzen erfolgreich!',
     'Secondary background color used for tabs, etc.' => 'Sekundäre Hintergrundfarbe für Registerkarten usw.',
     'Secondary text color for some icons, buttons, etc.' => 'Sekundäre Textfarbe für einige Symbole, Schaltflächen usw.',
+    'Single-row top bar' => 'Einzeilige obere Leiste',
+    'Soft highlight background with primary color text for active items' => 'Dezent hervorgehobener Hintergrund mit Text in der Primärfarbe für aktive Elemente',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Sanfte Hervorhebungsfarbe für informative Hintergründe (z. B. aktive Wiki-Kategorie)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Weiche Textfarbe 2 für andere Nebeninformationen wie Links zu Pinnwandeinträgen (Gefällt mir/Kommentieren), Hilfeblöcke in Formularen usw.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Weiche Textfarbe 3 für Platzhalter, Zusammenfassung der Rasteransicht usw.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Du musst HumHub in der Konfigurationsdatei erlauben, Google Fonts herunterzuladen: {seeDocumentationLink}',
     'documentation' => 'Dokumentation',
     'see documentation' => 'siehe Dokumentation',
-    'Soft highlight background with primary color text for active items' => 'Dezent hervorgehobener Hintergrund mit Text in der Primärfarbe für aktive Elemente',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, Navigation und Kontomenü in einer Leiste. Wenn nicht aktiviert, wird auf Computern und Tablets die standardmäßige zweizeilige obere Leiste von HumHub verwendet; Smartphones und die mobile App behalten die einzeilige obere Leiste und das untere Menü.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

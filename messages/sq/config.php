@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Rivendosja me sukses!',
     'Secondary background color used for tabs, etc.' => 'Ngjyra dytësore e sfondit që përdoret për skedat, etj.',
     'Secondary text color for some icons, buttons, etc.' => 'Ngjyra dytësore e tekstit për disa ikona, butona, etj.',
+    'Single-row top bar' => 'Shiriti i sipërm në një rresht',
+    'Soft highlight background with primary color text for active items' => 'Sfond theksimi i butë me tekst në ngjyrën kryesore për artikujt aktivë',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Ngjyra e butë e theksimit për sfonde informative (p.sh. kategoria aktive Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Ngjyra e butë e tekstit 2 për informacione të tjera anësore si lidhjet e hyrjes në mur (pëlqim/koment), blloqe ndihmëse në formularë, etj.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Ngjyra e butë e tekstit 3 për mbajtësit e vendeve, përmbledhja e pamjes së rrjetës, etj.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Ju duhet të autorizoni HumHub për të shkarkuar Fontet Google në skedarin e konfigurimit: {seeDocumentationLink}',
     'documentation' => 'dokumentacionin',
     'see documentation' => 'shih dokumentacionin',
-    'Soft highlight background with primary color text for active items' => 'Sfond theksimi i butë me tekst në ngjyrën kryesore për artikujt aktivë',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logoja, navigimi dhe menyja e llogarisë në një shirit. Nëse nuk është zgjedhur, në kompjuterë dhe tableta përdoret shiriti i sipërm standard me dy rreshta i HumHub; telefonat dhe aplikacioni celular ruajnë shiritin e sipërm në një rresht dhe menynë e poshtme.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

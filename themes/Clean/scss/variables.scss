@@ -18,9 +18,6 @@
 
 $baseTheme: "HumHub";
 
-// Disable topbar import of HumHub theme
-$prev-topbar: true;
-
 // Disable the list-group import of the HumHub theme: it forced its own look with `!important`
 // declarations that this theme had to fight. `scss/humhub/_list-group.scss` owns the component
 // now, and ports the parts of the core layer the HumHub markup depends on.
@@ -41,7 +38,7 @@ $secondary: #6c757d !default;
 // --------------------------------------------------
 // A Bootstrap default is customized by overwriting its Sass variable here, which is what feeds
 // the generated `--bs-*` custom properties. A `--bs-*` declaration in a component file is only
-// for a customization scoped to a specific selector (e.g. `.navbar.topbar`).
+// for a customization scoped to a specific selector (e.g. `#topbar.navbar`).
 
 // Dropdowns
 $dropdown-border-width: 1px !default;

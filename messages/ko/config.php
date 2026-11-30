@@ -68,6 +68,8 @@ return [
     'Reset successful!' => '재설정에 성공했습니다.',
     'Secondary background color used for tabs, etc.' => '탭 등에 사용되는 보조 배경색입니다.',
     'Secondary text color for some icons, buttons, etc.' => '일부 아이콘, 버튼 등의 보조 텍스트 색상',
+    'Single-row top bar' => '한 줄 상단 바',
+    'Soft highlight background with primary color text for active items' => '활성 항목에 대한 부드러운 강조 배경과 기본색 텍스트',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => '정보 배경을 위한 부드러운 강조 색상(예: Wiki 활성 카테고리)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => '벽 항목 링크(좋아요/댓글), 양식의 도움말 블록 등과 같은 기타 측면 정보를 위한 소프트 텍스트 색상 2',
     'Soft text color 3 for placeholders, grid view summary, etc.' => '플레이스홀더, 그리드 보기 요약 등을 위한 부드러운 텍스트 색상 3.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub가 구성 파일에서 Google Fonts를 다운로드하도록 권한을 부여해야 합니다. {seeDocumentationLink}',
     'documentation' => '선적 서류 비치',
     'see documentation' => '설명서를 참조하세요',
-    'Soft highlight background with primary color text for active items' => '활성 항목에 대한 부드러운 강조 배경과 기본색 텍스트',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '로고, 탐색 및 계정 메뉴를 하나의 바에 표시합니다. 선택하지 않으면 컴퓨터와 태블릿에서는 HumHub의 표준 두 줄 상단 바가 사용되며, 휴대폰과 모바일 앱에서는 한 줄 상단 바와 하단 메뉴가 유지됩니다.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

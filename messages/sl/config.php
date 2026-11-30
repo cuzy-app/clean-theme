@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Ponastavitev uspela!',
     'Secondary background color used for tabs, etc.' => 'Sekundarna barva ozadja za zavihke itd.',
     'Secondary text color for some icons, buttons, etc.' => 'Sekundarna barva besedila za nekatere ikone, gumbe itd.',
+    'Single-row top bar' => 'Zgornja vrstica v eni vrsti',
+    'Soft highlight background with primary color text for active items' => 'Nežno poudarjeno ozadje z besedilom v primarni barvi za aktivne elemente',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Mehka poudarjena barva za informativna ozadja (npr. Wiki aktivna kategorija)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Mehka barva besedila 2 za druge stranske informacije, kot so povezave za vnos na steno (všečkaj/komentiraj), bloki pomoči v obrazcih itd.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Mehka barva besedila 3 za ograde, povzetek mrežnega pogleda itd.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub morate pooblastiti za prenos Google Fonts v konfiguracijski datoteki: {seeDocumentationLink}',
     'documentation' => 'dokumentacijo',
     'see documentation' => 'glej dokumentacijo',
-    'Soft highlight background with primary color text for active items' => 'Nežno poudarjeno ozadje z besedilom v primarni barvi za aktivne elemente',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigacija in meni računa v eni vrstici. Če ni označeno, se na računalnikih in tablicah uporabi standardna HumHub zgornja vrstica v dveh vrstah; telefoni in mobilna aplikacija obdržijo zgornjo vrstico v eni vrsti in spodnji meni.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

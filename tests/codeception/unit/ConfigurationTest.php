@@ -41,11 +41,13 @@ class ConfigurationTest extends CleanThemeTestCase
         $settings = $this->getCleanThemeModule()->settings;
         $settings->set('hideTopMenuOnScrollDown', '1');
         $settings->set('hideBottomMenuOnScrollDown', '0');
+        $settings->set('topBarSingleRow', '0');
         $settings->set('linkColor', '#123456');
 
         $configuration = $this->newConfiguration();
         $this->assertTrue($configuration->hideTopMenuOnScrollDown);
         $this->assertFalse($configuration->hideBottomMenuOnScrollDown);
+        $this->assertFalse($configuration->topBarSingleRow);
         $this->assertSame('#123456', $configuration->linkColor);
     }
 
@@ -113,7 +115,8 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertStringContainsString('    --hh-ct-h1-font-size: 1.7em;' . PHP_EOL, $root);
         $this->assertStringContainsString('    --hh-text-color-soft2: #838383;' . PHP_EOL, $root);
         $this->assertStringContainsString('    --hh-ct-font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;' . PHP_EOL, $root);
-        $this->assertStringContainsString('    --hh-fixed-header-height: 90px;' . PHP_EOL, $root);
+        $this->assertStringNotContainsString('--hh-fixed-header-height', $root, 'only for the single-row top bar');
+        $this->assertStringContainsString('html.hh-ct-top-bar-single-row {' . PHP_EOL . '    --hh-fixed-header-height: 90px;' . PHP_EOL, $css);
 
         // Bootstrap 5.3 colors the links from the `-rgb` variables, and swaps them on hover
         $this->assertStringContainsString('    --bs-link-color: #abc;' . PHP_EOL, $root);
@@ -130,6 +133,45 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertStringNotContainsString('--hh-ct-font-size', $dark, 'only the colors have a dark variant');
 
         $this->assertStringNotContainsString('@font-face', $css, 'no downloaded Google Fonts');
+    }
+
+    public function testTopBarSingleRowByDefault(): void
+    {
+        $this->assertTrue($this->newConfiguration()->topBarSingleRow);
+    }
+
+    public function testTopBarCssIsTheSameForBothTopBars(): void
+    {
+        $configuration = new Configuration(['settingsManager' => $this->getCleanThemeModule()->settings]);
+        $css = $configuration->getCss();
+        $configuration->topBarSingleRow = false;
+        $this->assertSame($css, $configuration->getCss(), 'the top bar depends on the device too, given by a class of the html tag');
+
+        // The two-row top bar keeps the HumHub core header and footer heights
+        $this->assertSame(0, preg_match('/^:root \{[^}]*--hh-fixed-(header|footer)-height/m', $css));
+        $this->assertStringContainsString('html.hh-ct-top-bar-two-rows {' . PHP_EOL . '    --hh-ct-top-bar-height: 100px;' . PHP_EOL . '}', $css);
+        $this->assertStringContainsString('    html.hh-ct-top-bar-single-row {' . PHP_EOL . '        --hh-fixed-footer-height: 52px;', $css);
+    }
+
+    public function testSingleRowTopBarOnPhonesOnly(): void
+    {
+        $configuration = new Configuration(['settingsManager' => $this->getCleanThemeModule()->settings]);
+        $headers = Yii::$app->request->headers;
+        $userAgent = $headers->get('User-Agent');
+        try {
+            $headers->set('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36');
+            $this->assertTrue($configuration->isTopBarSingleRowRendered(), 'option checked');
+            $configuration->topBarSingleRow = false;
+            $this->assertFalse($configuration->isTopBarSingleRowRendered(), 'computer');
+
+            $headers->set('User-Agent', 'Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1');
+            $this->assertFalse($configuration->isTopBarSingleRowRendered(), 'tablet');
+
+            $headers->set('User-Agent', 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36');
+            $this->assertTrue($configuration->isTopBarSingleRowRendered(), 'phone');
+        } finally {
+            $userAgent === null ? $headers->remove('User-Agent') : $headers->set('User-Agent', $userAgent);
+        }
     }
 
     public function testLinkColorRgbIsSkippedForOtherColorFormats(): void

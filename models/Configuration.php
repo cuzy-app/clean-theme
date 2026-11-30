@@ -10,6 +10,7 @@
 namespace humhub\modules\cleanTheme\models;
 
 use humhub\components\SettingsManager;
+use humhub\helpers\DeviceDetectorHelper;
 use humhub\modules\cleanTheme\Module;
 use humhub\modules\cleanTheme\services\GoogleFontsService;
 use humhub\widgets\bootstrap\Button;
@@ -36,7 +37,18 @@ class Configuration extends Model
     public const CLEAN_THEME_CSS_PREFIX = '--hh-ct-';
     public const TOP_BAR_BOTTOM_SPACING = 30;
     public const TOP_BAR_HEIGHT_SM = 50;
+    /**
+     * Height of the two-row top bar (HumHub core `_topbar.scss`: 2 rows of 50px), see `isTopBarSingleRowRendered()`
+     * @since 2.7.0
+     */
+    public const TOP_BAR_HEIGHT_TWO_ROWS = 100;
     public const TOP_BAR_BOTTOM_SPACING_SM = 5;
+    /**
+     * Classes of the `html` tag for the top bar rendered for the request (see `isTopBarSingleRowRendered()`)
+     * @since 2.7.0
+     */
+    public const HTML_CLASS_TOP_BAR_SINGLE_ROW = 'hh-ct-top-bar-single-row';
+    public const HTML_CLASS_TOP_BAR_TWO_ROWS = 'hh-ct-top-bar-two-rows';
     public const BOTTOM_BAR_HEIGHT_XS = 50;
     public const MENU_STYLE_BACKGROUND = 'background';
     public const MENU_STYLE_BORDERED = 'bordered';
@@ -250,6 +262,12 @@ class Configuration extends Model
     public string $menuTextColor = '#31414a';
     public string $menuBorderColor = '#e4eaec';
     public string $menuStyle = self::MENU_STYLE_BACKGROUND;
+    /**
+     * Logo, navigation and account menu in a single top bar. If false, the HumHub core two-row top bar is used
+     * on computers and tablets (see `isTopBarSingleRowRendered()`).
+     * @since 2.7.0
+     */
+    public string|bool $topBarSingleRow = true;
     public string $topBarHeight = '50';
     public string $topBarFontSize = '10';
     public string $topMenuNavJustifyContent = 'center';
@@ -334,6 +352,7 @@ class Configuration extends Model
     {
         return array_merge(static::getCssAttributeNames(), [
             'menuStyle',
+            'topBarSingleRow',
             'hideTopMenuOnScrollDown',
             'hideBottomMenuOnScrollDown',
             'hideTextInBottomMenuItems',
@@ -403,7 +422,7 @@ class Configuration extends Model
     {
         return [
             [array_merge(static::getCssAttributeNames(), ['menuStyle']), 'string'],
-            [['hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems'], 'boolean'],
+            [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems'], 'boolean'],
         ];
     }
 
@@ -455,6 +474,7 @@ class Configuration extends Model
             'menuTextColor' => Yii::t('CleanThemeModule.config', 'Text color'),
             'menuBorderColor' => Yii::t('CleanThemeModule.config', 'Border color (tab and dropdown menus)'),
             'menuStyle' => Yii::t('CleanThemeModule.config', 'Menu style'),
+            'topBarSingleRow' => Yii::t('CleanThemeModule.config', 'Single-row top bar'),
             'topBarHeight' => Yii::t('CleanThemeModule.config', 'Top bar height'),
             'topBarFontSize' => Yii::t('CleanThemeModule.config', 'Button font size'),
             'topMenuNavJustifyContent' => Yii::t('CleanThemeModule.config', 'Navigation alignment'),
@@ -533,6 +553,7 @@ class Configuration extends Model
                 'cssValue2' => '<code>none</code>',
                 'documentation' => '<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow" target="_blank">' . Yii::t('CleanThemeModule.config', 'documentation') . '</a>',
             ]),
+            'topBarSingleRow' => Yii::t('CleanThemeModule.config', 'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.'),
             'topBarHeight' => $inPx,
             'topBarFontSize' => $inPx,
         ];
@@ -543,9 +564,27 @@ class Configuration extends Model
         foreach (static::getAllAttributeNames() as $attributeName) {
             $this->$attributeName = $this->settingsManager->get($attributeName, $this->$attributeName);
         }
+        $this->topBarSingleRow = (bool)$this->topBarSingleRow;
         $this->hideTopMenuOnScrollDown = (bool)$this->hideTopMenuOnScrollDown;
         $this->hideBottomMenuOnScrollDown = (bool)$this->hideBottomMenuOnScrollDown;
         $this->hideTextInBottomMenuItems = (bool)$this->hideTextInBottomMenuItems;
+    }
+
+    /**
+     * Whether the single-row top bar is rendered for the current request: always if `$topBarSingleRow` is checked,
+     * otherwise only on phones and in the mobile app (with the bottom menu), computers and tablets getting the
+     * two-row top bar of HumHub.
+     *
+     * The top bar is chosen from the device, not from the screen width: both are usable at every width, so a
+     * resized window keeps a working top bar until the next page load.
+     *
+     * @since 2.7.0
+     */
+    public function isTopBarSingleRowRendered(): bool
+    {
+        return $this->topBarSingleRow
+            || DeviceDetectorHelper::isAppRequest()
+            || (DeviceDetectorHelper::isMobile() && !DeviceDetectorHelper::isTablet()); // `isMobile()` includes tablets
     }
 
     public function save(): bool
@@ -641,10 +680,21 @@ class Configuration extends Model
 
         // Dimensions
         $css .= '    --hh-ct-top-bar-bottom-spacing: ' . self::TOP_BAR_BOTTOM_SPACING . 'px;' . PHP_EOL;
-        $css .= '    --hh-fixed-header-height: ' . ((int)$this->topBarHeight + self::TOP_BAR_BOTTOM_SPACING) . 'px;' . PHP_EOL;
-        $css .= '    --hh-fixed-footer-height: 0px;' . PHP_EOL;
 
         // End root variables
+        $css .= '}' . PHP_EOL;
+        $css .= PHP_EOL;
+
+        // The top bar rendered for the request is given by a class of the `html` tag (see `isTopBarSingleRowRendered()`),
+        // as this CSS is the same for all devices. The two-row top bar keeps the HumHub core header and footer heights.
+        $css .= 'html.' . self::HTML_CLASS_TOP_BAR_SINGLE_ROW . ' {' . PHP_EOL;
+        $css .= '    --hh-fixed-header-height: ' . ((int)$this->topBarHeight + self::TOP_BAR_BOTTOM_SPACING) . 'px;' . PHP_EOL;
+        $css .= '    --hh-fixed-footer-height: 0px;' . PHP_EOL;
+        $css .= '}' . PHP_EOL;
+        $css .= PHP_EOL;
+        // Height of both rows, for child themes positioning elements below the top bar
+        $css .= 'html.' . self::HTML_CLASS_TOP_BAR_TWO_ROWS . ' {' . PHP_EOL;
+        $css .= '    --hh-ct-top-bar-height: ' . self::TOP_BAR_HEIGHT_TWO_ROWS . 'px;' . PHP_EOL;
         $css .= '}' . PHP_EOL;
         $css .= PHP_EOL;
 
@@ -668,13 +718,15 @@ class Configuration extends Model
         $css .= '    :root {' . PHP_EOL;
         $css .= '        --hh-ct-top-bar-height: ' . self::TOP_BAR_HEIGHT_SM . 'px;' . PHP_EOL;
         $css .= '        --hh-ct-top-bar-bottom-spacing: ' . self::TOP_BAR_BOTTOM_SPACING_SM . 'px;' . PHP_EOL;
+        $css .= '    }' . PHP_EOL;
+        $css .= '    html.' . self::HTML_CLASS_TOP_BAR_SINGLE_ROW . ' {' . PHP_EOL;
         $css .= '        --hh-fixed-header-height: ' . (self::TOP_BAR_HEIGHT_SM + self::TOP_BAR_BOTTOM_SPACING_SM) . 'px;' . PHP_EOL;
         $css .= '    }' . PHP_EOL;
         $css .= '}' . PHP_EOL;
         $css .= PHP_EOL;
         $css .= '@media (max-width: 575.98px) {' . PHP_EOL; // Don't use `max-width: var(--bs-breakpoint-sm)`, because it doesn't work for CSS variables
-        $css .= '    :root {' . PHP_EOL;
-        $css .= '        --hh-fixed-footer-height: ' . (self::BOTTOM_BAR_HEIGHT_XS + 2) . 'px;' . PHP_EOL; // + 2px for the bottom border
+        $css .= '    html.' . self::HTML_CLASS_TOP_BAR_SINGLE_ROW . ' {' . PHP_EOL;
+        $css .= '        --hh-fixed-footer-height: ' . (self::BOTTOM_BAR_HEIGHT_XS + 2) . 'px;' . PHP_EOL; // + 2px for the bottom border (bottom menu)
         $css .= '    }' . PHP_EOL;
         $css .= '}' . PHP_EOL;
 

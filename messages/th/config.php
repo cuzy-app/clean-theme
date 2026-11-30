@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'รีเซ็ตสำเร็จ!',
     'Secondary background color used for tabs, etc.' => 'สีพื้นหลังรองที่ใช้สำหรับแท็บ ฯลฯ',
     'Secondary text color for some icons, buttons, etc.' => 'สีข้อความรองสำหรับบางไอคอน ปุ่ม ฯลฯ',
+    'Single-row top bar' => 'แถบด้านบนแบบแถวเดียว',
+    'Soft highlight background with primary color text for active items' => 'พื้นหลังไฮไลต์แบบนุ่มนวลพร้อมข้อความสีหลักสำหรับรายการที่ใช้งานอยู่',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'สีไฮไลท์อ่อนสำหรับพื้นหลังที่ให้ข้อมูล (เช่น หมวดหมู่ที่ใช้งาน Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'ข้อความสีอ่อน 2 สำหรับข้อมูลด้านอื่นๆ เช่น ลิงก์เข้าวอลล์ (ไลค์/แสดงความคิดเห็น) บล็อกตัวช่วยในแบบฟอร์ม ฯลฯ',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'สีข้อความอ่อน 3 สำหรับตัวแทน สรุปมุมมองตาราง ฯลฯ',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'คุณต้องอนุญาตให้ HumHub ดาวน์โหลด Google Fonts ในไฟล์การกำหนดค่า: {seeDocumentationLink}',
     'documentation' => 'เอกสารประกอบ',
     'see documentation' => 'ดูเอกสารประกอบ',
-    'Soft highlight background with primary color text for active items' => 'พื้นหลังไฮไลต์แบบนุ่มนวลพร้อมข้อความสีหลักสำหรับรายการที่ใช้งานอยู่',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'โลโก้ การนำทาง และเมนูบัญชีอยู่ในแถบเดียว หากไม่ได้เลือก คอมพิวเตอร์และแท็บเล็ตจะใช้แถบด้านบนมาตรฐานสองแถวของ HumHub ส่วนโทรศัพท์และแอปมือถือจะยังคงใช้แถบด้านบนแถวเดียวและเมนูด้านล่าง',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

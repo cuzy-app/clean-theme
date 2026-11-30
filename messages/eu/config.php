@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Berrezarri arrakastatsua!',
     'Secondary background color used for tabs, etc.' => 'Fitxetarako erabiltzen den bigarren mailako atzeko kolorea, etab.',
     'Secondary text color for some icons, buttons, etc.' => 'Bigarren mailako testuaren kolorea ikono, botoi eta abar batzuentzat.',
+    'Single-row top bar' => 'Errenkada bakarreko goiko barra',
+    'Soft highlight background with primary color text for active items' => 'Nabarmentze-atzeko plano leuna kolore nagusiko testuarekin elementu aktiboetarako',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Nabarmendu kolore leuna atzeko plano informatiboetarako (adibidez, Wiki aktiboko kategoria)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Testu bigunaren kolorea 2 alboko beste informaziorako, esate baterako, horman sartzeko estekak (atsegin dut/iruzkinak), inprimakietako laguntza-blokeak, etab.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Testu bigunaren kolorea 3 leku-marketarako, sareta-ikuspegiaren laburpena, etab.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub-i baimena eman behar diozu Google Fonts deskargatzeko konfigurazio fitxategian: {seeDocumentationLink}',
     'documentation' => 'dokumentazioa',
     'see documentation' => 'ikusi dokumentazioa',
-    'Soft highlight background with primary color text for active items' => 'Nabarmentze-atzeko plano leuna kolore nagusiko testuarekin elementu aktiboetarako',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipoa, nabigazioa eta kontuaren menua barra bakarrean. Markatuta ez badago, ordenagailu eta tabletetan HumHub-en bi errenkadako goiko barra estandarra erabiltzen da; telefonoek eta mugikorreko aplikazioak errenkada bakarreko goiko barra eta beheko menua mantentzen dituzte.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Ailosod yn llwyddiannus!',
     'Secondary background color used for tabs, etc.' => 'Lliw cefndir eilaidd a ddefnyddir ar gyfer tabiau, ac ati.',
     'Secondary text color for some icons, buttons, etc.' => 'Lliw testun eilaidd ar gyfer rhai eiconau, botymau, ac ati.',
+    'Single-row top bar' => 'Bar uchaf un rhes',
+    'Soft highlight background with primary color text for active items' => 'Cefndir amlygu meddal gyda thestun yn y lliw cynradd ar gyfer eitemau gweithredol',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Lliw uchafbwynt meddal ar gyfer cefndiroedd llawn gwybodaeth (ee categori gweithredol Wici)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Lliw testun meddal 2 ar gyfer gwybodaeth ochr arall fel dolenni mynediad wal (fel / sylw), blociau cymorth mewn ffurflenni, ac ati.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Lliw testun meddal 3 ar gyfer dalfannau, crynodeb golwg grid, ac ati.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Rhaid i chi awdurdodi HumHub i lawrlwytho Google Fonts yn y ffeil ffurfweddu: {seeDocumentationLink}',
     'documentation' => 'dogfennaeth',
     'see documentation' => 'gweler dogfennaeth',
-    'Soft highlight background with primary color text for active items' => 'Cefndir amlygu meddal gyda thestun yn y lliw cynradd ar gyfer eitemau gweithredol',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, llywio a dewislen y cyfrif mewn un bar. Os nad yw wedi\'i dicio, defnyddir bar uchaf safonol dwy res HumHub ar gyfrifiaduron a thabledi; mae ffonau a\'r ap symudol yn cadw\'r bar uchaf un rhes a\'r ddewislen waelod.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

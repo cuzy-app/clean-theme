@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Resetarea cu succes!',
     'Secondary background color used for tabs, etc.' => 'Culoarea secundară de fundal folosită pentru file etc.',
     'Secondary text color for some icons, buttons, etc.' => 'Culoarea secundară a textului pentru unele pictograme, butoane etc.',
+    'Single-row top bar' => 'Bară superioară pe un singur rând',
+    'Soft highlight background with primary color text for active items' => 'Fundal de evidențiere discret cu text în culoarea primară pentru elementele active',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Culoare de evidențiere moale pentru fundaluri informative (de exemplu, categoria activă Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Culoarea textului moale 2 pentru alte informații laterale, cum ar fi link-uri de intrare pe perete (like/comentare), blocuri de ajutor în formulare etc.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Culoarea textului moale 3 pentru substituenți, rezumatul vizualizării grilei etc.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Trebuie să autorizați HumHub să descarce fonturi Google în fișierul de configurare: {seeDocumentationLink}',
     'documentation' => 'documentație',
     'see documentation' => 'vezi documentatia',
-    'Soft highlight background with primary color text for active items' => 'Fundal de evidențiere discret cu text în culoarea primară pentru elementele active',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigare și meniul contului într-o singură bară. Dacă nu este bifată, pe computere și tablete se folosește bara superioară standard HumHub pe două rânduri; telefoanele și aplicația mobilă păstrează bara superioară pe un singur rând și meniul de jos.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

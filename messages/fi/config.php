@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Nollaus onnistui!',
     'Secondary background color used for tabs, etc.' => 'Toissijainen taustaväri, jota käytetään välilehdissä jne.',
     'Secondary text color for some icons, buttons, etc.' => 'Toissijainen tekstin väri joillekin kuvakkeille, painikkeille jne.',
+    'Single-row top bar' => 'Yksirivinen yläpalkki',
+    'Soft highlight background with primary color text for active items' => 'Pehmeä korostustausta ja ensisijaisen värin teksti aktiivisille kohteille',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Pehmeä korostusväri informatiivisille taustoille (esim. Wikin aktiivinen luokka)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Pehmeä tekstin väri 2 muille sivutiedoille, kuten seinän sisääntulolinkeille (tykkää/kommentoi), lomakkeiden apulohkoille jne.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Pehmeä tekstin väri 3 paikkamerkeillä, ruudukkonäkymän yhteenvedolla jne.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Sinun on valtuutettava HumHub lataamaan Google Fonts määritystiedostossa: {seeDocumentationLink}',
     'documentation' => 'dokumentointi',
     'see documentation' => 'katso dokumentaatio',
-    'Soft highlight background with primary color text for active items' => 'Pehmeä korostustausta ja ensisijaisen värin teksti aktiivisille kohteille',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigointi ja tilivalikko yhdessä palkissa. Jos valintaa ei ole tehty, tietokoneilla ja tableteilla käytetään HumHubin tavallista kaksirivistä yläpalkkia; puhelimet ja mobiilisovellus säilyttävät yksirivisen yläpalkin ja alavalikon.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

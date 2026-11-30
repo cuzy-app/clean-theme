@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Đặt lại thành công!',
     'Secondary background color used for tabs, etc.' => 'Màu nền phụ được sử dụng cho các tab, v.v.',
     'Secondary text color for some icons, buttons, etc.' => 'Màu văn bản phụ cho một số biểu tượng, nút, v.v.',
+    'Single-row top bar' => 'Thanh trên cùng một hàng',
+    'Soft highlight background with primary color text for active items' => 'Nền làm nổi bật nhẹ với chữ màu chính cho các mục đang hoạt động',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Màu nổi bật nhẹ nhàng cho nền thông tin (ví dụ: danh mục hoạt động Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Màu văn bản mềm 2 dành cho các thông tin phụ khác như liên kết vào tường (thích/bình luận), khối trợ giúp trong biểu mẫu, v.v.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Màu văn bản mềm 3 cho chỗ giữ chỗ, tóm tắt chế độ xem lưới, v.v.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Bạn phải cho phép HumHub tải xuống Google Fonts trong tệp cấu hình: {seeDocumentationLink}',
     'documentation' => 'tài liệu',
     'see documentation' => 'xem tài liệu',
-    'Soft highlight background with primary color text for active items' => 'Nền làm nổi bật nhẹ với chữ màu chính cho các mục đang hoạt động',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, điều hướng và menu tài khoản trong một thanh. Nếu không được chọn, thanh trên cùng hai hàng tiêu chuẩn của HumHub được dùng trên máy tính và máy tính bảng; điện thoại và ứng dụng di động vẫn giữ thanh trên cùng một hàng và menu dưới.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

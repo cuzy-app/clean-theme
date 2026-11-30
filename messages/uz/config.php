@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Qayta tiklash muvaffaqiyatli!',
     'Secondary background color used for tabs, etc.' => 'Yorliqlar va boshqalar uchun ishlatiladigan ikkinchi darajali fon rangi.',
     'Secondary text color for some icons, buttons, etc.' => 'Ba\'zi piktogrammalar, tugmalar va boshqalar uchun ikkinchi darajali matn rangi.',
+    'Single-row top bar' => 'Bir qatorli yuqori panel',
+    'Soft highlight background with primary color text for active items' => 'Faol elementlar uchun asosiy rangdagi matnli yumshoq ajratish foni',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Ma\'lumot beruvchi fon uchun yumshoq ta\'kidlash rangi (masalan, Wiki faol toifasi)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Devorga kirish havolalari (like/izoh), shakllardagi yordam bloklari va h.k. kabi boshqa yon ma\'lumotlar uchun yumshoq matn rangi 2.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'To\'ldiruvchilar uchun yumshoq matn rangi 3, to\'r ko\'rinishi xulosasi va boshqalar.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub-ga Google shriftlarini konfiguratsiya faylida yuklab olish uchun ruxsat berishingiz kerak: {seeDocumentationLink}',
     'documentation' => 'hujjatlar',
     'see documentation' => 'hujjatlarga qarang',
-    'Soft highlight background with primary color text for active items' => 'Faol elementlar uchun asosiy rangdagi matnli yumshoq ajratish foni',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigatsiya va hisob menyusi bitta panelda. Belgilanmagan bo\'lsa, kompyuter va planshetlarda HumHub\'ning standart ikki qatorli yuqori paneli ishlatiladi; telefonlar va mobil ilova bir qatorli yuqori panel va pastki menyuni saqlaydi.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

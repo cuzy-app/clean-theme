@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Nulstilling lykkedes!',
     'Secondary background color used for tabs, etc.' => 'Sekundær baggrundsfarve brugt til faner osv.',
     'Secondary text color for some icons, buttons, etc.' => 'Sekundær tekstfarve for nogle ikoner, knapper osv.',
+    'Single-row top bar' => 'Toplinje i én række',
+    'Soft highlight background with primary color text for active items' => 'Blød fremhævningsbaggrund med tekst i primærfarven for aktive elementer',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Blød højlysfarve til informative baggrunde (f.eks. Wiki aktiv kategori)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Blød tekstfarve 2 til anden sideinformation såsom links til vægindgange (synes godt om/kommentere), hjælpeblokke i formularer osv.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Blød tekstfarve 3 til pladsholdere, oversigt over gittervisning osv.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Du skal give HumHub tilladelse til at downloade Google Fonts i konfigurationsfilen: {seeDocumentationLink}',
     'documentation' => 'dokumentation',
     'see documentation' => 'se dokumentation',
-    'Soft highlight background with primary color text for active items' => 'Blød fremhævningsbaggrund med tekst i primærfarven for aktive elementer',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigation og kontomenu i én bjælke. Hvis den ikke er markeret, bruges HumHubs standard toplinje i to rækker på computere og tablets; telefoner og mobilappen beholder toplinjen i én række og bundmenuen.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

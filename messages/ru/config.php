@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Сброс успешен!',
     'Secondary background color used for tabs, etc.' => 'Вторичный цвет фона, используемый для вкладок и т. д.',
     'Secondary text color for some icons, buttons, etc.' => 'Дополнительный цвет текста для некоторых значков, кнопок и т. д.',
+    'Single-row top bar' => 'Верхняя панель в одну строку',
+    'Soft highlight background with primary color text for active items' => 'Мягкий фон выделения с текстом основного цвета для активных элементов',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Мягкий цвет выделения для информативного фона (например, активная категория Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Цвет мягкого текста 2 для другой дополнительной информации, такой как ссылки на стены (например, комментарии), блоки помощи в формах и т. д.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Цвет мягкого текста 3 для заполнителей, сводки в виде сетки и т. д.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Вам необходимо разрешить HumHub загружать шрифты Google в файле конфигурации: {seeDocumentationLink}',
     'documentation' => 'документация',
     'see documentation' => 'см. документацию',
-    'Soft highlight background with primary color text for active items' => 'Мягкий фон выделения с текстом основного цвета для активных элементов',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Логотип, навигация и меню учётной записи в одной панели. Если не отмечено, на компьютерах и планшетах используется стандартная верхняя панель HumHub в две строки; телефоны и мобильное приложение сохраняют верхнюю панель в одну строку и нижнее меню.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

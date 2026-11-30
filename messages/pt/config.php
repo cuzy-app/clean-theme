@@ -68,6 +68,8 @@ return [
     'Reset successful!' => 'Reposição bem-sucedida!',
     'Secondary background color used for tabs, etc.' => 'Cor de fundo secundária usada para separadores, etc.',
     'Secondary text color for some icons, buttons, etc.' => 'Cor de texto secundária para alguns ícones, botões, etc.',
+    'Single-row top bar' => 'Barra superior numa só linha',
+    'Soft highlight background with primary color text for active items' => 'Fundo de destaque suave com texto na cor primária para itens ativos',
     'Soft highlight color for informative backgrounds (e.g. Wiki active category)' => 'Cor de destaque suave para fundos informativos (por exemplo, categoria ativa do Wiki)',
     'Soft text color 2 for other side information like wall entry links (like/comment), help blocks in forms, etc.' => 'Cor de texto suave 2 para outras informações secundárias, como ligações das entradas do mural (gostar/comentar), blocos de ajuda em formulários, etc.',
     'Soft text color 3 for placeholders, grid view summary, etc.' => 'Cor de texto suave 3 para marcadores de posição, resumo da vista em grelha, etc.',
@@ -82,5 +84,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Tens de autorizar o HumHub a descarregar as Google Fonts no ficheiro de configuração: {seeDocumentationLink}',
     'documentation' => 'documentação',
     'see documentation' => 'ver documentação',
-    'Soft highlight background with primary color text for active items' => 'Fundo de destaque suave com texto na cor primária para itens ativos',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logótipo, navegação e menu da conta numa só barra. Se não estiver selecionada, é utilizada a barra superior padrão de duas linhas do HumHub em computadores e tablets; os telemóveis e a aplicação móvel mantêm a barra superior numa só linha e o menu inferior.',
+    'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
+    'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];
