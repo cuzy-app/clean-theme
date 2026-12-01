@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Items gecentreerd',
     'Items grouped on the left' => 'Items gegroepeerd aan de linkerkant',
     'Items grouped on the right' => 'Items gegroepeerd aan de rechterkant',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigatie en accountmenu in één balk. Indien niet aangevinkt, wordt op computers en tablets de standaard bovenbalk van HumHub met twee rijen gebruikt; telefoons en de mobiele app behouden de bovenbalk op één rij en het ondermenu.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Hoofdachtergrondkleur die in contrast moet staan met de hoofd-, secundaire en andere tekstkleuren',
     'Main color for links' => 'Hoofdkleur voor links',
     'Main content container width' => 'Breedte van de hoofdinhoudcontainer',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'U moet HumHub toestemming geven om Google Fonts te downloaden in het configuratiebestand: {seeDocumentationLink}',
     'documentation' => 'documentatie',
     'see documentation' => 'zie documentatie',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigatie en accountmenu in één balk. Indien niet aangevinkt, wordt op computers en tablets de standaard bovenbalk van HumHub met twee rijen gebruikt; telefoons en de mobiele app behouden de bovenbalk op één rij en het ondermenu.',
+    'Hide the text of the top menu buttons on large screens' => 'Tekst van de knoppen van het bovenmenu verbergen op grote schermen',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Alleen de pictogrammen worden getoond, de tekst verschijnt wanneer de muis boven een knop is.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elemek középre állítva',
     'Items grouped on the left' => 'Az elemek a bal oldalon csoportosítva',
     'Items grouped on the right' => 'Az elemek a jobb oldalon csoportosítva',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logó, navigáció és fiókmenü egy sávban. Ha nincs bejelölve, számítógépeken és táblagépeken a HumHub szabványos kétsoros felső sávja jelenik meg; a telefonok és a mobilalkalmazás megtartják az egysoros felső sávot és az alsó menüt.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Fő háttérszín, amelynek kontrasztban kell lennie a fő, a másodlagos és más szövegszínekkel',
     'Main color for links' => 'A hivatkozások fő színe',
     'Main content container width' => 'A fő tartalomtároló szélessége',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Engedélyeznie kell a HumHubot a Google Fonts letöltéséhez a konfigurációs fájlban: {seeDocumentationLink}',
     'documentation' => 'dokumentáció',
     'see documentation' => 'lásd a dokumentációt',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logó, navigáció és fiókmenü egy sávban. Ha nincs bejelölve, számítógépeken és táblagépeken a HumHub szabványos kétsoros felső sávja jelenik meg; a telefonok és a mobilalkalmazás megtartják az egysoros felső sávot és az alsó menüt.',
+    'Hide the text of the top menu buttons on large screens' => 'A felső menü gombjainak szövege elrejtve nagy képernyőn',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Csak az ikonok látszanak, a szöveg akkor jelenik meg, amikor az egér egy gomb fölött van.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Eitemau wedi\'u canoli',
     'Items grouped on the left' => 'Eitemau wedi\'u grwpio ar y chwith',
     'Items grouped on the right' => 'Eitemau wedi\'u grwpio ar y dde',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, llywio a dewislen y cyfrif mewn un bar. Os nad yw wedi\'i dicio, defnyddir bar uchaf safonol dwy res HumHub ar gyfrifiaduron a thabledi; mae ffonau a\'r ap symudol yn cadw\'r bar uchaf un rhes a\'r ddewislen waelod.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Prif liw cefndir a ddylai fod mewn cyferbyniad â lliwiau prif, eilaidd a lliwiau eraill y testun',
     'Main color for links' => 'Prif liw ar gyfer dolenni',
     'Main content container width' => 'Lled cynhwysydd prif gynnwys',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Rhaid i chi awdurdodi HumHub i lawrlwytho Google Fonts yn y ffeil ffurfweddu: {seeDocumentationLink}',
     'documentation' => 'dogfennaeth',
     'see documentation' => 'gweler dogfennaeth',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, llywio a dewislen y cyfrif mewn un bar. Os nad yw wedi\'i dicio, defnyddir bar uchaf safonol dwy res HumHub ar gyfrifiaduron a thabledi; mae ffonau a\'r ap symudol yn cadw\'r bar uchaf un rhes a\'r ddewislen waelod.',
+    'Hide the text of the top menu buttons on large screens' => 'Cuddio testun botymau’r ddewislen uchaf ar sgriniau mawr',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Dim ond yr eiconau a ddangosir, mae’r testun yn ymddangos pan fydd y llygoden dros fotwm.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

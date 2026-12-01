@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Vipengee vilivyowekwa katikati',
     'Items grouped on the left' => 'Vipengee vilivyowekwa kwenye makundi upande wa kushoto',
     'Items grouped on the right' => 'Vipengee vilivyowekwa kwenye makundi upande wa kulia',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Nembo, urambazaji na menyu ya akaunti katika upau mmoja. Ikiwa haijachaguliwa, upau wa juu wa kawaida wa HumHub wenye safu mbili hutumika kwenye kompyuta na kompyuta kibao; simu na programu ya simu huhifadhi upau wa juu wa safu moja na menyu ya chini.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Rangi kuu ya mandharinyuma ambayo inapaswa kuwa tofauti na rangi kuu, sekondari na maandishi mengine',
     'Main color for links' => 'Rangi kuu kwa viungo',
     'Main content container width' => 'Upana wa chombo kikuu cha maudhui',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Lazima uidhinishe HumHub kupakua Fonti za Google katika faili ya usanidi: {seeDocumentationLink}',
     'documentation' => 'nyaraka',
     'see documentation' => 'tazama nyaraka',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Nembo, urambazaji na menyu ya akaunti katika upau mmoja. Ikiwa haijachaguliwa, upau wa juu wa kawaida wa HumHub wenye safu mbili hutumika kwenye kompyuta na kompyuta kibao; simu na programu ya simu huhifadhi upau wa juu wa safu moja na menyu ya chini.',
+    'Hide the text of the top menu buttons on large screens' => 'Ficha maandishi ya vitufe vya menyu ya juu kwenye skrini kubwa',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Aikoni pekee ndizo huonyeshwa, maandishi huonekana kipanya kikiwa juu ya kitufe.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

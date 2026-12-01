@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Елементите са центрирани',
     'Items grouped on the left' => 'Елементите са групирани отляво',
     'Items grouped on the right' => 'Елементите са групирани вдясно',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Лого, навигация и меню на профила в една лента. Ако не е отметнато, на компютри и таблети се използва стандартната горна лента на HumHub на два реда; телефоните и мобилното приложение запазват горната лента на един ред и долното меню.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Основен цвят на фона, който трябва да е в контраст с основния, вторичния и други текстови цветове',
     'Main color for links' => 'Основен цвят за връзки',
     'Main content container width' => 'Ширина на контейнера за основно съдържание',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Трябва да упълномощите HumHub да изтегли Google Fonts в конфигурационния файл: {seeDocumentationLink}',
     'documentation' => 'документация',
     'see documentation' => 'вижте документацията',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Лого, навигация и меню на профила в една лента. Ако не е отметнато, на компютри и таблети се използва стандартната горна лента на HumHub на два реда; телефоните и мобилното приложение запазват горната лента на един ред и долното меню.',
+    'Hide the text of the top menu buttons on large screens' => 'Скриване на текста на бутоните в горното меню на големи екрани',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Показват се само иконите, текстът се появява, когато мишката е върху бутон.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

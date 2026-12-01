@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Stavke centrirane',
     'Items grouped on the left' => 'Stavke grupirane na lijevoj strani',
     'Items grouped on the right' => 'Stavke grupirane s desne strane',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigacija i izbornik računa u jednoj traci. Ako nije označeno, na računalima i tabletima koristi se standardna HumHub gornja traka u dva reda; telefoni i mobilna aplikacija zadržavaju gornju traku u jednom redu i donji izbornik.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Glavna boja pozadine koja treba biti u kontrastu s glavnom, sekundarnom i ostalim bojama teksta',
     'Main color for links' => 'Glavna boja za veze',
     'Main content container width' => 'Širina spremnika glavnog sadržaja',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Morate ovlastiti HumHub za preuzimanje Google Fontova u konfiguracijskoj datoteci: {seeDocumentationLink}',
     'documentation' => 'dokumentacija',
     'see documentation' => 'pogledajte dokumentaciju',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigacija i izbornik računa u jednoj traci. Ako nije označeno, na računalima i tabletima koristi se standardna HumHub gornja traka u dva reda; telefoni i mobilna aplikacija zadržavaju gornju traku u jednom redu i donji izbornik.',
+    'Hide the text of the top menu buttons on large screens' => 'Sakrij tekst gumba gornjeg izbornika na velikim zaslonima',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Prikazuju se samo ikone, tekst se pojavljuje kada je miš iznad gumba.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

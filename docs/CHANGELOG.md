@@ -3,7 +3,8 @@ Changelog
 
 2.7.0 (Unreleased)
 ------------------
-- Enh: New "Single-row top bar" option (Top menu), checked by default. If unchecked, the standard two-row top bar of HumHub, with the HumHub core look, is used on computers and tablets, with the top menu colors of the configuration (the top bar height, button font size and navigation alignment options are then hidden); phones and the mobile app keep the single-row top bar and the bottom menu (the top bar is chosen from the device, so a resized window keeps a working top bar until the next page load). With the two-row top bar, the `--hh-ct-top-bar-height` CSS variable is the height of both rows (100px), for child themes positioning elements below it
+- Enh: New "Single-row top bar" option (Top menu), checked by default. If unchecked, the standard two-row top bar of HumHub, with the HumHub core look, is used on computers and tablets, with the top menu colors of the configuration on its second row (the top bar height, button font size and navigation alignment options are then hidden); phones and the mobile app keep the single-row top bar and the bottom menu (the top bar is chosen from the device, so a resized window keeps a working top bar until the next page load). With the two-row top bar, the `--hh-ct-top-bar-height` CSS variable is the height of both rows (100px), for child themes positioning elements below it
+- Enh: New "Hide the text of the top menu buttons on large screens" option (Top menu), off by default: from 768px wide, the top menu buttons show only their icon, and their text appears in a tooltip when the mouse is over them (both top bars)
 
 2.6.1 (November 25, 2026)
 ------------------

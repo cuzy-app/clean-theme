@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elementlar markazlashtirilgan',
     'Items grouped on the left' => 'Chap tomonda guruhlangan elementlar',
     'Items grouped on the right' => 'O\'ng tomonda guruhlangan elementlar',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigatsiya va hisob menyusi bitta panelda. Belgilanmagan bo\'lsa, kompyuter va planshetlarda HumHub\'ning standart ikki qatorli yuqori paneli ishlatiladi; telefonlar va mobil ilova bir qatorli yuqori panel va pastki menyuni saqlaydi.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Asosiy, ikkinchi darajali va boshqa matn ranglaridan farqli bo\'lishi kerak bo\'lgan asosiy fon rangi',
     'Main color for links' => 'Havolalar uchun asosiy rang',
     'Main content container width' => 'Asosiy tarkib konteyner kengligi',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub-ga Google shriftlarini konfiguratsiya faylida yuklab olish uchun ruxsat berishingiz kerak: {seeDocumentationLink}',
     'documentation' => 'hujjatlar',
     'see documentation' => 'hujjatlarga qarang',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigatsiya va hisob menyusi bitta panelda. Belgilanmagan bo\'lsa, kompyuter va planshetlarda HumHub\'ning standart ikki qatorli yuqori paneli ishlatiladi; telefonlar va mobil ilova bir qatorli yuqori panel va pastki menyuni saqlaydi.',
+    'Hide the text of the top menu buttons on large screens' => 'Katta ekranlarda yuqori menyu tugmalari matnini yashirish',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Faqat belgilar ko\'rsatiladi, sichqoncha tugma ustida bo\'lganda matn paydo bo\'ladi.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

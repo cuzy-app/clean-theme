@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Atik santre',
     'Items grouped on the left' => 'Atik gwoupe sou bò gòch la',
     'Items grouped on the right' => 'Atik gwoupe sou bò dwat la',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigasyon ak meni kont lan nan yon sèl ba. Si li pa koche, yo itilize ba anlè estanda HumHub ki gen de ranje a sou òdinatè ak tablèt; telefòn ak aplikasyon mobil la kenbe ba anlè yon sèl ranje a ak meni anba a.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Koulè background prensipal ki ta dwe nan kontras ak koulè prensipal, segondè ak lòt tèks',
     'Main color for links' => 'Koulè prensipal pou lyen yo',
     'Main content container width' => 'Lajè veso kontni prensipal la',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Ou dwe otorize HumHub pou telechaje Google Fonts nan fichye konfigirasyon an: {seeDocumentationLink}',
     'documentation' => 'dokimantasyon',
     'see documentation' => 'gade dokimantasyon',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigasyon ak meni kont lan nan yon sèl ba. Si li pa koche, yo itilize ba anlè estanda HumHub ki gen de ranje a sou òdinatè ak tablèt; telefòn ak aplikasyon mobil la kenbe ba anlè yon sèl ranje a ak meni anba a.',
+    'Hide the text of the top menu buttons on large screens' => 'Kache tèks bouton meni anlè yo sou gwo ekran',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Se sèlman ikòn yo ki parèt, tèks la parèt lè sourit la sou yon bouton.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

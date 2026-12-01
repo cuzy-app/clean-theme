@@ -47,6 +47,7 @@ return [
     'Items centered' => 'פריטים ממורכזים',
     'Items grouped on the left' => 'פריטים מקובצים משמאל',
     'Items grouped on the right' => 'פריטים מקובצים מימין',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'לוגו, ניווט ותפריט החשבון בסרגל אחד. אם האפשרות לא מסומנת, במחשבים ובטאבלטים נעשה שימוש בסרגל העליון הרגיל של HumHub בשתי שורות; טלפונים והאפליקציה לנייד שומרים על הסרגל העליון בשורה אחת ועל התפריט התחתון.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'צבע רקע ראשי שאמור להיות מנוגד לצבעי טקסט ראשיים, משניים ואחרים',
     'Main color for links' => 'צבע ראשי לקישורים',
     'Main content container width' => 'רוחב מיכל תוכן עיקרי',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'עליך לאשר ל-HumHub להוריד גופנים של Google בקובץ התצורה: {seeDocumentationLink}',
     'documentation' => 'תיעוד',
     'see documentation' => 'ראה תיעוד',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'לוגו, ניווט ותפריט החשבון בסרגל אחד. אם האפשרות לא מסומנת, במחשבים ובטאבלטים נעשה שימוש בסרגל העליון הרגיל של HumHub בשתי שורות; טלפונים והאפליקציה לנייד שומרים על הסרגל העליון בשורה אחת ועל התפריט התחתון.',
+    'Hide the text of the top menu buttons on large screens' => 'הסתרת הטקסט של לחצני התפריט העליון במסכים גדולים',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'מוצגים רק הסמלים, והטקסט מופיע כשהעכבר מעל לחצן.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

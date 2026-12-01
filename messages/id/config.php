@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Item terpusat',
     'Items grouped on the left' => 'Item dikelompokkan di sebelah kiri',
     'Items grouped on the right' => 'Item dikelompokkan di sebelah kanan',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigasi, dan menu akun dalam satu bilah. Jika tidak dicentang, bilah atas standar dua baris HumHub digunakan di komputer dan tablet; ponsel dan aplikasi seluler tetap menggunakan bilah atas satu baris dan menu bawah.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Warna latar belakang utama yang harus kontras dengan warna utama, sekunder, dan warna teks lainnya',
     'Main color for links' => 'Warna utama untuk tautan',
     'Main content container width' => 'Lebar wadah konten utama',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Anda harus mengizinkan HumHub untuk mengunduh Google Fonts dalam file konfigurasi: {seeDocumentationLink}',
     'documentation' => 'dokumentasi',
     'see documentation' => 'lihat dokumentasi',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigasi, dan menu akun dalam satu bilah. Jika tidak dicentang, bilah atas standar dua baris HumHub digunakan di komputer dan tablet; ponsel dan aplikasi seluler tetap menggunakan bilah atas satu baris dan menu bawah.',
+    'Hide the text of the top menu buttons on large screens' => 'Sembunyikan teks tombol menu atas di layar besar',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Hanya ikon yang ditampilkan, teks muncul saat mouse berada di atas tombol.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

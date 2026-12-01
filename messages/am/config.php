@@ -47,6 +47,7 @@ return [
     'Items centered' => 'ያማከለ',
     'Items grouped on the left' => 'በግራ በኩል የተቧደኑ ዕቃዎች',
     'Items grouped on the right' => 'በቀኝ በኩል የተቧደኑ ዕቃዎች',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'አርማ፣ ዳሰሳ እና የመለያ ምናሌ በአንድ አሞሌ ውስጥ። ምልክት ካልተደረገበት፣ የHumHub መደበኛ ባለ ሁለት ረድፍ የላይኛው አሞሌ በኮምፒውተሮች እና በታብሌቶች ላይ ጥቅም ላይ ይውላል፤ ስልኮች እና የሞባይል መተግበሪያው ባለ አንድ ረድፍ የላይኛውን አሞሌ እና የታችኛውን ምናሌ ይይዛሉ።',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'ዋናው የጀርባ ቀለም ከዋናው, ሁለተኛ ደረጃ እና ሌሎች የጽሑፍ ቀለሞች ጋር ተቃራኒ መሆን አለበት',
     'Main color for links' => 'ለአገናኞች ዋናው ቀለም',
     'Main content container width' => 'የዋና ይዘት መያዣ ስፋት',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'ጉግል ፎንቶችን በማዋቀር ፋይሉ ውስጥ እንዲያወርድ HumHub መፍቀድ አለብህ {seeDocumentationLink}',
     'documentation' => 'ሰነዶች',
     'see documentation' => 'ሰነዶችን ይመልከቱ',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'አርማ፣ ዳሰሳ እና የመለያ ምናሌ በአንድ አሞሌ ውስጥ። ምልክት ካልተደረገበት፣ የHumHub መደበኛ ባለ ሁለት ረድፍ የላይኛው አሞሌ በኮምፒውተሮች እና በታብሌቶች ላይ ጥቅም ላይ ይውላል፤ ስልኮች እና የሞባይል መተግበሪያው ባለ አንድ ረድፍ የላይኛውን አሞሌ እና የታችኛውን ምናሌ ይይዛሉ።',
+    'Hide the text of the top menu buttons on large screens' => 'በትልልቅ ማያ ገጾች ላይ የላይኛው ምናሌ አዝራሮችን ጽሑፍ ደብቅ',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'አዶዎቹ ብቻ ይታያሉ፣ ጽሑፉ መዳፊቱ በአዝራር ላይ ሲሆን ይታያል።',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

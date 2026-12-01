@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Ставке центриране',
     'Items grouped on the left' => 'Ставке груписане на левој страни',
     'Items grouped on the right' => 'Ставке груписане на десној страни',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Лого, навигација и мени налога у једној траци. Ако није означено, на рачунарима и таблетима користи се стандардна HumHub горња трака у два реда; телефони и мобилна апликација задржавају горњу траку у једном реду и доњи мени.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Главна боја позадине која треба да буде у контрасту са главном, секундарном и другим бојама текста',
     'Main color for links' => 'Главна боја за везе',
     'Main content container width' => 'Ширина контејнера за главни садржај',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Морате овластити ХумХуб да преузме Гоогле фонтове у конфигурационој датотеци: {seeDocumentationLink}',
     'documentation' => 'документацију',
     'see documentation' => 'види документацију',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Лого, навигација и мени налога у једној траци. Ако није означено, на рачунарима и таблетима користи се стандардна HumHub горња трака у два реда; телефони и мобилна апликација задржавају горњу траку у једном реду и доњи мени.',
+    'Hide the text of the top menu buttons on large screens' => 'Сакриј текст дугмади горњег менија на великим екранима',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Приказују се само иконе, текст се појављује када је миш изнад дугмета.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

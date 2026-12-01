@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Zentratuta dauden elementuak',
     'Items grouped on the left' => 'Ezkerrean bildutako elementuak',
     'Items grouped on the right' => 'Eskuinean bildutako elementuak',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipoa, nabigazioa eta kontuaren menua barra bakarrean. Markatuta ez badago, ordenagailu eta tabletetan HumHub-en bi errenkadako goiko barra estandarra erabiltzen da; telefonoek eta mugikorreko aplikazioak errenkada bakarreko goiko barra eta beheko menua mantentzen dituzte.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Atzeko planoko kolore nagusia, testuaren kolore nagusi, sekundario eta beste kolore batzuekin kontrastea izan behar duena',
     'Main color for links' => 'Esteketarako kolore nagusia',
     'Main content container width' => 'Edukiontzi nagusiaren zabalera',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub-i baimena eman behar diozu Google Fonts deskargatzeko konfigurazio fitxategian: {seeDocumentationLink}',
     'documentation' => 'dokumentazioa',
     'see documentation' => 'ikusi dokumentazioa',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipoa, nabigazioa eta kontuaren menua barra bakarrean. Markatuta ez badago, ordenagailu eta tabletetan HumHub-en bi errenkadako goiko barra estandarra erabiltzen da; telefonoek eta mugikorreko aplikazioak errenkada bakarreko goiko barra eta beheko menua mantentzen dituzte.',
+    'Hide the text of the top menu buttons on large screens' => 'Ezkutatu goiko menuko botoien testua pantaila handietan',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Ikonoak bakarrik erakusten dira; testua sagua botoi baten gainean dagoenean agertzen da.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

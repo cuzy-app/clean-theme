@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Itens centrados',
     'Items grouped on the left' => 'Itens agrupados à esquerda',
     'Items grouped on the right' => 'Itens agrupados à direita',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logótipo, navegação e menu da conta numa só barra. Se não estiver selecionada, é utilizada a barra superior padrão de duas linhas do HumHub em computadores e tablets; os telemóveis e a aplicação móvel mantêm a barra superior numa só linha e o menu inferior.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Cor de fundo principal que deve contrastar com as cores principal, secundária e outras cores do texto',
     'Main color for links' => 'Cor principal para ligações',
     'Main content container width' => 'Largura do contentor de conteúdo principal',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Tens de autorizar o HumHub a descarregar as Google Fonts no ficheiro de configuração: {seeDocumentationLink}',
     'documentation' => 'documentação',
     'see documentation' => 'ver documentação',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logótipo, navegação e menu da conta numa só barra. Se não estiver selecionada, é utilizada a barra superior padrão de duas linhas do HumHub em computadores e tablets; os telemóveis e a aplicação móvel mantêm a barra superior numa só linha e o menu inferior.',
+    'Hide the text of the top menu buttons on large screens' => 'Ocultar o texto dos botões do menu superior em ecrãs grandes',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Apenas os ícones são mostrados; o texto aparece quando o rato está sobre um botão.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

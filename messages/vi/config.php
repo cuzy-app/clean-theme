@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Các mục được căn giữa',
     'Items grouped on the left' => 'Các mục được nhóm ở bên trái',
     'Items grouped on the right' => 'Các mục được nhóm ở bên phải',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, điều hướng và menu tài khoản trong một thanh. Nếu không được chọn, thanh trên cùng hai hàng tiêu chuẩn của HumHub được dùng trên máy tính và máy tính bảng; điện thoại và ứng dụng di động vẫn giữ thanh trên cùng một hàng và menu dưới.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Màu nền chính phải tương phản với màu văn bản chính, phụ và các màu văn bản khác',
     'Main color for links' => 'Màu chính cho liên kết',
     'Main content container width' => 'Chiều rộng vùng chứa nội dung chính',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Bạn phải cho phép HumHub tải xuống Google Fonts trong tệp cấu hình: {seeDocumentationLink}',
     'documentation' => 'tài liệu',
     'see documentation' => 'xem tài liệu',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, điều hướng và menu tài khoản trong một thanh. Nếu không được chọn, thanh trên cùng hai hàng tiêu chuẩn của HumHub được dùng trên máy tính và máy tính bảng; điện thoại và ứng dụng di động vẫn giữ thanh trên cùng một hàng và menu dưới.',
+    'Hide the text of the top menu buttons on large screens' => 'Ẩn văn bản của các nút menu trên cùng trên màn hình lớn',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Chỉ hiển thị biểu tượng, văn bản xuất hiện khi di chuột lên một nút.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Éléments centrés',
     'Items grouped on the left' => 'Éléments regroupés à gauche',
     'Items grouped on the right' => 'Éléments regroupés à droite',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigation et menu du compte dans une seule barre. Si décoché, la barre supérieure standard de HumHub sur deux lignes est utilisée sur les ordinateurs et tablettes ; les téléphones et l\'application mobile gardent la barre supérieure sur une seule ligne et le menu inférieur.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Couleur d\'arrière-plan principale qui doit contraster avec les couleurs principales, secondaires et autres du texte',
     'Main color for links' => 'Couleur principale des liens',
     'Main content container width' => 'Largeur du conteneur de contenu principal',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Vous devez autoriser HumHub à télécharger les polices Google dans le fichier de configuration : {seeDocumentationLink}',
     'documentation' => 'documentation',
     'see documentation' => 'voir la documentation',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigation et menu du compte dans une seule barre. Si décoché, la barre supérieure standard de HumHub sur deux lignes est utilisée sur les ordinateurs et tablettes ; les téléphones et l\'application mobile gardent la barre supérieure sur une seule ligne et le menu inférieur.',
+    'Hide the text of the top menu buttons on large screens' => 'Masquer le texte des boutons du menu supérieur sur les grands écrans',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Seules les icônes sont affichées, le texte apparaît au survol d\'un bouton avec la souris.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => '项目居中',
     'Items grouped on the left' => '项目分组在左侧',
     'Items grouped on the right' => '项目分组在右侧',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '徽标、导航和账户菜单位于同一栏中。如果未勾选，电脑和平板电脑将使用 HumHub 标准的两行顶栏；手机和移动应用保留单行顶栏和底部菜单。',
     'Main background color which should be in contrast with main, secondary and other text colors' => '主背景颜色应与主色、次色和其他文本颜色形成对比',
     'Main color for links' => '链接的主色',
     'Main content container width' => '主要内容容器宽度',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => '您必须在配置文件中授权HumHub下载Google字体： {seeDocumentationLink}',
     'documentation' => '文档',
     'see documentation' => '查看文档',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '徽标、导航和账户菜单位于同一栏中。如果未勾选，电脑和平板电脑将使用 HumHub 标准的两行顶栏；手机和移动应用保留单行顶栏和底部菜单。',
+    'Hide the text of the top menu buttons on large screens' => '在大屏幕上隐藏顶部菜单按钮的文字',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => '仅显示图标，鼠标悬停在按钮上时显示文字。',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

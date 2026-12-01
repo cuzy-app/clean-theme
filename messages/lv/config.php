@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Vienumi centrēti',
     'Items grouped on the left' => 'Vienumi sagrupēti kreisajā pusē',
     'Items grouped on the right' => 'Vienumi grupēti labajā pusē',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotips, navigācija un konta izvēlne vienā joslā. Ja nav atzīmēts, datoros un planšetdatoros tiek izmantota HumHub standarta divu rindu augšējā josla; tālruņos un mobilajā lietotnē saglabājas vienas rindas augšējā josla un apakšējā izvēlne.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Galvenā fona krāsa, kurai jābūt pretstatā galvenajai, sekundārajai un citām teksta krāsām',
     'Main color for links' => 'Galvenā saišu krāsa',
     'Main content container width' => 'Galvenā satura konteinera platums',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Jums ir jāpilnvaro HumHub lejupielādēt Google fontus konfigurācijas failā: {seeDocumentationLink}',
     'documentation' => 'dokumentācija',
     'see documentation' => 'skatiet dokumentāciju',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotips, navigācija un konta izvēlne vienā joslā. Ja nav atzīmēts, datoros un planšetdatoros tiek izmantota HumHub standarta divu rindu augšējā josla; tālruņos un mobilajā lietotnē saglabājas vienas rindas augšējā josla un apakšējā izvēlne.',
+    'Hide the text of the top menu buttons on large screens' => 'Slēpt augšējās izvēlnes pogu tekstu lielos ekrānos',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Tiek rādītas tikai ikonas, teksts parādās, kad pele atrodas virs pogas.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Artikujt në qendër',
     'Items grouped on the left' => 'Artikujt e grupuar në të majtë',
     'Items grouped on the right' => 'Artikujt e grupuar në të djathtë',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logoja, navigimi dhe menyja e llogarisë në një shirit. Nëse nuk është zgjedhur, në kompjuterë dhe tableta përdoret shiriti i sipërm standard me dy rreshta i HumHub; telefonat dhe aplikacioni celular ruajnë shiritin e sipërm në një rresht dhe menynë e poshtme.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Ngjyra kryesore e sfondit e cila duhet të jetë në kontrast me ngjyrat kryesore, dytësore dhe ngjyrat e tjera të tekstit',
     'Main color for links' => 'Ngjyra kryesore për lidhjet',
     'Main content container width' => 'Gjerësia e kontejnerit të përmbajtjes kryesore',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Ju duhet të autorizoni HumHub për të shkarkuar Fontet Google në skedarin e konfigurimit: {seeDocumentationLink}',
     'documentation' => 'dokumentacionin',
     'see documentation' => 'shih dokumentacionin',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logoja, navigimi dhe menyja e llogarisë në një shirit. Nëse nuk është zgjedhur, në kompjuterë dhe tableta përdoret shiriti i sipërm standard me dy rreshta i HumHub; telefonat dhe aplikacioni celular ruajnë shiritin e sipërm në një rresht dhe menynë e poshtme.',
+    'Hide the text of the top menu buttons on large screens' => 'Fshih tekstin e butonave të menysë së sipërme në ekranet e mëdha',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Shfaqen vetëm ikonat, teksti shfaqet kur miu është mbi një buton.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

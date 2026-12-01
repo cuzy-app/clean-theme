@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Στοιχεία στο κέντρο',
     'Items grouped on the left' => 'Στοιχεία ομαδοποιημένα στα αριστερά',
     'Items grouped on the right' => 'Στοιχεία ομαδοποιημένα στα δεξιά',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Λογότυπο, πλοήγηση και μενού λογαριασμού σε μία γραμμή. Αν δεν είναι επιλεγμένο, σε υπολογιστές και tablet χρησιμοποιείται η τυπική επάνω γραμμή δύο σειρών του HumHub· τα τηλέφωνα και η εφαρμογή για κινητά διατηρούν την επάνω γραμμή μίας σειράς και το κάτω μενού.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Κύριο χρώμα φόντου που θα πρέπει να έρχεται σε αντίθεση με τα κύρια, δευτερεύοντα και άλλα χρώματα κειμένου',
     'Main color for links' => 'Κύριο χρώμα για συνδέσμους',
     'Main content container width' => 'Πλάτος δοχείου κύριου περιεχομένου',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Πρέπει να εξουσιοδοτήσετε το HumHub για τη λήψη των γραμματοσειρών Google στο αρχείο διαμόρφωσης: {seeDocumentationLink}',
     'documentation' => 'τεκμηρίωση',
     'see documentation' => 'δείτε τεκμηρίωση',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Λογότυπο, πλοήγηση και μενού λογαριασμού σε μία γραμμή. Αν δεν είναι επιλεγμένο, σε υπολογιστές και tablet χρησιμοποιείται η τυπική επάνω γραμμή δύο σειρών του HumHub· τα τηλέφωνα και η εφαρμογή για κινητά διατηρούν την επάνω γραμμή μίας σειράς και το κάτω μενού.',
+    'Hide the text of the top menu buttons on large screens' => 'Απόκρυψη του κειμένου των κουμπιών του επάνω μενού σε μεγάλες οθόνες',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Εμφανίζονται μόνο τα εικονίδια, το κείμενο εμφανίζεται όταν το ποντίκι βρίσκεται πάνω από ένα κουμπί.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

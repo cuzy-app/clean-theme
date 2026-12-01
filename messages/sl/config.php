@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Predmeti na sredini',
     'Items grouped on the left' => 'Elementi združeni na levi',
     'Items grouped on the right' => 'Elementi združeni na desni',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigacija in meni računa v eni vrstici. Če ni označeno, se na računalnikih in tablicah uporabi standardna HumHub zgornja vrstica v dveh vrstah; telefoni in mobilna aplikacija obdržijo zgornjo vrstico v eni vrsti in spodnji meni.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Glavna barva ozadja, ki mora biti v kontrastu z glavnimi, sekundarnimi in drugimi barvami besedila',
     'Main color for links' => 'Glavna barva za povezave',
     'Main content container width' => 'Širina vsebnika glavne vsebine',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub morate pooblastiti za prenos Google Fonts v konfiguracijski datoteki: {seeDocumentationLink}',
     'documentation' => 'dokumentacijo',
     'see documentation' => 'glej dokumentacijo',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navigacija in meni računa v eni vrstici. Če ni označeno, se na računalnikih in tablicah uporabi standardna HumHub zgornja vrstica v dveh vrstah; telefoni in mobilna aplikacija obdržijo zgornjo vrstico v eni vrsti in spodnji meni.',
+    'Hide the text of the top menu buttons on large screens' => 'Skrij besedilo gumbov zgornjega menija na velikih zaslonih',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Prikazane so samo ikone, besedilo se prikaže, ko je miška nad gumbom.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

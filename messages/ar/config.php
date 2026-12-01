@@ -47,6 +47,7 @@ return [
     'Items centered' => 'العناصر المتمركزة',
     'Items grouped on the left' => 'العناصر مجمعة على اليسار',
     'Items grouped on the right' => 'العناصر مجمعة على اليمين',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'الشعار والتنقل وقائمة الحساب في شريط واحد. إذا لم يتم تحديده، يُستخدم الشريط العلوي القياسي لـ HumHub المكون من صفين على أجهزة الكمبيوتر والأجهزة اللوحية؛ وتحتفظ الهواتف وتطبيق الجوال بالشريط العلوي ذي الصف الواحد والقائمة السفلية.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'لون الخلفية الرئيسي الذي يجب أن يكون متناقضًا مع ألوان النص الرئيسية والثانوية وغيرها',
     'Main color for links' => 'اللون الرئيسي للروابط',
     'Main content container width' => 'عرض حاوية المحتوى الرئيسي',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'يجب عليك تفويض HumHub لتنزيل خطوط Google في ملف التكوين: {seeDocumentationLink}',
     'documentation' => 'توثيق',
     'see documentation' => 'انظر الوثائق',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'الشعار والتنقل وقائمة الحساب في شريط واحد. إذا لم يتم تحديده، يُستخدم الشريط العلوي القياسي لـ HumHub المكون من صفين على أجهزة الكمبيوتر والأجهزة اللوحية؛ وتحتفظ الهواتف وتطبيق الجوال بالشريط العلوي ذي الصف الواحد والقائمة السفلية.',
+    'Hide the text of the top menu buttons on large screens' => 'إخفاء نص أزرار القائمة العلوية على الشاشات الكبيرة',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'تُعرض الأيقونات فقط، ويظهر النص عند تمرير الفأرة فوق الزر.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Položky vycentrované',
     'Items grouped on the left' => 'Položky seskupené vlevo',
     'Items grouped on the right' => 'Položky seskupené vpravo',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigace a nabídka účtu v jedné liště. Pokud není zaškrtnuto, na počítačích a tabletech se použije standardní dvouřádková horní lišta HumHubu; telefony a mobilní aplikace si ponechají jednořádkovou horní lištu a spodní nabídku.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Hlavní barva pozadí, která by měla být v kontrastu s hlavními, vedlejšími a jinými barvami textu',
     'Main color for links' => 'Hlavní barva pro odkazy',
     'Main content container width' => 'Šířka kontejneru hlavního obsahu',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Musíte povolit HumHub ke stažení Google Fonts v konfiguračním souboru: {seeDocumentationLink}',
     'documentation' => 'dokumentace',
     'see documentation' => 'viz dokumentace',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigace a nabídka účtu v jedné liště. Pokud není zaškrtnuto, na počítačích a tabletech se použije standardní dvouřádková horní lišta HumHubu; telefony a mobilní aplikace si ponechají jednořádkovou horní lištu a spodní nabídku.',
+    'Hide the text of the top menu buttons on large screens' => 'Skrýt text tlačítek horní nabídky na velkých obrazovkách',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Zobrazují se pouze ikony, text se objeví po najetí myší na tlačítko.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

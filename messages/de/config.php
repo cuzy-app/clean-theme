@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elemente zentriert',
     'Items grouped on the left' => 'Links gruppierte Elemente',
     'Items grouped on the right' => 'Auf der rechten Seite gruppierte Elemente',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, Navigation und Kontomenü in einer Leiste. Wenn nicht aktiviert, wird auf Computern und Tablets die standardmäßige zweizeilige obere Leiste von HumHub verwendet; Smartphones und die mobile App behalten die einzeilige obere Leiste und das untere Menü.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Haupthintergrundfarbe, die im Kontrast zu den Haupt-, Sekundär- und anderen Textfarben stehen sollte',
     'Main color for links' => 'Hauptfarbe für Links',
     'Main content container width' => 'Breite des Hauptinhaltscontainers',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Du musst HumHub in der Konfigurationsdatei erlauben, Google Fonts herunterzuladen: {seeDocumentationLink}',
     'documentation' => 'Dokumentation',
     'see documentation' => 'siehe Dokumentation',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, Navigation und Kontomenü in einer Leiste. Wenn nicht aktiviert, wird auf Computern und Tablets die standardmäßige zweizeilige obere Leiste von HumHub verwendet; Smartphones und die mobile App behalten die einzeilige obere Leiste und das untere Menü.',
+    'Hide the text of the top menu buttons on large screens' => 'Text der Schaltflächen des oberen Menüs auf großen Bildschirmen ausblenden',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Nur die Symbole werden angezeigt, der Text erscheint, wenn sich die Maus über einer Schaltfläche befindet.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

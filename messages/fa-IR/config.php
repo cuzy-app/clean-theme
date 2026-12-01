@@ -47,6 +47,7 @@ return [
     'Items centered' => 'موارد در مرکز',
     'Items grouped on the left' => 'موارد در سمت چپ گروه بندی شده اند',
     'Items grouped on the right' => 'موارد در سمت راست گروه بندی شده اند',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'لوگو، ناوبری و منوی حساب در یک نوار. اگر علامت نخورده باشد، نوار بالایی استاندارد دو ردیفه HumHub در رایانه‌ها و تبلت‌ها استفاده می‌شود؛ تلفن‌ها و برنامه موبایل نوار بالایی تک‌ردیفه و منوی پایین را حفظ می‌کنند.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'رنگ پس زمینه اصلی که باید در تضاد با رنگ های متن اصلی، فرعی و دیگر باشد',
     'Main color for links' => 'رنگ اصلی پیوندها',
     'Main content container width' => 'عرض ظرف محتوای اصلی',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'باید به HumHub اجازه دهید تا فونت های Google را در فایل پیکربندی دانلود کند: {seeDocumentationLink}',
     'documentation' => 'مستندات',
     'see documentation' => 'مستندات را ببینید',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'لوگو، ناوبری و منوی حساب در یک نوار. اگر علامت نخورده باشد، نوار بالایی استاندارد دو ردیفه HumHub در رایانه‌ها و تبلت‌ها استفاده می‌شود؛ تلفن‌ها و برنامه موبایل نوار بالایی تک‌ردیفه و منوی پایین را حفظ می‌کنند.',
+    'Hide the text of the top menu buttons on large screens' => 'پنهان کردن متن دکمه‌های منوی بالا در صفحه‌های بزرگ',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'فقط آیکون‌ها نمایش داده می‌شوند و متن هنگام قرار گرفتن ماوس روی دکمه ظاهر می‌شود.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

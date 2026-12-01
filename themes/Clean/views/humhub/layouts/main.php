@@ -35,6 +35,9 @@ $topBarSingleRow = $module?->configuration->isTopBarSingleRowRendered() ?? true;
 $bodyClasses = DeviceDetectorHelper::getBodyClasses();
 $bodyClasses[] = 'clean-theme';
 $bodyClasses[] = 'hh-ct-menu-style-' . ($module?->configuration->menuStyle ?? Configuration::MENU_STYLE_BACKGROUND);
+if ($module?->configuration->hideTextInTopMenuItems) {
+    $bodyClasses[] = 'hh-ct-hide-top-menu-texts';
+}
 if (Yii::$app->user->isGuest) {
     $bodyClasses[] = 'hh-ct-is-guest';
 }

@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elements centrats',
     'Items grouped on the left' => 'Elements agrupats a l\'esquerra',
     'Items grouped on the right' => 'Elements agrupats a la dreta',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navegació i menú del compte en una sola barra. Si no està marcat, s\'utilitza la barra superior estàndard de dues files de HumHub als ordinadors i tauletes; els telèfons i l\'aplicació mòbil conserven la barra superior d\'una sola fila i el menú inferior.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Color de fons principal que ha de contrastar amb els colors del text principal, secundari i altres',
     'Main color for links' => 'Color principal per als enllaços',
     'Main content container width' => 'Amplada del contenidor del contingut principal',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Heu d\'autoritzar HumHub per descarregar Google Fonts al fitxer de configuració: {seeDocumentationLink}',
     'documentation' => 'documentació',
     'see documentation' => 'veure documentació',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotip, navegació i menú del compte en una sola barra. Si no està marcat, s\'utilitza la barra superior estàndard de dues files de HumHub als ordinadors i tauletes; els telèfons i l\'aplicació mòbil conserven la barra superior d\'una sola fila i el menú inferior.',
+    'Hide the text of the top menu buttons on large screens' => 'Amaga el text dels botons del menú superior a les pantalles grans',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Només es mostren les icones; el text apareix quan el ratolí és sobre un botó.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

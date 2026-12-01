@@ -47,6 +47,7 @@ return [
     'Items centered' => 'アイテムを中央揃え',
     'Items grouped on the left' => '左側にグループ化されたアイテム',
     'Items grouped on the right' => '右側にグループ化されたアイテム',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'ロゴ、ナビゲーション、アカウントメニューを1つのバーに表示します。チェックしない場合、パソコンとタブレットではHumHub標準の2行のトップバーが使用され、スマートフォンとモバイルアプリでは1行のトップバーとボトムメニューが維持されます。',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'メインの背景色は、メイン、セカンダリ、その他のテキストの色と対照的である必要があります。',
     'Main color for links' => 'リンクのメインカラー',
     'Main content container width' => 'メインコンテンツコンテナの幅',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => '設定ファイルでHumHubにGoogle Fontsのダウンロードを許可する必要があります: {seeDocumentationLink}',
     'documentation' => 'ドキュメンテーション',
     'see documentation' => 'ドキュメントを参照',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'ロゴ、ナビゲーション、アカウントメニューを1つのバーに表示します。チェックしない場合、パソコンとタブレットではHumHub標準の2行のトップバーが使用され、スマートフォンとモバイルアプリでは1行のトップバーとボトムメニューが維持されます。',
+    'Hide the text of the top menu buttons on large screens' => '大きな画面でトップメニューのボタンのテキストを非表示にする',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'アイコンのみが表示され、マウスをボタンに重ねるとテキストが表示されます。',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

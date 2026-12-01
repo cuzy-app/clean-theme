@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Элементы по центру',
     'Items grouped on the left' => 'Элементы сгруппированы слева',
     'Items grouped on the right' => 'Элементы сгруппированы справа',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Логотип, навигация и меню учётной записи в одной панели. Если не отмечено, на компьютерах и планшетах используется стандартная верхняя панель HumHub в две строки; телефоны и мобильное приложение сохраняют верхнюю панель в одну строку и нижнее меню.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Основной цвет фона, который должен контрастировать с основным, дополнительным и другими цветами текста.',
     'Main color for links' => 'Основной цвет ссылок',
     'Main content container width' => 'Ширина контейнера основного контента',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Вам необходимо разрешить HumHub загружать шрифты Google в файле конфигурации: {seeDocumentationLink}',
     'documentation' => 'документация',
     'see documentation' => 'см. документацию',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Логотип, навигация и меню учётной записи в одной панели. Если не отмечено, на компьютерах и планшетах используется стандартная верхняя панель HumHub в две строки; телефоны и мобильное приложение сохраняют верхнюю панель в одну строку и нижнее меню.',
+    'Hide the text of the top menu buttons on large screens' => 'Скрывать текст кнопок верхнего меню на больших экранах',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Отображаются только значки, текст появляется при наведении мыши на кнопку.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

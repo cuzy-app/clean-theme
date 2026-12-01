@@ -280,6 +280,11 @@ class Configuration extends Model
     public string|bool $hideTopMenuOnScrollDown = false;
     public string|bool $hideBottomMenuOnScrollDown = false;
     public string|bool $hideTextInBottomMenuItems = false;
+    /**
+     * On large screens, the top menu buttons show only their icon, their text being shown in a tooltip
+     * @since 2.7.0
+     */
+    public string|bool $hideTextInTopMenuItems = false;
 
     /**
      * Whether the Google Fonts could not be downloaded on the last `save()` (see `GoogleFontsService::download()`)
@@ -356,6 +361,7 @@ class Configuration extends Model
             'hideTopMenuOnScrollDown',
             'hideBottomMenuOnScrollDown',
             'hideTextInBottomMenuItems',
+            'hideTextInTopMenuItems',
         ]);
     }
 
@@ -422,7 +428,7 @@ class Configuration extends Model
     {
         return [
             [array_merge(static::getCssAttributeNames(), ['menuStyle']), 'string'],
-            [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems'], 'boolean'],
+            [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems', 'hideTextInTopMenuItems'], 'boolean'],
         ];
     }
 
@@ -487,6 +493,7 @@ class Configuration extends Model
             'hideTopMenuOnScrollDown' => Yii::t('CleanThemeModule.config', 'Hide the top menu on scroll down'),
             'hideBottomMenuOnScrollDown' => Yii::t('CleanThemeModule.config', 'Hide the bottom menu on scroll down'),
             'hideTextInBottomMenuItems' => Yii::t('CleanThemeModule.config', 'Hide the text of the bottom menu buttons'),
+            'hideTextInTopMenuItems' => Yii::t('CleanThemeModule.config', 'Hide the text of the top menu buttons on large screens'),
 
             // Dark mode colors
             'linkColorDark' => $variantForDarkModeLabel,
@@ -556,6 +563,7 @@ class Configuration extends Model
             'topBarSingleRow' => Yii::t('CleanThemeModule.config', 'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.'),
             'topBarHeight' => $inPx,
             'topBarFontSize' => $inPx,
+            'hideTextInTopMenuItems' => Yii::t('CleanThemeModule.config', 'Only the icons are shown, the text appears when the mouse is over a button.'),
         ];
     }
 
@@ -568,6 +576,7 @@ class Configuration extends Model
         $this->hideTopMenuOnScrollDown = (bool)$this->hideTopMenuOnScrollDown;
         $this->hideBottomMenuOnScrollDown = (bool)$this->hideBottomMenuOnScrollDown;
         $this->hideTextInBottomMenuItems = (bool)$this->hideTextInBottomMenuItems;
+        $this->hideTextInTopMenuItems = (bool)$this->hideTextInTopMenuItems;
     }
 
     /**

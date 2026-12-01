@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Articole centrate',
     'Items grouped on the left' => 'Articole grupate în stânga',
     'Items grouped on the right' => 'Articole grupate în dreapta',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigare și meniul contului într-o singură bară. Dacă nu este bifată, pe computere și tablete se folosește bara superioară standard HumHub pe două rânduri; telefoanele și aplicația mobilă păstrează bara superioară pe un singur rând și meniul de jos.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Culoarea principală de fundal care ar trebui să fie în contrast cu culorile principale, secundare și alte text',
     'Main color for links' => 'Culoarea principală pentru link-uri',
     'Main content container width' => 'Lățimea containerului de conținut principal',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Trebuie să autorizați HumHub să descarce fonturi Google în fișierul de configurare: {seeDocumentationLink}',
     'documentation' => 'documentație',
     'see documentation' => 'vezi documentatia',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, navigare și meniul contului într-o singură bară. Dacă nu este bifată, pe computere și tablete se folosește bara superioară standard HumHub pe două rânduri; telefoanele și aplicația mobilă păstrează bara superioară pe un singur rând și meniul de jos.',
+    'Hide the text of the top menu buttons on large screens' => 'Ascunde textul butoanelor din meniul de sus pe ecranele mari',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Sunt afișate doar pictogramele, textul apare când mouse-ul este deasupra unui buton.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

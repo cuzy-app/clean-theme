@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elementy wyśrodkowane',
     'Items grouped on the left' => 'Elementy pogrupowane po lewej stronie',
     'Items grouped on the right' => 'Elementy pogrupowane po prawej stronie',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, nawigacja i menu konta w jednym pasku. Jeśli nie jest zaznaczone, na komputerach i tabletach używany jest standardowy dwuwierszowy górny pasek HumHub; telefony i aplikacja mobilna zachowują jednowierszowy górny pasek i dolne menu.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Główny kolor tła, który powinien kontrastować z głównym, dodatkowym i innymi kolorami tekstu',
     'Main color for links' => 'Główny kolor linków',
     'Main content container width' => 'Szerokość głównego kontenera zawartości',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Musisz zezwolić HumHub na pobranie czcionek Google Fonts w pliku konfiguracyjnym: {seeDocumentationLink}',
     'documentation' => 'dokumentacja',
     'see documentation' => 'zobacz dokumentację',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logo, nawigacja i menu konta w jednym pasku. Jeśli nie jest zaznaczone, na komputerach i tabletach używany jest standardowy dwuwierszowy górny pasek HumHub; telefony i aplikacja mobilna zachowują jednowierszowy górny pasek i dolne menu.',
+    'Hide the text of the top menu buttons on large screens' => 'Ukryj tekst przycisków górnego menu na dużych ekranach',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Wyświetlane są tylko ikony, tekst pojawia się po najechaniu myszą na przycisk.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

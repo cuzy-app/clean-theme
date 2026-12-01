@@ -47,6 +47,7 @@ return [
     'Items centered' => '항목 중심',
     'Items grouped on the left' => '왼쪽에 그룹화된 항목',
     'Items grouped on the right' => '오른쪽에 그룹화된 항목',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '로고, 탐색 및 계정 메뉴를 하나의 바에 표시합니다. 선택하지 않으면 컴퓨터와 태블릿에서는 HumHub의 표준 두 줄 상단 바가 사용되며, 휴대폰과 모바일 앱에서는 한 줄 상단 바와 하단 메뉴가 유지됩니다.',
     'Main background color which should be in contrast with main, secondary and other text colors' => '기본 배경색은 기본, 보조 및 기타 텍스트 색상과 대조되어야 합니다.',
     'Main color for links' => '링크의 기본 색상',
     'Main content container width' => '주요 콘텐츠 컨테이너 너비',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'HumHub가 구성 파일에서 Google Fonts를 다운로드하도록 권한을 부여해야 합니다. {seeDocumentationLink}',
     'documentation' => '선적 서류 비치',
     'see documentation' => '설명서를 참조하세요',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => '로고, 탐색 및 계정 메뉴를 하나의 바에 표시합니다. 선택하지 않으면 컴퓨터와 태블릿에서는 HumHub의 표준 두 줄 상단 바가 사용되며, 휴대폰과 모바일 앱에서는 한 줄 상단 바와 하단 메뉴가 유지됩니다.',
+    'Hide the text of the top menu buttons on large screens' => '큰 화면에서 상단 메뉴 버튼의 텍스트 숨기기',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => '아이콘만 표시되며, 마우스를 버튼 위에 올리면 텍스트가 나타납니다.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

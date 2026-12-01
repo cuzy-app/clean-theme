@@ -47,6 +47,7 @@ return [
     'Items centered' => 'Elementai centre',
     'Items grouped on the left' => 'Elementai sugrupuoti kairėje',
     'Items grouped on the right' => 'Elementai sugrupuoti dešinėje',
+    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipas, naršymas ir paskyros meniu vienoje juostoje. Jei nepažymėta, kompiuteriuose ir planšetėse naudojama standartinė dviejų eilučių HumHub viršutinė juosta; telefonuose ir mobiliojoje programėlėje lieka vienos eilutės viršutinė juosta ir apatinis meniu.',
     'Main background color which should be in contrast with main, secondary and other text colors' => 'Pagrindinė fono spalva, kuri turi būti kontrastinga su pagrindine, antrine ir kitomis teksto spalvomis',
     'Main color for links' => 'Pagrindinė nuorodų spalva',
     'Main content container width' => 'Pagrindinio turinio talpyklos plotis',
@@ -84,7 +85,8 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Turite įgalioti „HumHub“ atsisiųsti „Google“ šriftus konfigūracijos faile: {seeDocumentationLink}',
     'documentation' => 'dokumentacija',
     'see documentation' => 'žiūrėti dokumentaciją',
-    'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.' => 'Logotipas, naršymas ir paskyros meniu vienoje juostoje. Jei nepažymėta, kompiuteriuose ir planšetėse naudojama standartinė dviejų eilučių HumHub viršutinė juosta; telefonuose ir mobiliojoje programėlėje lieka vienos eilutės viršutinė juosta ir apatinis meniu.',
+    'Hide the text of the top menu buttons on large screens' => 'Slėpti viršutinio meniu mygtukų tekstą dideliuose ekranuose',
+    'Only the icons are shown, the text appears when the mouse is over a button.' => 'Rodomos tik piktogramos, tekstas atsiranda užvedus pelę ant mygtuko.',
     'Saved, but the fonts could not be downloaded to the server: they are loaded from Google Fonts instead.' => '',
     'When saving, the fonts are downloaded to the server and served from it: this authorization is only needed if the server cannot reach Google Fonts.' => '',
 ];

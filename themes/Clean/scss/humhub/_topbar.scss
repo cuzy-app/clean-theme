@@ -455,53 +455,13 @@ body.hh-ct-menu-style-soft {
 //
 // Two-row top bar of HumHub: the top menu colors of the configuration
 // --------------------------------------------------
+// Only for the second row (the navigation): the first row keeps the core colors (primary color background).
 // Only the colors of the core `_topbar.scss` are overwritten, with the same selectors (this file is
 // compiled after it). The core layout and the accent border of the active item are kept.
 
-#topbar-first,
 #topbar-second {
     background-color: var(--hh-ct-top-menu-background-color);
     color: var(--hh-ct-top-menu-text-color);
-}
-
-#topbar-first {
-    a:not(.dropdown-menu a) {
-        color: var(--hh-ct-top-menu-text-color);
-    }
-
-    .caret {
-        border-top-color: var(--hh-ct-top-menu-text-color);
-    }
-
-    // Icon buttons (notifications, messages…)
-    .btn-group > a {
-        background-color: var(--hh-ct-top-menu-button-hover-background-color);
-    }
-
-    // The guest "Sign in / up" button (`btn-primary`) keeps its Bootstrap colors, instead of the core
-    // tint of the primary color made for a row in the primary color
-    .btn-enter {
-        background-color: var(--bs-btn-bg);
-    }
-
-    .btn-enter:hover {
-        background-color: var(--bs-btn-hover-bg);
-    }
-
-    .nav > li > a:hover,
-    .nav > .open > a,
-    .btn-group > a:hover,
-    .btn-group > a.show {
-        background-color: var(--hh-ct-top-menu-button-hover-background-color);
-        color: var(--hh-ct-top-menu-button-hover-text-color);
-    }
-
-    .dropdown.account > a,
-    .dropdown.account.open > a,
-    .dropdown.account > a:hover,
-    .dropdown.account.open > a:hover {
-        background-color: var(--hh-ct-top-menu-background-color);
-    }
 }
 
 #topbar-second .nav > li.nav-item > a.nav-link {
@@ -517,5 +477,55 @@ body.hh-ct-menu-style-soft {
 
     .caret {
         border-top-color: var(--hh-ct-top-menu-text-color);
+    }
+}
+
+
+//
+// "Hide the text of the top menu buttons on large screens" option (both top bars)
+// --------------------------------------------------
+// The text stays in the HTML (accessible name, tooltip of `cleanTheme.topMenuTexts`), only its size is
+// zeroed. The buttons moved into the "Menu" dropdown are not direct children and keep their text.
+
+@include media-breakpoint-up(md) {
+    body.hh-ct-hide-top-menu-texts {
+        #topbar > .container > #top-menu-nav > li > a {
+            font-size: 0;
+
+            i {
+                margin-bottom: 0;
+            }
+
+            br {
+                display: none;
+            }
+        }
+
+        #topbar-second #top-menu-nav > li.nav-item > a.nav-link {
+            font-size: 0;
+            padding-top: 15px; // The icon line (20px, the core `line-height`) centered in the 50px row
+
+            // Bigger icons without their text (14px in the core)
+            i {
+                font-size: 18px;
+            }
+
+            // The empty text line would still be 20px high, making the button higher than the row: the core
+            // `humhub.ui.topNavigation` would then move every button into the "Menu" dropdown. Also the `br`
+            // inside "My spaces" (`.no-space`)
+            br {
+                display: none;
+            }
+
+            // Keep the dropdown caret of "My spaces" and "Menu" (sized in `em`)
+            &.dropdown-toggle::after {
+                font-size: 10px;
+            }
+
+            // The current space image is higher than an icon
+            &#space-menu:has(> .space-acronym, > img) {
+                padding-top: 7px;
+            }
+        }
     }
 }
