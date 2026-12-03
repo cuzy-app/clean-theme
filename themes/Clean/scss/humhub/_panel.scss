@@ -39,7 +39,12 @@
     --bs-card-border-radius: var(--hh-ct-panel-border-radius);
     --bs-card-inner-border-radius: calc(var(--hh-ct-panel-border-radius) - var(--hh-ct-panel-border-width));
     --bs-card-box-shadow: var(--hh-ct-panel-box-shadow);
-    border-style: var(--hh-ct-panel-border-style);
+
+    // Only on a `.card`, whose border has the width of `--bs-card-border-width`: a data table embedded in a record's
+    // card is a `.content-card` without `.card` (no card of its own), which would get the browser's medium border
+    &.card {
+        border-style: var(--hh-ct-panel-border-style);
+    }
 }
 
 .content-card {
