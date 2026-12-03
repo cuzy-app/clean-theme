@@ -28,29 +28,29 @@
         font-size: var(--hh-ct-font-size);
         font-weight: var(--hh-ct-font-weight);
     }
+}
 
-    h1 {
-        font-size: var(--hh-ct-h1-font-size);
+// The cards of HumHub 1.20 (page content, sidebar and stream entries; people, space and module cards) take the
+// panel options of the configuration through their Bootstrap `--bs-card-*` variables
+.content-card,
+.entity-card {
+    --bs-card-border-width: var(--hh-ct-panel-border-width);
+    --bs-card-border-color: var(--hh-ct-panel-border-color);
+    --bs-card-border-radius: var(--hh-ct-panel-border-radius);
+    --bs-card-inner-border-radius: calc(var(--hh-ct-panel-border-radius) - var(--hh-ct-panel-border-width));
+    --bs-card-box-shadow: var(--hh-ct-panel-box-shadow);
+    border-style: var(--hh-ct-panel-border-style);
+}
+
+.content-card {
+    > .card-header .card-title {
+        font-size: var(--hh-ct-ph-font-size);
+        font-weight: var(--hh-ct-ph-font-weight);
     }
 
-    h2 {
-        font-size: var(--hh-ct-h2-font-size);
-    }
-
-    h3 {
-        font-size: var(--hh-ct-h3-font-size);
-    }
-
-    h4 {
-        font-size: var(--hh-ct-h4-font-size);
-    }
-
-    h5 {
-        font-size: var(--hh-ct-h5-font-size);
-    }
-
-    h6 {
-        font-size: var(--hh-ct-h6-font-size);
+    > .card-body {
+        font-size: var(--hh-ct-font-size);
+        font-weight: var(--hh-ct-font-weight);
     }
 }
 
@@ -73,8 +73,8 @@
             min-height: 100px;
             object-fit: cover;
 
-            // Hide default gray image
-            &[src$="/img/default_banner.jpg"] {
+            // Hide the default banner (HumHub 1.20: a background color instead of the image)
+            &.img-profile-header-default {
                 height: 0; // Don't replace with display:none;
             }
         }
@@ -86,34 +86,35 @@
         .img-profile-data {
             background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 30%, rgba(0, 0, 0, 0.4) 100%);
 
-            &, h1, h2 {
-                color: var(--hh-text-color-contrast);
-                text-shadow: 0 0 4px var(--hh-text-color-highlight); // For a better visibility on an image
+            // The name (`.h1`, an `h1` or a `div`) and the subtitle (`.h2`)
+            &, .h1, .h2 {
+                color: var(--bs-white);
+                text-shadow: 0 0 4px var(--bs-emphasis-color); // For a better visibility on an image
             }
 
-            h1 {
+            .h1 {
                 margin-bottom: 0;
                 a {
                     font-weight: var(--hh-ct-font-bold-weight);
-                    font-size: 30px;
+                    font-size: 1.875rem;
                     @include media-breakpoint-down(sm) {
-                        font-size: 20px;
+                        font-size: 1.25rem;
                     }
                 }
             }
 
-            h2.space {
+            .h2.space {
                 margin-bottom: 0;
-                line-height: 16px;
+                line-height: 1rem;
             }
         }
 
         // If no image
-        img.img-profile-header-background[src$="/img/default_banner.jpg"] + .img-profile-data {
+        img.img-profile-header-default + .img-profile-data {
             background: var(--bs-primary);
 
-            &, h1, h2 {
-                text-shadow: none !important;
+            &, .h1, .h2 {
+                text-shadow: none;
             }
         }
 
@@ -129,6 +130,8 @@
         }
     }
 
+    // The strip below the banner (a `.card-body` in HumHub 1.20)
+    > .card-body,
     .panel-body {
         min-height: 50px; // In case there is no button
     }

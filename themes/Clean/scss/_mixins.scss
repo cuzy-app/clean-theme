@@ -11,21 +11,20 @@
         font-family: var(--hh-ct-font-family);
     }
 
-    .heading-link {
-        color: var(--bs-link-color) !important;
-    }
 }
 
 //
 // Thumbnails
 // --------------------------------------------------
-img.rounded:not(#img-logo) {
+// `!important` over the `rounded` utility (`.rounded`, unlayered `!important`). Not the logos (`#img-logo` and the
+// logo of the dark mode, `.hh-logo-dark`)
+img.rounded:not(#img-logo, .hh-logo-dark) {
     border-radius: 50% !important;
 }
 
 .modules-group,
 form {
-    .rounded:not(#img-logo) {
+    .rounded:not(#img-logo, .hh-logo-dark) {
         border-radius: 0 !important;
     }
 }

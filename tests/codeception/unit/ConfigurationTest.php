@@ -114,8 +114,18 @@ class ConfigurationTest extends CleanThemeTestCase
 
         $this->assertStringContainsString('    --hh-ct-container-max-width: 1600px;' . PHP_EOL, $root);
         $this->assertStringContainsString('    --hh-ct-h1-font-size: 1.7em;' . PHP_EOL, $root);
-        $this->assertStringContainsString('    --hh-text-color-soft2: #838383;' . PHP_EOL, $root);
-        $this->assertStringContainsString('    --hh-ct-font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;' . PHP_EOL, $root);
+        // The font sizes entered in pixels are written in rem (1rem = 16px)
+        $this->assertStringContainsString('    --hh-ct-font-size: 0.875rem;' . PHP_EOL, $root);
+        $this->assertStringContainsString('    --hh-ct-ph-font-size: 1rem;' . PHP_EOL, $root);
+        $this->assertStringContainsString('    --hh-ct-menu-font-size: 0.75rem;' . PHP_EOL, $root);
+        $this->assertStringContainsString('    --hh-ct-top-bar-font-size: 0.625rem;' . PHP_EOL, $root);
+        // The colors with a HumHub 1.20 design token are written to it, with the `-rgb` list of Bootstrap's ones
+        $this->assertStringContainsString('    --bs-tertiary-color: #838383;' . PHP_EOL, $root);
+        $this->assertStringContainsString('    --bs-tertiary-color-rgb: 131, 131, 131;' . PHP_EOL, $root);
+        $this->assertStringContainsString('    --hh-page-bg: ', $root);
+        $this->assertStringNotContainsString('--hh-background-color-main', $css);
+        $this->assertStringContainsString('    --hh-text-color-soft3: ', $root, 'no design token for this color');
+        $this->assertStringContainsString('    --hh-ct-font-family: "Open Sans", "HumHub Emoji", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;' . PHP_EOL, $root);
         $this->assertStringNotContainsString('--hh-fixed-header-height', $root, 'only for the single-row top bar');
         $this->assertStringContainsString('html.hh-ct-top-bar-single-row {' . PHP_EOL . '    --hh-fixed-header-height: 90px;' . PHP_EOL, $css);
 
@@ -129,7 +139,8 @@ class ConfigurationTest extends CleanThemeTestCase
         // Dark mode: the same variable names, without the `-dark` suffix
         $this->assertStringContainsString('    --bs-link-color: #88c5e8;' . PHP_EOL, $dark);
         $this->assertStringContainsString('    --bs-link-color-rgb: 136, 197, 232;' . PHP_EOL, $dark);
-        $this->assertStringContainsString('    --hh-background-color-main: #222222;' . PHP_EOL, $dark);
+        $this->assertStringContainsString('    --bs-body-bg: #222222;' . PHP_EOL, $dark);
+        $this->assertStringContainsString('    --bs-body-bg-rgb: 34, 34, 34;' . PHP_EOL, $dark);
         $this->assertStringNotContainsString('-dark:', $dark);
         $this->assertStringNotContainsString('--hh-ct-font-size', $dark, 'only the colors have a dark variant');
 
@@ -150,7 +161,7 @@ class ConfigurationTest extends CleanThemeTestCase
 
         // The two-row top bar keeps the HumHub core header and footer heights
         $this->assertSame(0, preg_match('/^:root \{[^}]*--hh-fixed-(header|footer)-height/m', $css));
-        $this->assertStringContainsString('html.hh-ct-top-bar-two-rows {' . PHP_EOL . '    --hh-ct-top-bar-height: 100px;' . PHP_EOL . '}', $css);
+        $this->assertStringContainsString('html.hh-ct-top-bar-two-rows {' . PHP_EOL . '    --hh-ct-top-bar-height: calc(var(--hh-topbar-height) * 2);' . PHP_EOL . '}', $css);
         $this->assertStringContainsString('    html.hh-ct-top-bar-single-row {' . PHP_EOL . '        --hh-fixed-footer-height: 52px;', $css);
     }
 
@@ -228,6 +239,8 @@ class ConfigurationTest extends CleanThemeTestCase
         $module->settings->set('hideTopMenuOnScrollDown', '0');
         $module->configuration->loadBySettings();
         $json['unknownAttribute'] = 'ignored';
+        // An option without a field since HumHub 1.20 (no token to drive), as in the exports of earlier versions
+        $json['textColorSoft3'] = '#abcdef';
 
         $file = tempnam(sys_get_temp_dir(), 'clean-theme');
         file_put_contents($file, json_encode($json));
@@ -250,6 +263,7 @@ class ConfigurationTest extends CleanThemeTestCase
         $reloaded = $this->newConfiguration();
         $this->assertSame('#123456', $reloaded->linkColor);
         $this->assertTrue($reloaded->hideTopMenuOnScrollDown);
+        $this->assertSame('#abcdef', $reloaded->textColorSoft3, 'still imported, though it has no field');
     }
 
     /**

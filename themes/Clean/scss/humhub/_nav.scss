@@ -1,84 +1,60 @@
 //
 // Navs
 // --------------------------------------------------
+// The "Menu style" option of the configuration (`body.hh-ct-menu-style-*`) applied to the menus of HumHub 1.20:
+// the pill tabs (`.nav-scroller > .nav-pills`, see `docs/ui/tabs.md` of the core) and the section menus of the
+// administration and of the account settings (`.nav-section`, see `_section-menu.scss` of the core), through
+// their CSS variables. The left navigation (space and profile menus) is in `_list-group.scss`.
 
-// Remove left line
-.nav-pills,
-.nav-tabs,
-.account {
-    .dropdown-menu {
-        li {
-            &, &:hover, &.selected {
-                border-left: none !important;
-            }
-        }
-    }
-}
-
-// Tab menu, "soft" menu style: soft highlight background with primary color text for the active tab
-body.hh-ct-menu-style-soft {
-    .tab-menu .nav-tabs, ul.tab-menu-settings {
-        li > a {
-            color: var(--hh-ct-menu-text-color);
-            padding-top: 14px;
-            border: none;
-            border-bottom: 1px solid var(--hh-ct-menu-border-color);
-            background-color: transparent;
-            max-height: 41px;
-            transition: .25s;
-
-            &:not(.active) {
-                &:hover, &:focus {
-                    padding-top: 14px;
-                    border-top: none !important;
-                    background-color: var(--hh-background-color-secondary);
-                }
-            }
-
-            &.active {
-                &, &:hover, &:focus {
-                    padding-top: 14px;
-                    background-color: var(--hh-background-color-highlight);
-                    color: var(--bs-primary);
-                    font-weight: var(--hh-ct-font-bold-weight);
-                    border: none !important;
-                    border-bottom: 1px solid var(--bs-primary) !important;
-                }
-            }
-        }
-    }
-}
-
+// Full primary color background for the active item
 body.hh-ct-menu-style-background {
-    // Tab menu: change text color, fill with color active tab, remove background color for others tabs, and remove borders
-    .tab-menu .nav-tabs, ul.tab-menu-settings {
-        li > a {
-            color: var(--hh-ct-menu-text-color);
-            padding-top: 14px;
-            border: none;
-            border-bottom: 1px solid var(--hh-ct-menu-border-color);
-            background-color: transparent;
-            max-height: 41px;
-            outline: none;
-            transition: .25s;
+    .nav-scroller > .nav-pills {
+        --bs-nav-pills-link-active-bg: var(--bs-primary);
+        --bs-nav-pills-link-active-color: var(--hh-primary-contrast);
+        --hh-nav-pills-active-border-color: var(--bs-primary);
+    }
+}
 
-            &:not(.active) {
-                &:hover, &:focus {
-                    padding-top: 14px;
-                    border-top: none !important;
-                    background-color: var(--hh-background-color-secondary);
-                }
-            }
+// Soft highlight background with primary color text for the active item
+body.hh-ct-menu-style-soft {
+    .nav-scroller > .nav-pills {
+        --bs-nav-pills-link-active-bg: var(--bs-accent-bg-subtle);
+        --bs-nav-pills-link-active-color: var(--hh-primary-fg);
+        --hh-nav-pills-active-border-color: var(--bs-accent-bg-subtle);
+    }
+
+    .nav-section {
+        --hh-nav-section-active-bg: var(--bs-accent-bg-subtle);
+        --hh-nav-section-active-color: var(--hh-primary-fg);
+    }
+}
+
+// Distinct accent color for the active item: its outline, and a rail on the leading edge of the section menus
+body.hh-ct-menu-style-bordered {
+    .nav-scroller > .nav-pills {
+        --hh-nav-pills-active-border-color: var(--hh-accent-fg);
+    }
+
+    .nav-section {
+        --hh-nav-section-active-bg: transparent;
+        --hh-nav-section-active-color: var(--bs-emphasis-color);
+
+        .nav-link {
+            border-left: 3px solid transparent; // Reserve the space, so the active item does not shift
 
             &.active {
-                &, &:hover, &:focus {
-                    padding-top: 14px;
-                    background-color: var(--bs-primary);
-                    color: var(--hh-primary-contrast);
-                    border: none !important;
-                    border-bottom: 1px solid var(--bs-primary) !important;
-                }
+                border-left-color: var(--hh-accent-fg);
             }
         }
+    }
+}
+
+// The section menus take the menu font size and text color of the configuration, as the left navigation
+// (`.list-group-item`), which they replace in the administration and the account settings
+.nav-section .nav-link {
+    font-size: var(--hh-ct-menu-font-size);
+
+    &:not(.active) {
+        color: var(--hh-ct-menu-text-color);
     }
 }

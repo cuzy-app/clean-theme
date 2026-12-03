@@ -9,7 +9,7 @@
 //
 // Two parts of that layer are load-bearing and are ported below:
 //   * `.list-group-vertical-{bp}`: invented by HumHub, NOT a Bootstrap class, and required by
-//     `@humhub/modules/ui/menu/widgets/views/left-navigation.php` (and this theme's override of
+//     `@humhub/widgets/menu/views/left-navigation.php` (and this theme's override of
 //     it) to switch the navigation from a row to a column on wide screens.
 //   * the horizontal scrolling row on small screens, here scoped to `.list-group-horizontal` —
 //     the class that actually means "row" — instead of every list group on the page.
@@ -23,7 +23,7 @@
     color: var(--hh-ct-menu-text-color);
 
     i {
-        font-size: 14px;
+        font-size: 0.875rem;
     }
 }
 
@@ -31,8 +31,27 @@ a.list-group-item {
     transition: .25s;
 
     &:hover {
-        background-color: var(--hh-background-color-secondary);
+        background-color: var(--bs-tertiary-bg);
     }
+}
+
+// The rows of the left navigation as the ones of the HumHub 1.20 core (and of its section menus): the icon in a fixed
+// box, so the labels line up
+.left-navigation .list-group-item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+
+    > .icon-before-label {
+        flex: 0 0 var(--hh-nav-icon-width);
+        margin: 0;
+        text-align: center;
+    }
+}
+
+// Keyboard focus: the ring inside the row, which fills its box (ported from the HumHub core layer)
+.list-group-item:focus-visible {
+    @include hh-focus-ring(true);
 }
 
 //
@@ -41,7 +60,7 @@ a.list-group-item {
 // Full primary color background
 body.hh-ct-menu-style-background {
     a.list-group-item.active {
-        &, &:hover, &:focus {
+        &, &:hover, &:focus-visible {
             background-color: var(--bs-primary);
             color: var(--hh-primary-contrast);
         }
@@ -51,9 +70,9 @@ body.hh-ct-menu-style-background {
 // Soft highlight background with primary color text
 body.hh-ct-menu-style-soft {
     a.list-group-item.active {
-        &, &:hover, &:focus {
-            background-color: var(--hh-background-color-highlight);
-            color: var(--bs-primary);
+        &, &:hover, &:focus-visible {
+            background-color: var(--bs-accent-bg-subtle);
+            color: var(--hh-primary-fg);
         }
     }
 }
@@ -65,9 +84,9 @@ body.hh-ct-menu-style-bordered {
         border-left: 3px solid transparent; // Reserve the space, so the active item does not shift
 
         &.active {
-            &, &:hover, &:focus {
-                border-left-color: var(--bs-accent);
-                color: var(--hh-text-color-highlight);
+            &, &:hover, &:focus-visible {
+                border-left-color: var(--hh-accent-fg);
+                color: var(--bs-emphasis-color);
             }
         }
     }

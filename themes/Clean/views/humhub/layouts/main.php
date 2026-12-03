@@ -65,23 +65,25 @@ if (Yii::$app->user->isGuest) {
 
         <?php if ($topBarSingleRow) : ?>
         <!-- start: top navigation bar -->
-        <div id="topbar" class="topbar fixed-top navbar">
+        <header id="topbar" class="topbar fixed-top navbar">
             <div class="container flex-nowrap">
-                <div class="topbar-brand d-flex text-nowrap overflow-hidden">
+                <div class="topbar-brand d-flex text-nowrap overflow-hidden" data-tooltip="overflow">
                     <?= SiteLogo::widget() ?>
                 </div>
 
-                <ul id="top-menu-nav" class="flex-grow-1 nav<?= $module?->configuration->hideTextInBottomMenuItems ? ' hide-menu-item-texts' : '' ?>">
-                    <!-- load space chooser widget -->
-                    <?= Chooser::widget() ?>
+                <nav class="topbar-nav" aria-label="<?= Html::encode(Yii::t('base', 'Main navigation')) ?>">
+                    <ul id="top-menu-nav" class="flex-grow-1 nav<?= $module?->configuration->hideTextInBottomMenuItems ? ' hide-menu-item-texts' : '' ?>">
+                        <!-- load space chooser widget -->
+                        <?= Chooser::widget() ?>
 
-                    <!-- load navigation from widget -->
-                    <?= TopMenu::widget() ?>
-                </ul>
+                        <!-- load navigation from widget -->
+                        <?= TopMenu::widget() ?>
+                    </ul>
 
-                <ul class="nav" id="search-menu-nav">
-                    <?= TopMenuRightStack::widget() ?>
-                </ul>
+                    <ul class="nav" id="search-menu-nav">
+                        <?= TopMenuRightStack::widget() ?>
+                    </ul>
+                </nav>
 
                 <div class="notifications">
                     <?= NotificationArea::widget() ?>
@@ -91,14 +93,14 @@ if (Yii::$app->user->isGuest) {
                     <?= AccountTopMenu::widget() ?>
                 </div>
             </div>
-        </div>
+        </header>
         <!-- end: top navigation bar -->
         <?php else : ?>
         <?php // Copy of the HumHub core top bars (`@humhub/views/layouts/main.php`), keep in sync ?>
         <!-- start: first top navigation bar -->
-        <div id="topbar-first" class="topbar fixed-top navbar">
+        <header id="topbar-first" class="topbar fixed-top navbar">
             <div class="container position-relative">
-                <div class="topbar-brand d-none d-md-block">
+                <div class="topbar-brand d-none d-md-block" data-tooltip="overflow">
                     <?= SiteLogo::widget() ?>
                 </div>
 
@@ -111,11 +113,11 @@ if (Yii::$app->user->isGuest) {
                     <?= AccountTopMenu::widget() ?>
                 </div>
             </div>
-        </div>
+        </header>
         <!-- end: first top navigation bar -->
 
         <!-- start: second top navigation bar -->
-        <div id="topbar-second" class="topbar fixed-top navbar">
+        <nav id="topbar-second" class="topbar fixed-top navbar" aria-label="<?= Html::encode(Yii::t('base', 'Main navigation')) ?>">
             <div class="container">
                 <ul class="nav" id="top-menu-nav">
                     <!-- load space chooser widget -->
@@ -129,11 +131,13 @@ if (Yii::$app->user->isGuest) {
                     <?= TopMenuRightStack::widget() ?>
                 </ul>
             </div>
-        </div>
+        </nav>
         <!-- end: second top navigation bar -->
         <?php endif; ?>
 
-        <?= $content ?>
+        <main id="main-content">
+            <?= $content ?>
+        </main>
 
         <?php $this->endBody() ?>
     <?= Html::endTag('body') ?>

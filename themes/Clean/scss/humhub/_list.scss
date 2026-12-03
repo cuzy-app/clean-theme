@@ -2,9 +2,9 @@
 // List
 // --------------------------------------------------
 
-// Remove left line
+// Remove left line (rows: an entry, or a link in a list, e.g. the notifications)
 .hh-list {
-    > div:not(.stream-end), > a:not(.stream-end) {
+    > div:not(.stream-end), > a:not(.stream-end), > ul > li > a {
         &,
         &:hover,
         &.selected,

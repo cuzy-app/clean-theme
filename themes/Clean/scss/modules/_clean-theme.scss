@@ -12,12 +12,12 @@
 
     body.hide-bottom-menu {
         #topbar > .container #top-menu-nav {
-            bottom: -50px;
+            bottom: calc((var(--hh-ct-top-bar-height) + var(--hh-mobile-app-safe-area-inset-bottom, env(safe-area-inset-bottom))) * -1); // Its height (`_mobile.scss`)
             padding-bottom: 0;
             transition: bottom 0.6s;
 
             > li > a {
-                line-height: 0 !important;
+                line-height: 0;
                 font-size: 0;
             }
         }

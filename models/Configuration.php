@@ -38,14 +38,14 @@ class Configuration extends Model
     public const TOP_BAR_BOTTOM_SPACING = 30;
     public const TOP_BAR_HEIGHT_SM = 50;
     /**
-     * Height of the two-row top bar (HumHub core `_topbar.scss`: 2 rows of 50px), see `isTopBarSingleRowRendered()`
-     * @since 2.7.0
+     * Height of the two-row top bar (HumHub core `_topbar.scss`: 2 rows of `--hh-topbar-height`), see `isTopBarSingleRowRendered()`
+     * @since 3.0.0
      */
-    public const TOP_BAR_HEIGHT_TWO_ROWS = 100;
+    public const TOP_BAR_HEIGHT_TWO_ROWS = 'calc(var(--hh-topbar-height) * 2)';
     public const TOP_BAR_BOTTOM_SPACING_SM = 5;
     /**
      * Classes of the `html` tag for the top bar rendered for the request (see `isTopBarSingleRowRendered()`)
-     * @since 2.7.0
+     * @since 3.0.0
      */
     public const HTML_CLASS_TOP_BAR_SINGLE_ROW = 'hh-ct-top-bar-single-row';
     public const HTML_CLASS_TOP_BAR_TWO_ROWS = 'hh-ct-top-bar-two-rows';
@@ -59,6 +59,45 @@ class Configuration extends Model
      * @since 2.6.0
      */
     public const GOOGLE_FONTS_CSS2_URL_SUFFIX = ':wght@100;200;300;400;500;600;700;800;900&display=swap';
+
+    /**
+     * CSS variables of the color attributes whose role has a HumHub 1.20 design token (Bootstrap's semantic variables,
+     * or `--hh-*` for the roles Bootstrap lacks): the former `--hh-text-color-*` and `--hh-background-color-*`
+     * variables are no longer read by the core, which declares them as aliases of these tokens. The other attributes
+     * use their prefix (`CSS_ATTRIBUTE_PREFIXES`) and name. Same names for the dark mode attributes.
+     * @since 3.0.0
+     */
+    public const CSS_VARIABLE_NAMES = [
+        'textColorMain' => '--bs-body-color',
+        'textColorHighlight' => '--bs-emphasis-color',
+        'textColorSecondary' => '--bs-secondary-color',
+        'textColorSoft2' => '--bs-tertiary-color',
+        'backgroundColorMain' => '--bs-body-bg',
+        'backgroundColorSecondary' => '--bs-tertiary-bg',
+        'backgroundColorPage' => '--hh-page-bg',
+        'backgroundColorHighlight' => '--bs-accent-bg-subtle',
+        'backgroundColorHighlightSoft' => '--hh-accent-bg-soft',
+    ];
+
+    /**
+     * Font sizes entered in pixels and written in rem (1rem being the browser's font size, 16px by default), so that
+     * the text follows the font size chosen in the browser
+     * @since 3.0.0
+     */
+    public const FONT_SIZE_ATTRIBUTES = ['fontSize', 'phFontSize', 'menuFontSize', 'topBarFontSize'];
+
+    /**
+     * Bootstrap colors read by its utilities from an `r, g, b` list (`{name}-rgb`), generated with the color
+     * @since 3.0.0
+     */
+    private const CSS_VARIABLES_WITH_RGB = [
+        '--bs-body-color',
+        '--bs-emphasis-color',
+        '--bs-secondary-color',
+        '--bs-tertiary-color',
+        '--bs-body-bg',
+        '--bs-tertiary-bg',
+    ];
 
     /**
      * This list must contain all CSS attribute names
@@ -265,7 +304,7 @@ class Configuration extends Model
     /**
      * Logo, navigation and account menu in a single top bar. If false, the HumHub core two-row top bar is used
      * on computers and tablets (see `isTopBarSingleRowRendered()`).
-     * @since 2.7.0
+     * @since 3.0.0
      */
     public string|bool $topBarSingleRow = true;
     public string $topBarHeight = '50';
@@ -282,7 +321,7 @@ class Configuration extends Model
     public string|bool $hideTextInBottomMenuItems = false;
     /**
      * On large screens, the top menu buttons show only their icon, their text being shown in a tooltip
-     * @since 2.7.0
+     * @since 3.0.0
      */
     public string|bool $hideTextInTopMenuItems = false;
 
@@ -294,29 +333,29 @@ class Configuration extends Model
     // Dark mode colors
     public string $linkColorDark = '#88c5e8'; // Based on mix(white, $primary, 10%)
     public string $textColorHeadingDark = '#e0e3e5'; // Lighter version of textColorHeading
-    public string $textColorMainDark = '#dddddd'; // From $text-color-main-dark
-    public string $textColorDefaultDark = '#f0f0f0'; // From $text-color-default-dark
-    public string $textColorSecondaryDark = '#bbbbbb'; // From $text-color-secondary-dark
-    public string $textColorHighlightDark = '#ffffff'; // From $text-color-highlight-dark
-    public string $textColorSoftDark = '#dddddd'; // From $text-color-soft-dark
-    public string $textColorSoft2Dark = '#cccccc'; // From $text-color-soft2-dark
-    public string $textColorSoft3Dark = '#7b7773'; // From $text-color-soft3-dark
-    public string $textColorContrastDark = '#ffffff'; // From $text-color-contrast-dark
-    public string $backgroundColorMainDark = '#222222'; // From $background-color-main-dark
-    public string $backgroundColorSecondaryDark = '#333333'; // From $background-color-secondary-dark
-    public string $backgroundColorPageDark = '#000000'; // From $background-color-page-dark
+    public string $textColorMainDark = '#dddddd'; // From $body-color-dark
+    public string $textColorDefaultDark = '#f0f0f0'; // From the former $text-color-default-dark
+    public string $textColorSecondaryDark = '#bbbbbb'; // From $body-secondary-color-dark
+    public string $textColorHighlightDark = '#ffffff'; // From $body-emphasis-color-dark
+    public string $textColorSoftDark = '#dddddd'; // From the former $text-color-soft-dark
+    public string $textColorSoft2Dark = '#cccccc'; // From $body-tertiary-color-dark
+    public string $textColorSoft3Dark = '#7b7773'; // From the former $text-color-soft3-dark
+    public string $textColorContrastDark = '#ffffff'; // From the former $text-color-contrast-dark
+    public string $backgroundColorMainDark = '#222222'; // From $body-bg-dark
+    public string $backgroundColorSecondaryDark = '#333333'; // From $body-tertiary-bg-dark
+    public string $backgroundColorPageDark = '#000000'; // From $hh-page-bg-dark
     public string $backgroundColorHighlightDark = '#054254'; // Based on rgba($info, 0.2)
     public string $backgroundColorHighlightSoftDark = '#1a2326'; // Based on darken(desaturate(adjust-hue($info, 6), 16), 55)
     // Add these properties
     public string $panelBorderColorDark = '#1f2225'; // From $input-border-color-dark
-    public string $menuTextColorDark = '#dddddd'; // From $text-color-main-dark
+    public string $menuTextColorDark = '#dddddd'; // From $body-color-dark
     public string $menuBorderColorDark = '#333333'; // Darker version of menuBorderColor
-    public string $topMenuBackgroundColorDark = '#222222'; // From $background-color-main-dark
-    public string $topMenuTextColorDark = '#dddddd'; // From $text-color-main-dark
-    public string $topMenuButtonHoverBackgroundColorDark = '#333333'; // From $background-color-secondary-dark
-    public string $topMenuButtonHoverTextColorDark = '#ffffff'; // From $text-color-highlight-dark
-    public string $bottomMenuBackgroundColorDark = '#222222'; // From $background-color-main-dark
-    public string $bottomMenuTextColorDark = '#dddddd'; // From $text-color-main-dark
+    public string $topMenuBackgroundColorDark = '#222222'; // From $body-bg-dark
+    public string $topMenuTextColorDark = '#dddddd'; // From $body-color-dark
+    public string $topMenuButtonHoverBackgroundColorDark = '#333333'; // From $body-tertiary-bg-dark
+    public string $topMenuButtonHoverTextColorDark = '#ffffff'; // From $body-emphasis-color-dark
+    public string $bottomMenuBackgroundColorDark = '#222222'; // From $body-bg-dark
+    public string $bottomMenuTextColorDark = '#dddddd'; // From $body-color-dark
 
     public static function getJustifyContentOptions(): array
     {
@@ -389,6 +428,11 @@ class Configuration extends Model
      */
     private static function getCompanionCssVariables(string $cssVarName, string $value, string $indent): string
     {
+        if (in_array($cssVarName, self::CSS_VARIABLES_WITH_RGB, true)) {
+            $rgb = static::hexColorToRgb($value);
+            return $rgb === null ? '' : $indent . $cssVarName . '-rgb: ' . $rgb . ';' . PHP_EOL;
+        }
+
         if ($cssVarName !== '--bs-link-color') {
             return '';
         }
@@ -402,6 +446,22 @@ class Configuration extends Model
         }
 
         return $css;
+    }
+
+    /**
+     * @param string $name Configuration attribute name
+     * @return string CSS variable name; a dark mode attribute without a design token keeps the `-dark` suffix of its
+     * name, which the caller removes
+     * @since 3.0.0
+     */
+    private static function getCssVariableName(string $name): string
+    {
+        $lightName = preg_replace('/Dark$/', '', $name);
+        if (isset(self::CSS_VARIABLE_NAMES[$lightName])) {
+            return self::CSS_VARIABLE_NAMES[$lightName];
+        }
+
+        return (self::CSS_ATTRIBUTE_PREFIXES[$name] ?? self::CLEAN_THEME_CSS_PREFIX) . Inflector::camel2id($name);
     }
 
     /**
@@ -587,7 +647,7 @@ class Configuration extends Model
      * The top bar is chosen from the device, not from the screen width: both are usable at every width, so a
      * resized window keeps a working top bar until the next page load.
      *
-     * @since 2.7.0
+     * @since 3.0.0
      */
     public function isTopBarSingleRowRendered(): bool
     {
@@ -676,10 +736,15 @@ class Configuration extends Model
             if (static::isDarkColorAttribute($name)) {
                 continue;
             }
-            $cssVarName = (self::CSS_ATTRIBUTE_PREFIXES[$name] ?? '--hh-ct-') . Inflector::camel2id($name);
+            $cssVarName = static::getCssVariableName($name);
             $value = static::isFontAttribute($name)
-                ? '"' . $this->$name . '", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
+                // The emoji font of HumHub 1.20 (`humhub\assets\EmojiFontAsset`) after the text font
+                ? '"' . $this->$name . '", "HumHub Emoji", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
                 : $this->$name;
+
+            if (in_array($name, self::FONT_SIZE_ATTRIBUTES, true) && is_numeric($value)) {
+                [$value, $unit] = [static::pxToRem((float)$value), 'rem'];
+            }
 
             // Example for `$containerMaxWidth` attribute: `--container-max-width: 1600px;`
             $css .= '    ' . $cssVarName . ': ' . $value . $unit . ';' . PHP_EOL;
@@ -703,7 +768,7 @@ class Configuration extends Model
         $css .= PHP_EOL;
         // Height of both rows, for child themes positioning elements below the top bar
         $css .= 'html.' . self::HTML_CLASS_TOP_BAR_TWO_ROWS . ' {' . PHP_EOL;
-        $css .= '    --hh-ct-top-bar-height: ' . self::TOP_BAR_HEIGHT_TWO_ROWS . 'px;' . PHP_EOL;
+        $css .= '    --hh-ct-top-bar-height: ' . self::TOP_BAR_HEIGHT_TWO_ROWS . ';' . PHP_EOL;
         $css .= '}' . PHP_EOL;
         $css .= PHP_EOL;
 
@@ -713,7 +778,7 @@ class Configuration extends Model
             if (!static::isDarkColorAttribute($name)) {
                 continue;
             }
-            $cssVarName = (self::CSS_ATTRIBUTE_PREFIXES[$name] ?? '--hh-ct-') . Inflector::camel2id($name);
+            $cssVarName = static::getCssVariableName($name);
             $cssVarName = preg_replace('/-dark$/', '', $cssVarName); // Remove the -dark suffix
             $value = $this->$name;
             $css .= '    ' . $cssVarName . ': ' . $value . $unit . ';' . PHP_EOL;
@@ -778,6 +843,15 @@ class Configuration extends Model
         $params = $this->getGoogleFontsCss2UrlParams();
 
         return $params ? 'https://fonts.googleapis.com/css2?' . $params . self::GOOGLE_FONTS_CSS2_URL_SUFFIX : null;
+    }
+
+    /**
+     * @return string The size in rem, e.g. `0.875` for 14 (px)
+     * @since 3.0.0
+     */
+    public static function pxToRem(float $px): string
+    {
+        return rtrim(rtrim(number_format($px / 16, 4, '.', ''), '0'), '.');
     }
 
     public static function isDarkColorAttribute(string $name): bool

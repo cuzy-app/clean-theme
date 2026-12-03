@@ -2,7 +2,7 @@
     // Layout Contents: Adjusting the content to fit perfectly on mobile devices
     #layout-content {
         .panel-profile .panel-profile-header .img-profile-header-background {
-            min-height: 65px !important;
+            min-height: 65px;
         }
     }
 
@@ -21,12 +21,12 @@
                 flex-grow: 1;
 
                 a.navbar-brand {
-                    display: flex !important;
+                    display: flex !important; // Over the `d-none` utility of the core logo view
                     justify-content: center; // To center the logo if truncated
-                    margin-left: 10px !important;
+                    margin-left: 10px;
                     overflow: hidden;
                     text-overflow: ellipsis;
-                    font-size: 16px;
+                    font-size: 1rem;
                 }
 
                 a.navbar-brand-text {
@@ -46,8 +46,14 @@
 @include media-breakpoint-down(sm) {
     #topbar {
         > .container {
-            > .nav > li > a {
+            > .nav > li > a,
+            > .topbar-nav > .nav > li > a {
                 padding: 7px 8px 0;
+            }
+
+            // The top menu is the bottom menu: the landmark keeps only the search, next to the notifications
+            > .topbar-nav {
+                flex-grow: 0;
             }
 
             // Bottom menu on small screens
@@ -58,7 +64,7 @@
                 background-color: var(--hh-ct-bottom-menu-background-color);
                 width: auto;
                 min-width: 100%;
-                justify-content: space-around !important;
+                justify-content: space-around;
 
                 // Hide if no menu entries
                 &:not(:has(li)) {
@@ -69,16 +75,16 @@
                     padding: 0 5px 5px 5px;
                     min-width: 65px;
                     max-width: 20ch;
-                    line-height: 12px !important;
-                    font-size: 10px;
+                    line-height: 0.75rem;
+                    font-size: 0.625rem;
                     background-color: var(--hh-ct-bottom-menu-background-color);
                     color: var(--hh-ct-bottom-menu-text-color);
 
                     &.active,
                     &:hover,
                     &:active,
-                    &:focus {
-                        border-bottom: none !important;
+                    &:focus-visible {
+                        border-bottom: none;
                     }
 
                     &#space-menu {
@@ -91,13 +97,13 @@
                         }
 
                         .space-acronym {
-                            line-height: 20px;
+                            line-height: 1.25rem;
                         }
                     }
 
                     i {
-                        line-height: 35px;
-                        font-size: 20px;
+                        line-height: 2.1875rem;
+                        font-size: 1.25rem;
                         margin-bottom: 0;
                     }
 
@@ -108,23 +114,24 @@
 
                 &.hide-menu-item-texts {
                     > li > a {
-                        width: 50px;
+                        width: var(--hh-ct-top-bar-height);
                         padding: 0;
-                        line-height: 0 !important;
+                        line-height: 0;
                         font-size: 0;
 
                         i {
-                            line-height: 50px;
+                            line-height: var(--hh-ct-top-bar-height);
                         }
                     }
                 }
             }
 
+            // `!important` over the inline position Popper sets on an open dropdown
             .notifications .dropdown-menu {
                 position: fixed !important;
                 left: 50% !important;
                 transform: translateX(-50%) !important;
-                top: 50px !important;
+                top: var(--hh-ct-top-bar-height) !important;
             }
 
             // Space browser
@@ -133,7 +140,7 @@
                 flex-direction: column-reverse; // Display the search input at the bottom
 
                 #space-menu-spaces {
-                    max-height: calc(100vh - 250px) !important; // When filtering spaces, limit the results height
+                    max-height: calc(100vh - 250px); // When filtering spaces, limit the results height
                 }
             }
         }
@@ -141,14 +148,14 @@
 
 
     body.hh-ct-menu-style-background {
-        #topbar > .container > #top-menu-nav {
-            border-top: solid 2px var(--hh-background4);
+        #topbar > .container > .topbar-nav > #top-menu-nav {
+            border-top: solid 2px var(--bs-tertiary-color);
 
             > li > a {
                 &.active,
                 &:hover,
                 &:active,
-                &:focus {
+                &:focus-visible {
                     background-color: var(--hh-ct-bottom-menu-text-color);
                     color: var(--hh-ct-bottom-menu-background-color);
                 }
@@ -157,34 +164,34 @@
     }
 
     body.hh-ct-menu-style-bordered {
-        #topbar > .container > #top-menu-nav {
-            border-top: solid 3px var(--hh-background3);
+        #topbar > .container > .topbar-nav > #top-menu-nav {
+            border-top: solid 3px var(--bs-border-color);
 
             > li > a {
                 margin-top: -3px;
-                border-top: solid 3px var(--hh-background3);
+                border-top: solid 3px var(--bs-border-color);
 
                 &.active,
                 &:hover,
                 &:active,
-                &:focus {
-                    border-top-color: var(--bs-accent);
+                &:focus-visible {
+                    border-top-color: var(--hh-accent-fg);
                 }
             }
         }
     }
 
     body.hh-ct-menu-style-soft {
-        #topbar > .container > #top-menu-nav {
-            border-top: solid 2px var(--hh-background4);
+        #topbar > .container > .topbar-nav > #top-menu-nav {
+            border-top: solid 2px var(--bs-tertiary-color);
 
             > li > a {
                 &.active,
                 &:hover,
                 &:active,
-                &:focus {
-                    background-color: var(--hh-background-color-highlight);
-                    color: var(--bs-primary);
+                &:focus-visible {
+                    background-color: var(--bs-accent-bg-subtle);
+                    color: var(--hh-primary-fg);
                 }
             }
         }

@@ -27,7 +27,7 @@ class Module extends \humhub\components\Module
     /**
      * @inheridoc
      */
-    public string $icon = 'circle-o-notch';
+    public string $icon = 'loader-2';
     /**
      * @inheridoc
      */

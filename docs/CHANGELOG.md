@@ -1,10 +1,35 @@
 Changelog
 =========
 
-2.7.0 (Unreleased)
+3.0.0 (Unreleased)
 ------------------
-- Enh: New "Single-row top bar" option (Top menu), checked by default. If unchecked, the standard two-row top bar of HumHub, with the HumHub core look, is used on computers and tablets, with the top menu colors of the configuration on its second row (the top bar height, button font size and navigation alignment options are then hidden); phones and the mobile app keep the single-row top bar and the bottom menu (the top bar is chosen from the device, so a resized window keeps a working top bar until the next page load). With the two-row top bar, the `--hh-ct-top-bar-height` CSS variable is the height of both rows (100px), for child themes positioning elements below it
+- Enh: New "Single-row top bar" option (Top menu), checked by default. If unchecked, the standard two-row top bar of HumHub, with the HumHub core look, is used on computers and tablets, with the top menu colors of the configuration on its second row (the top bar height, button font size and navigation alignment options are then hidden); phones and the mobile app keep the single-row top bar and the bottom menu (the top bar is chosen from the device, so a resized window keeps a working top bar until the next page load). With the two-row top bar, the `--hh-ct-top-bar-height` CSS variable is the height of both rows (`calc(var(--hh-topbar-height) * 2)`), for child themes positioning elements below it
 - Enh: New "Hide the text of the top menu buttons on large screens" option (Top menu), off by default: from 768px wide, the top menu buttons show only their icon, and their text appears in a tooltip when the mouse is over them (both top bars)
+- Chg: Requires HumHub 1.20
+- Enh: Single-row top bar: the top menu and the search are in a navigation landmark named "Main navigation" (`<nav class="topbar-nav">`, as the second row of the HumHub top bar); child themes styling `#topbar > .container > #top-menu-nav` or `> .nav` now use `#topbar > .container > .topbar-nav > …`
+- Chg: The configuration page no longer shows the default, soft, soft 3 and contrast text colors (and their dark variants): HumHub 1.20 has no color they could set. Their saved values are kept, and a configuration exported from an earlier version still imports
+- Enh: HumHub 1.20 compatibility: the main layout (`header`, `nav` and `main` landmarks) and the left navigation (`nav` with a card header) follow the core views; the override of the left navigation moved to `views/humhub/widgets/menu/views/left-navigation.php`
+- Fix: With HumHub 1.20, the text and background colors of the configuration are written to the design tokens the core reads (`--bs-body-color`, `--bs-emphasis-color`, `--bs-secondary-color`, `--bs-tertiary-color`, `--bs-body-bg`, `--bs-tertiary-bg`, `--hh-page-bg`, `--bs-accent-bg-subtle`, `--hh-accent-bg-soft`, with the `-rgb` lists of the Bootstrap ones) instead of the former `--hh-text-color-*` and `--hh-background-color-*` variables, now aliases of these tokens
+- Enh: The panel options of the configuration (border, radius, shadow, heading font) also apply to the HumHub 1.20 cards (page content, sidebar, stream entries, people, space and module cards)
+- Enh: The top bar heights follow the core `--hh-topbar-height` CSS variable
+- Enh: Tabler icons instead of Font Awesome (stream entry links, configuration page); the Comment and Like links show the icon of the core
+- Enh: The configuration page is a content card
+- Enh: The emojis use the emoji font of HumHub 1.20 ("HumHub Emoji" after the configured fonts)
+- Fix: The profile header styles follow the HumHub 1.20 markup (`.h1` and `.h2` classes, `.img-profile-header-default` for the default banner)
+- Chg: The colors use the Bootstrap and HumHub 1.20 CSS variables instead of the deprecated `--hh-text-color-*` and `--hh-background-color-*` ones; font sizes in rem
+- Chg: Removed the Select2 styles, no longer rendered by HumHub 1.20
+- Fix: The number of comments next to the Comment icon of a stream entry is shown again (HumHub 1.20 has it in the text of the link, "Comment (3)")
+- Enh: The "Menu style" option also applies to the pill tabs of HumHub 1.20 (space, profile and administration tabs) and to the section menus of the administration and of "My Settings", which also take the menu font size and text color; the Bootstrap 3 tab styles are removed
+- Enh: The rows of the left navigation follow HumHub 1.20 (icons in a fixed box, so the labels line up) and show the keyboard focus ring
+- Fix: The logo of the dark mode (HumHub 1.20, Administration > Appearance) fits in the single-row top bar and is not made round
+- Fix: The notifications of the top bar dropdown follow the HumHub 1.20 markup (new notifications marked by their dot, the others in the secondary text color, without the left bar)
+- Fix: On phones, the bottom menu buttons without text and the notification dropdown follow the height of the single-row top bar again
+- Fix: The dark overlay of the user and space hover cards (Popover VCard module) applies to the Bootstrap 5 popover body
+- Fix: The "Choose the theme" button of the configuration page leads to Administration > Appearance > Theme
+- Chg: The font sizes of the configuration (base, panel heading, menu and top bar) are still entered in pixels but written in rem, so the text follows the font size chosen in the browser
+- Chg: The dates of the top bar lists and the counters of the stream entry links use the HumHub 1.20 "meta" text size
+- Chg: The reduced motion preference is handled by HumHub 1.20, which also applies the user's own "Reduce motion" option; the theme's own rules are removed
+- Chg: Removed the styles of markup HumHub 1.20 no longer renders (former module and space cards, contextual menus, left bar of the dropdown items, Spectrum color picker) and the `!important` declarations that only overrode the core
 
 2.6.1 (November 25, 2026)
 ------------------

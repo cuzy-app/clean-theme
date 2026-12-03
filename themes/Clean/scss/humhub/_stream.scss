@@ -18,114 +18,64 @@
 
     a {
         margin-top: 0;
-        color: var(--bs-accent);
+        color: var(--hh-accent-fg);
     }
 
     > span {
         line-height: normal; // Prevents from having 24px height because the line-height is inherited from a parent
     }
 
-    // Replace the Comment text with an icon
-    a[data-action-click="comment.toggleComment"] {
+    // Only the icons of the Comment and Like links (HumHub core), their text stays for screen readers
+    a[data-action-click="comment.toggleComment"],
+    .likeLinkContainer a.likeAnchor {
         font-size: 0;
 
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f0e5"; // https://fontawesome.com/v4/icon/comment-o
-            display: inline-block;
+        > i.ti {
+            font-size: 1.125rem;
         }
     }
 
-    // Replace the Like text with an icon
-    a[data-action-click="like.toggleLike"] {
-        font-size: 0;
-
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f087"; // https://fontawesome.com/v4/icon/thumbs-o-up
-            display: inline-block;
-            margin-right: 3px;
-        }
-
-        &.unlike:before {
-            content: "\f164"; // https://fontawesome.com/v4/icon/thumbs-up
-        }
+    // The number of comments: HumHub 1.20 has it in the translated text of the link ("Comment (3)", see
+    // `CommentLink::getLabel()`), the script updates `data-count` with it
+    a[data-action-click="comment.toggleComment"] .comment-label:not([data-count="0"])::after {
+        content: attr(data-count);
+        font-size: var(--hh-font-size-meta);
     }
 
-    // Replace the Calendar Event text with an icon
-    a[data-action-click="comment.toggleComment"] {
-        font-size: 0;
-
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f0e5"; // https://fontawesome.com/v4/icon/comment-o
-            display: inline-block;
-        }
+    .likeCount {
+        font-size: var(--hh-font-size-meta);
     }
 
-    // Replace the Calendar Event text with an icon
-    span.calendar-entry-ics-download a {
-        font-size: 0;
-
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f271"; // https://fontawesome.com/v4/icon/calendar-plus-o
-            display: inline-block;
-        }
-    }
-
-    // Replace the Calendar Event text with an icon
-    span.calendar-entry-reminder a {
-        font-size: 0;
-
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f0a2"; // https://fontawesome.com/v4/icon/bell-o
-            display: inline-block;
-        }
-    }
-
-    // Replace the Share Between text with an icon
+    // Replace the text of the Calendar and Share Between links with an icon (Tabler Icons, as the core)
+    span.calendar-entry-ics-download a,
+    span.calendar-entry-reminder a,
     .share-between-container > a {
         font-size: 0;
+
+        &:before {
+            font-family: "tabler-icons";
+            font-style: normal;
+            font-weight: normal;
+            -webkit-font-smoothing: antialiased;
+            font-size: 1.125rem;
+            line-height: 1;
+            display: inline-block;
+        }
+    }
+
+    span.calendar-entry-ics-download a:before {
+        content: "\ebba"; // ti-calendar-plus
+    }
+
+    span.calendar-entry-reminder a:before {
+        content: "\ea35"; // ti-bell
+    }
+
+    .share-between-container > a {
         padding: 0 3px;
 
         &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f045"; // https://fontawesome.com/v4/icon/share-square-o
-            display: inline-block;
+            content: "\eb21"; // ti-share
         }
     }
 }

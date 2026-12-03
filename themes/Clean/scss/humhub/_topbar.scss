@@ -31,14 +31,14 @@
     }
 
     .dropdown-header {
-        font-size: 16px;
+        font-size: var(--hh-font-size-title);
         padding: 6px 16px;
         margin-bottom: 10px;
         font-weight: var(--hh-ct-ph-font-weight);
-        color: var(--hh-text-color-soft);
+        color: var(--bs-body-color);
 
         .arrow {
-            display: none !important;
+            display: none;
         }
 
         .dropdown-header-actions {
@@ -56,7 +56,7 @@
         }
 
         &:hover {
-            color: var(--hh-text-color-soft);
+            color: var(--bs-body-color);
         }
     }
 
@@ -90,12 +90,14 @@
             padding: 0 5px 0 0;
             height: auto;
 
-            img#img-logo {
+            // The logo, and the logo of the dark mode (HumHub 1.20, without the `img-logo` id)
+            img#img-logo,
+            img.hh-logo-dark {
                 max-width: 100%;
                 max-height: calc(var(--hh-ct-top-bar-height) - 10px);
 
                 &.rounded {
-                    border-radius: 0 !important;
+                    border-radius: 0 !important; // Over the `rounded` utility
                 }
             }
 
@@ -103,7 +105,7 @@
 
         a.navbar-brand-text {
             padding: 0 10px 0 0;
-            line-height: 33px;
+            line-height: 2.0625rem;
             font-weight: var(--hh-ct-font-bold-weight);
             white-space: nowrap;
         }
@@ -128,13 +130,20 @@
                 }
 
                 span {
-                    font-size: 12px;
+                    font-size: 0.75rem;
 
                     &.has-online-status {
                         margin-bottom: 0;
                     }
                 }
             }
+        }
+
+        // The main navigation landmark: the top menu and the search
+        > .topbar-nav {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
         }
 
         #top-menu-nav {
@@ -167,7 +176,7 @@
 
                 &:hover,
                 &:active,
-                &:focus,
+                &:focus-visible,
                 &.show {
                     background-color: var(--hh-ct-top-menu-button-hover-background-color);
                     color: var(--hh-ct-top-menu-button-hover-text-color);
@@ -193,35 +202,20 @@
                     max-height: 400px;
                     overflow: auto;
 
-                    > div.d-flex, > a.d-flex {
-                        position: relative;
-
-                        i.approval {
-                            position: absolute;
-                            left: 2px;
-                            top: 36px;
-                            font-size: 14px;
-                        }
-
-                        i.accepted {
-                            color: var(--bs-success);
-                        }
-
-                        i.declined {
-                            color: var(--bs-danger);
-                        }
-
+                    // The notifications (HumHub 1.20: a link per row, in `ul > li`): a new one is shown by its dot
+                    // (`.badge-new`), the others in the secondary text color
+                    > ul > li > a.d-flex {
                         &.new {
                             background-color: transparent;
                             border-left: none;
+
+                            &:hover {
+                                background-color: var(--bs-tertiary-bg);
+                            }
                         }
 
-                        &:not(.new) {
-                            > a {
-                                * &, strong {
-                                    color: var(--hh-text-color-secondary);
-                                }
-                            }
+                        &:not(.new) strong {
+                            color: var(--bs-secondary-color);
                         }
                     }
                 }
@@ -238,7 +232,7 @@
 
         .btn-group {
             > a:hover {
-                background-color: var(--hh-background-color-secondary);
+                background-color: var(--bs-tertiary-bg);
             }
 
             > a:active {
@@ -253,7 +247,7 @@
         }
 
         .hh-list {
-            > div, > a {
+            > div, > a, > ul > li > a {
                 padding: 8px 16px;
                 border-bottom: none;
 
@@ -262,11 +256,11 @@
                     background: none;
 
                     &:hover {
-                        background-color: var(--hh-background-color-secondary) !important;
+                        background-color: var(--bs-tertiary-bg);
                     }
 
                     time {
-                        color: var(--bs-info);
+                        color: var(--hh-info-fg);
                     }
                 }
 
@@ -275,15 +269,7 @@
                 }
 
                 time {
-                    font-size: 10px;
-                }
-
-                i.accepted {
-                    color: var(--bs-success) !important;
-                }
-
-                i.declined {
-                    color: var(--bs-danger) !important;
+                    font-size: var(--hh-font-size-meta);
                 }
             }
         }
@@ -297,9 +283,8 @@
             background-color: transparent;
         }
 
-        // Space and search dropdown menu
-        #space-menu-dropdown,
-        #search-menu-dropdown {
+        // Space chooser dropdown menu
+        #space-menu-dropdown {
             width: 400px;
 
             .hh-list {
@@ -313,7 +298,7 @@
 
             .search-reset {
                 position: absolute;
-                color: var(--hh-text-color-soft3);
+                color: var(--bs-secondary-color);
                 margin: 7px;
                 top: 0;
                 right: 40px;
@@ -331,7 +316,7 @@
 
             &:hover,
             &:active,
-            &:focus {
+            &:focus-visible {
                 background-color: var(--hh-ct-top-menu-button-hover-background-color);
                 color: var(--hh-ct-top-menu-button-hover-text-color);
                 text-decoration: none;
@@ -348,7 +333,8 @@
             color: var(--hh-ct-top-menu-text-color);
         }
 
-        > .nav > li {
+        > .nav > li,
+        > .topbar-nav > .nav > li {
             > a {
                 display: flex;
                 flex-direction: column;
@@ -373,7 +359,7 @@
 
                 &:not(.active) {
                     &:hover,
-                    &:focus,
+                    &:focus-visible,
                     &:active {
                         background-color: var(--hh-ct-top-menu-button-hover-background-color);
                         color: var(--hh-ct-top-menu-button-hover-text-color);
@@ -387,26 +373,20 @@
                 }
 
                 i {
-                    font-size: 14px;
+                    font-size: 0.875rem;
                     margin-bottom: 5px;
                 }
             }
 
             > ul > li > a {
-                background-color: var(--hh-background-color-main);
-                color: var(--hh-text-color-highlight);
+                background-color: var(--bs-body-bg);
+                color: var(--bs-emphasis-color);
             }
 
-            > ul > li > a:hover, > li > ul > li > a.active {
+            > ul > li > a:hover, > ul > li > a.active {
                 background-color: var(--bs-primary);
                 color: var(--hh-primary-contrast);
             }
-        }
-
-        #space-menu-dropdown li > ul > li > a > .d-flex p {
-            color: var(--hh-text-color-soft);
-            font-size: 11px;
-            margin: 0;
         }
 
         // Remove caret icon from dropdown toggle
@@ -423,7 +403,8 @@
 }
 
 body.hh-ct-menu-style-background {
-    #topbar > .container > .nav {
+    #topbar > .container > .nav,
+    #topbar > .container > .topbar-nav > .nav {
         > li > a.active {
             background-color: var(--hh-ct-top-menu-text-color);
             color: var(--hh-ct-top-menu-background-color);
@@ -433,19 +414,21 @@ body.hh-ct-menu-style-background {
 }
 
 body.hh-ct-menu-style-bordered {
-    #topbar > .container > .nav {
+    #topbar > .container > .nav,
+    #topbar > .container > .topbar-nav > .nav {
         > li > a.active {
             padding-top: 3px;
-            border-bottom: 3px solid var(--bs-accent);
+            border-bottom: 3px solid var(--hh-accent-fg);
         }
     }
 }
 
 body.hh-ct-menu-style-soft {
-    #topbar > .container > .nav {
+    #topbar > .container > .nav,
+    #topbar > .container > .topbar-nav > .nav {
         > li > a.active {
-            background-color: var(--hh-background-color-highlight);
-            color: var(--bs-primary);
+            background-color: var(--bs-accent-bg-subtle);
+            color: var(--hh-primary-fg);
             border-bottom: none;
         }
     }
@@ -470,7 +453,7 @@ body.hh-ct-menu-style-soft {
     &.active,
     &:hover,
     &:active,
-    &:focus {
+    &:focus-visible {
         background-color: var(--hh-ct-top-menu-button-hover-background-color);
         color: var(--hh-ct-top-menu-button-hover-text-color);
     }
@@ -489,7 +472,7 @@ body.hh-ct-menu-style-soft {
 
 @include media-breakpoint-up(md) {
     body.hh-ct-hide-top-menu-texts {
-        #topbar > .container > #top-menu-nav > li > a {
+        #topbar > .container > .topbar-nav > #top-menu-nav > li > a {
             font-size: 0;
 
             i {
@@ -503,14 +486,14 @@ body.hh-ct-menu-style-soft {
 
         #topbar-second #top-menu-nav > li.nav-item > a.nav-link {
             font-size: 0;
-            padding-top: 15px; // The icon line (20px, the core `line-height`) centered in the 50px row
+            padding-top: calc((var(--hh-topbar-height) - 1.125rem) / 2); // The icon (1.125rem, `line-height: 1` in the core) centered in the row
 
             // Bigger icons without their text (14px in the core)
             i {
-                font-size: 18px;
+                font-size: 1.125rem;
             }
 
-            // The empty text line would still be 20px high, making the button higher than the row: the core
+            // The empty text line would still take room, making the button higher than the row: the core
             // `humhub.ui.topNavigation` would then move every button into the "Menu" dropdown. Also the `br`
             // inside "My spaces" (`.no-space`)
             br {
@@ -519,12 +502,12 @@ body.hh-ct-menu-style-soft {
 
             // Keep the dropdown caret of "My spaces" and "Menu" (sized in `em`)
             &.dropdown-toggle::after {
-                font-size: 10px;
+                font-size: 0.625rem;
             }
 
             // The current space image is higher than an icon
             &#space-menu:has(> .space-acronym, > img) {
-                padding-top: 7px;
+                padding-top: calc((var(--hh-topbar-height) - 2.25rem) / 2);
             }
         }
     }

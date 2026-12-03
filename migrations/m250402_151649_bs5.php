@@ -33,44 +33,36 @@ class m250402_151649_bs5 extends Migration
         $primary = $moduleSettingsManager->get('primary');
         if ($primary && $primary !== '#31414a') {
             $coreSettingsManager->set('themePrimaryColor', $primary);
-            $coreSettingsManager->set('useDefaultThemePrimaryColor', false);
             $moduleSettingsManager->delete('primary');
         }
 
         $success = $moduleSettingsManager->get('success');
         if ($success && $success !== '#518132') {
             $coreSettingsManager->set('themeSuccessColor', $success);
-            $coreSettingsManager->set('useDefaultThemeSuccessColor', false);
             $moduleSettingsManager->delete('success');
         }
 
         $danger = $moduleSettingsManager->get('danger');
         if ($danger && $danger !== '#EC0426') {
             $coreSettingsManager->set('themeDangerColor', $danger);
-            $coreSettingsManager->set('useDefaultThemeDangerColor', false);
             $moduleSettingsManager->delete('danger');
         }
 
         $warning = $moduleSettingsManager->get('warning');
         if ($warning && $warning !== '#AF640E') {
             $coreSettingsManager->set('themeWarningColor', $warning);
-            $coreSettingsManager->set('useDefaultThemeWarningColor', false);
             $moduleSettingsManager->delete('warning');
         }
 
         $info = $moduleSettingsManager->get('info');
         if ($info && $info !== '#1A808E') {
             $coreSettingsManager->set('themeInfoColor', $info);
-            $coreSettingsManager->set('useDefaultThemeInfoColor', false);
             $moduleSettingsManager->delete('info');
         }
 
-        $default = $moduleSettingsManager->get('default');
-        if ($default && $default !== '#f3f3f3') {
-            $coreSettingsManager->set('themeLightColor', $default);
-            $coreSettingsManager->set('useDefaultThemeLightColor', false);
-            $moduleSettingsManager->delete('default'); // Default becomes Light
-        }
+        // HumHub 1.20: `light` is no theme color setting any more (the `$light` of the theme is used), and a theme color
+        // is stored only if it differs from the theme's
+        $moduleSettingsManager->delete('default');
 
         $link = $moduleSettingsManager->get('link');
         if ($link) {

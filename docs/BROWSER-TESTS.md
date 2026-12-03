@@ -190,6 +190,11 @@ do not block the tests.
   Each dropdown is fully visible inside the window and closes on a click outside.
 - Display: the item of the current page is highlighted in the main menu (open another menu item: the highlight
   follows).
+- Accessibility: in the accessibility tree (or with a screen reader's landmark list), the top bar has one navigation
+  landmark named "Main navigation" (in the language of the account) that holds the main menu items and the search;
+  the space chooser, the notifications, the messages and the account menu are outside it. The layout is the same as
+  before this change at 1440 px and, in T3, at 390 px (search icon next to the notifications, main menu in the bottom
+  bar).
 
 **T2. Top menu overflow** — as `TEST1`, any page, from 1440 px down to 600 px
 - Interaction: narrow the window step by step: the main menu items that no longer fit move into a "Menu"
@@ -236,7 +241,11 @@ several modules, and Administration > Users
   bar, with the same width, and never covers the top bar or the content; scroll back up: it returns to its place.
   A left menu taller than the window simply scrolls with the page.
 - Display: the active item has the style of the "Menu style" option (see T8); at 390 px the menu is a horizontal
-  row above the content.
+  row above the content. The icons of the entries are lined up, and Tab shows a focus ring inside each row.
+- Display: Account settings and Administration have the section menu of HumHub 1.20 (a card with the title and
+  the entries): its active entry follows the "Menu style" option too, and its entries have the "Menus" font size
+  and text color of the configuration. The pill tabs of a space or of an Administration page (e.g. Users) show
+  their active pill in the same style.
 - Interaction: only if the instance sets `collapsibleLeftNavigation` for the module in its configuration file (it
   cannot be changed from the browser, human only): the chevron of the menu heading collapses the menu and the
   content takes the whole width; the bars button brings it back.
@@ -255,6 +264,8 @@ several modules, and Administration > Users
   after the save. After a reload, the links, the top bar background and the
   active items of the left menu, the top menu and the bottom bar (at 390 px) show the new values; try the two
   other menu styles the same way.
+- Display: with each menu style, the active pill of the tabs of a space and the active entry of the Administration
+  section menu change with it (primary background, soft highlight, or accent outline and left rail).
 - Display: in dark mode, the dark variants ("Dark mode" fields under each color) are used and every text of the
   top bar, bottom bar and left menu stays readable.
 - Display: set the "Font family" of "Base fonts" to `Roboto`, save: the pages use Roboto. If the save showed the
@@ -276,6 +287,10 @@ content without an account" is checked in Administration > Users > Settings), th
 - Display: the dashboard, a space stream, a user profile, Account settings, the Administration, Messages, and a
   space with the Calendar or Wiki module (those that are installed): nothing overflows, overlaps or is unreadable,
   the top bar and the bottom bar stay in place, and the console has no error on any of them.
+- Display: below a stream entry with comments and likes, the Comment and Like links show only their icon followed
+  by their number (no number without comments); adding a comment updates the number.
+- Display: with a dark mode logo uploaded (Administration > Appearance > Images), the dark mode shows it in the top
+  bar, as high as the light logo and not round.
 - Display: with the profile language set to French (Account settings > Settings, restore it afterwards), the
   longer texts of the main menu and of the bottom bar are cut cleanly, without breaking either bar.
 
