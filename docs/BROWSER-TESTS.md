@@ -263,6 +263,16 @@ several modules, and Administration > Users
 - Data: restore the original values (noted in the setup), or use "Reset everything to default values" only if
   they were the defaults.
 
+**T8b. Icons in the links under the contents** — as `ADMIN` for the configuration, as `TEST1` for the checks, a
+space stream with a post that has a comment and a like (and, if installed, a calendar event and the Share Between
+module), at 1440 px
+- Display: by default ("Icons instead of texts in the links under the contents" checked, under "Streams"), the
+  links under the post show icons instead of "Comment", "Like" / "Unlike", the calendar download and reminder,
+  and "Share": a speech bubble with the comment count, an outline thumbs up (a filled one once liked) with the
+  like count, a calendar and a bell, a share icon.
+- Data: uncheck the option and save: after a reload, the same links show their texts ("Comment (1)", "Like (1)"…)
+  and nothing else changes. Check it again and save: the icons come back.
+
 **T9. Logged-out visitor** — logged out: a space visible to guests (only if "Allow visitors limited access to
 content without an account" is checked in Administration > Users > Settings), then the login page
 - Display: on the public space, the top bar shows the logo, the main menu and the "Sign in" (or "Sign in / up")

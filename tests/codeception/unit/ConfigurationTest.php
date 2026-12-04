@@ -49,6 +49,7 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertFalse($configuration->hideBottomMenuOnScrollDown);
         $this->assertFalse($configuration->topBarSingleRow);
         $this->assertFalse($configuration->hideTextInTopMenuItems, 'off by default');
+        $this->assertTrue($configuration->iconsInContentLinks, 'on by default');
         $this->assertSame('#123456', $configuration->linkColor);
     }
 

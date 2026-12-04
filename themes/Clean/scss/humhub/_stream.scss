@@ -24,7 +24,10 @@
     > span {
         line-height: normal; // Prevents from having 24px height because the line-height is inherited from a parent
     }
+}
 
+// "Icons instead of texts in the links under the contents" option (`iconsInContentLinks`)
+body.hh-ct-icons-in-content-links .wall-entry-controls {
     // Replace the Comment text with an icon
     a[data-action-click="comment.toggleComment"] {
         font-size: 0;
@@ -61,23 +64,6 @@
 
         &.unlike:before {
             content: "\f164"; // https://fontawesome.com/v4/icon/thumbs-up
-        }
-    }
-
-    // Replace the Calendar Event text with an icon
-    a[data-action-click="comment.toggleComment"] {
-        font-size: 0;
-
-        .comment-count {
-            font-size: 11px;
-        }
-
-        &:before {
-            font: normal normal normal 14px/1 FontAwesome;
-            -webkit-font-smoothing: antialiased;
-            font-size: 18px;
-            content: "\f0e5"; // https://fontawesome.com/v4/icon/comment-o
-            display: inline-block;
         }
     }
 

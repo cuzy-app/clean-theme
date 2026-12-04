@@ -171,6 +171,10 @@ JS);
             <?= $form->field($model, 'menuStyle')->dropDownList(Configuration::getMenuStyleOptions()) ?>
             <?= $form->endCollapsibleFields() ?>
 
+            <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Streams')) ?>
+            <?= $form->field($model, 'iconsInContentLinks')->checkbox() ?>
+            <?= $form->endCollapsibleFields() ?>
+
             <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Top menu')) ?>
             <?= $form->field($model, 'topBarSingleRow')->checkbox() ?>
             <div id="clean-theme-top-bar-single-row-fields">
