@@ -18,6 +18,7 @@ Changelog
 - Fix: The profile header styles follow the HumHub 1.20 markup (`.h1` and `.h2` classes, `.img-profile-header-default` for the default banner)
 - Chg: The colors use the Bootstrap and HumHub 1.20 CSS variables instead of the deprecated `--hh-text-color-*` and `--hh-background-color-*` ones; font sizes in rem
 - Chg: Removed the Select2 styles, no longer rendered by HumHub 1.20
+- Fix: Single-row top bar: the search icon has the size of the notification, message and dark mode icons and is centred on their line, in a button like theirs
 - Fix: The number of comments next to the Comment icon of a stream entry is shown again (HumHub 1.20 has it in the text of the link, "Comment (3)")
 - Enh: The "Menu style" option also applies to the pill tabs of HumHub 1.20 (space, profile and administration tabs) and to the section menus of the administration and of "My Settings", which also take the menu font size and text color; the Bootstrap 3 tab styles are removed
 - Enh: The rows of the left navigation follow HumHub 1.20 (icons in a fixed box, so the labels line up) and show the keyboard focus ring
@@ -26,7 +27,7 @@ Changelog
 - Fix: On phones, the bottom menu buttons without text and the notification dropdown follow the height of the single-row top bar again
 - Fix: The dark overlay of the user and space hover cards (Popover VCard module) applies to the Bootstrap 5 popover body
 - Fix: The "Choose the theme" button of the configuration page leads to Administration > Appearance > Theme
-- Chg: The font sizes of the configuration (base, panel heading, menu and top bar) are still entered in pixels but written in rem, so the text follows the font size chosen in the browser
+- Chg: All the font sizes of the configuration are in rem, so the text follows the font size chosen in the browser (1 is the font size of the browser, 16px by default, e.g. 0.875 for 14px): the base, panel heading, menu and top bar sizes instead of pixels, and the heading sizes (`--hh-ct-h1-font-size`…) instead of em of the base font size. The saved values are converted once, keeping their size (`Configuration::convertFontSizesToRem()`, also for modules writing into this configuration); the export marks its sizes as rem (`fontSizesInRem`), and a configuration exported from an earlier version is converted on import
 - Chg: The dates of the top bar lists and the counters of the stream entry links use the HumHub 1.20 "meta" text size
 - Chg: The reduced motion preference is handled by HumHub 1.20, which also applies the user's own "Reduce motion" option; the theme's own rules are removed
 - Chg: Removed the styles of markup HumHub 1.20 no longer renders (former module and space cards, contextual menus, left bar of the dropdown items, Spectrum color picker) and the `!important` declarations that only overrode the core

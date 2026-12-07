@@ -1,7 +1,7 @@
 <?php
 
+use humhub\components\Migration;
 use humhub\modules\cleanTheme\Module;
-use yii\db\Migration;
 
 class m250402_151649_bs5 extends Migration
 {

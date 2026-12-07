@@ -1,5 +1,6 @@
 <?php
+
 return [
-  'Collapse navigation' => '',
-  'Expand navigation' => '',
+    'Collapse navigation' => 'Plegar a navegación',
+    'Expand navigation' => 'Desplegar a navegación',
 ];

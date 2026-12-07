@@ -1,8 +1,8 @@
 <?php
 
+use humhub\components\Migration;
 use humhub\modules\cleanTheme\Module;
 use humhub\modules\cleanTheme\services\GoogleFontsService;
-use yii\db\Migration;
 
 class m261118_120000_download_google_fonts extends Migration
 {

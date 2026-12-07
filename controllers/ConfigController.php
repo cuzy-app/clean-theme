@@ -85,6 +85,8 @@ class ConfigController extends Controller
         foreach (Configuration::getAllAttributeNames() as $attributeName) {
             $configurationArray[$attributeName] = $configuration->$attributeName;
         }
+        // Tells the import that the heading font sizes are in rem, not in em as before 3.0.0
+        $configurationArray[Configuration::FONT_SIZES_IN_REM_SETTING] = true;
         return Yii::$app->response->sendContentAsFile(
             Json::encode($configurationArray),
             'humhub-clean-theme-configuration.json',

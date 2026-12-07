@@ -308,10 +308,21 @@
             }
         }
 
+        // The search item, in the middle of the bar
+        #search-menu-nav {
+            align-items: center;
+        }
+
+        // Only the icon: a button like the notification ones (`.notifications .btn-group > a`), with their
+        // font size and line height, not the top menu label's
         #search-menu {
             display: block;
             height: auto;
-            padding: 8px 2px;
+            padding: 5px 10px;
+            margin: 0 2px;
+            border-radius: 2px;
+            font-size: inherit;
+            line-height: inherit;
             color: var(--hh-ct-top-menu-text-color);
 
             &:hover,
@@ -324,6 +335,7 @@
             }
 
             i {
+                font-size: inherit;
                 margin-bottom: 0;
             }
         }

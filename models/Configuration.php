@@ -80,11 +80,34 @@ class Configuration extends Model
     ];
 
     /**
-     * Font sizes entered in pixels and written in rem (1rem being the browser's font size, 16px by default), so that
-     * the text follows the font size chosen in the browser
+     * Font sizes in rem (1rem being the browser's font size, 16px by default), so that the text follows the font size
+     * chosen in the browser. Values saved in pixels before 3.0.0 are converted, see `fontSizeToRem()`
      * @since 3.0.0
      */
     public const FONT_SIZE_ATTRIBUTES = ['fontSize', 'phFontSize', 'menuFontSize', 'topBarFontSize'];
+
+    /**
+     * Largest font size in rem accepted for `FONT_SIZE_ATTRIBUTES` (64px); a larger value is a size in pixels
+     * @since 3.0.0
+     */
+    public const MAX_FONT_SIZE_REM = 4;
+
+    /**
+     * Heading font sizes in rem; before 3.0.0 they were in em (relative to the base font size), see
+     * `convertFontSizesToRem()`
+     * @since 3.0.0
+     */
+    public const HEADING_FONT_SIZE_ATTRIBUTES = [
+        'h1FontSize', 'h1StreamFontSize', 'h2FontSize', 'h2StreamFontSize',
+        'h3FontSize', 'h4FontSize', 'h5FontSize', 'h6FontSize',
+    ];
+
+    /**
+     * Setting (and key of the exported configuration) set once the font sizes are in rem: base, panel heading,
+     * menu and top bar sizes were in pixels before 3.0.0, the heading sizes in em
+     * @since 3.0.0
+     */
+    public const FONT_SIZES_IN_REM_SETTING = 'fontSizesInRem';
 
     /**
      * Bootstrap colors read by its utilities from an `r, g, b` list (`{name}-rgb`), generated with the color
@@ -200,30 +223,30 @@ class Configuration extends Model
         'backgroundColorHighlight' => '',
         'backgroundColorHighlightSoft' => '',
         'fontFamily' => '',
-        'fontSize' => 'px',
+        'fontSize' => 'rem',
         'fontWeight' => '',
         'fontBoldWeight' => '',
         'headingFontFamily' => '',
-        'phFontSize' => 'px',
-        'h1FontSize' => 'em',
-        'h1StreamFontSize' => 'em',
-        'h2FontSize' => 'em',
-        'h2StreamFontSize' => 'em',
-        'h3FontSize' => 'em',
-        'h4FontSize' => 'em',
-        'h5FontSize' => 'em',
-        'h6FontSize' => 'em',
+        'phFontSize' => 'rem',
+        'h1FontSize' => 'rem',
+        'h1StreamFontSize' => 'rem',
+        'h2FontSize' => 'rem',
+        'h2StreamFontSize' => 'rem',
+        'h3FontSize' => 'rem',
+        'h4FontSize' => 'rem',
+        'h5FontSize' => 'rem',
+        'h6FontSize' => 'rem',
         'phFontWeight' => '',
         'panelBorderWidth' => 'px',
         'panelBorderStyle' => '',
         'panelBorderColor' => '',
         'panelBorderRadius' => 'px',
         'panelBoxShadow' => '',
-        'menuFontSize' => 'px',
+        'menuFontSize' => 'rem',
         'menuTextColor' => '',
         'menuBorderColor' => '',
         'topBarHeight' => 'px',
-        'topBarFontSize' => 'px',
+        'topBarFontSize' => 'rem',
         'topMenuNavJustifyContent' => '',
         'topMenuBackgroundColor' => '',
         'topMenuTextColor' => '',
@@ -277,27 +300,27 @@ class Configuration extends Model
     public string $backgroundColorPage = '#f1f4f5';
     public string $backgroundColorHighlight = '#daf0f3';
     public string $backgroundColorHighlightSoft = '#f2f9fb';
-    public string $fontSize = '14';
+    public string $fontSize = '0.875'; // 14px
     public string $fontFamily = 'Open Sans';
     public string $fontWeight = '400';
     public string $fontBoldWeight = '700';
     public string $headingFontFamily = 'Open Sans';
-    public string $phFontSize = '16'; // Panel Heading
-    public string $h1FontSize = '1.7';
-    public string $h1StreamFontSize = '1.45';
-    public string $h2FontSize = '1.5';
-    public string $h2StreamFontSize = '1.3';
-    public string $h3FontSize = '1.2';
-    public string $h4FontSize = '1.1';
-    public string $h5FontSize = '1.0';
-    public string $h6FontSize = '0.85';
+    public string $phFontSize = '1'; // Panel Heading, 16px
+    public string $h1FontSize = '1.4875'; // 23.8px
+    public string $h1StreamFontSize = '1.2688'; // 20.3px
+    public string $h2FontSize = '1.3125'; // 21px
+    public string $h2StreamFontSize = '1.1375'; // 18.2px
+    public string $h3FontSize = '1.05'; // 16.8px
+    public string $h4FontSize = '0.9625'; // 15.4px
+    public string $h5FontSize = '0.875'; // 14px
+    public string $h6FontSize = '0.7438'; // 11.9px
     public string $phFontWeight = '700'; // Panel Heading
     public string $panelBorderWidth = '1';
     public string $panelBorderStyle = 'solid';
     public string $panelBorderColor = '#d2d3e4';
     public string $panelBorderRadius = '4';
     public string $panelBoxShadow = '0 1px 10px #00000019';
-    public string $menuFontSize = '12';
+    public string $menuFontSize = '0.75'; // 12px
     public string $menuTextColor = '#31414a';
     public string $menuBorderColor = '#e4eaec';
     public string $menuStyle = self::MENU_STYLE_BACKGROUND;
@@ -308,7 +331,7 @@ class Configuration extends Model
      */
     public string|bool $topBarSingleRow = true;
     public string $topBarHeight = '50';
-    public string $topBarFontSize = '10';
+    public string $topBarFontSize = '0.625'; // 10px
     public string $topMenuNavJustifyContent = 'center';
     public string $topMenuBackgroundColor = '#ffffff';
     public string $topMenuTextColor = '#31414a';
@@ -488,6 +511,7 @@ class Configuration extends Model
     {
         return [
             [array_merge(static::getCssAttributeNames(), ['menuStyle']), 'string'],
+            [array_merge(self::FONT_SIZE_ATTRIBUTES, self::HEADING_FONT_SIZE_ATTRIBUTES), 'number', 'min' => 0.25, 'max' => self::MAX_FONT_SIZE_REM],
             [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems', 'hideTextInTopMenuItems'], 'boolean'],
         ];
     }
@@ -589,7 +613,7 @@ class Configuration extends Model
     public function attributeHints()
     {
         $inPx = Yii::t('CleanThemeModule.config', 'In pixel');
-        $inEm = Yii::t('CleanThemeModule.config', 'In relative size (em)');
+        $inRem = Yii::t('CleanThemeModule.config', 'In rem: 1 is the font size of the browser (16px by default), e.g. 0.875 for 14px');
         $googleFonts
             = Yii::t('CleanThemeModule.config', 'Google Font name') . ' '
             . Button::info(Yii::t('CleanThemeModule.config', 'Browse fonts'))->icon('external-link')->link('https://fonts.google.com/')->options(['target' => '_blank'])->loader(false)->sm() . ' (' . Yii::t('CleanThemeModule.config', 'Use the name in the URL') . ')<br>'
@@ -601,18 +625,18 @@ class Configuration extends Model
         return [
             'containerMaxWidth' => $inPx,
             'fontFamily' => $googleFonts,
-            'fontSize' => $inPx,
+            'fontSize' => $inRem,
             'headingFontFamily' => $googleFonts,
-            'phFontSize' => $inPx,
-            'menuFontSize' => $inPx,
-            'h1FontSize' => $inEm,
-            'h1StreamFontSize' => $inEm,
-            'h2FontSize' => $inEm,
-            'h2StreamFontSize' => $inEm,
-            'h3FontSize' => $inEm,
-            'h4FontSize' => $inEm,
-            'h5FontSize' => $inEm,
-            'h6FontSize' => $inEm,
+            'phFontSize' => $inRem,
+            'menuFontSize' => $inRem,
+            'h1FontSize' => $inRem,
+            'h1StreamFontSize' => $inRem,
+            'h2FontSize' => $inRem,
+            'h2StreamFontSize' => $inRem,
+            'h3FontSize' => $inRem,
+            'h4FontSize' => $inRem,
+            'h5FontSize' => $inRem,
+            'h6FontSize' => $inRem,
             'panelBorderWidth' => $inPx,
             'panelBorderRadius' => $inPx,
             'panelBoxShadow' => Yii::t('CleanThemeModule.config', 'CSS value (e.g. {cssValue1} or {cssValue2}, see {documentation})', [
@@ -622,7 +646,7 @@ class Configuration extends Model
             ]),
             'topBarSingleRow' => Yii::t('CleanThemeModule.config', 'Logo, navigation and account menu in one bar. If unchecked, the standard two-row top bar of HumHub is used on computers and tablets; phones and the mobile app keep the single-row top bar and the bottom menu.'),
             'topBarHeight' => $inPx,
-            'topBarFontSize' => $inPx,
+            'topBarFontSize' => $inRem,
             'hideTextInTopMenuItems' => Yii::t('CleanThemeModule.config', 'Only the icons are shown, the text appears when the mouse is over a button.'),
         ];
     }
@@ -631,6 +655,9 @@ class Configuration extends Model
     {
         foreach (static::getAllAttributeNames() as $attributeName) {
             $this->$attributeName = $this->settingsManager->get($attributeName, $this->$attributeName);
+        }
+        foreach (self::FONT_SIZE_ATTRIBUTES as $attributeName) {
+            $this->$attributeName = static::fontSizeToRem($this->$attributeName);
         }
         $this->topBarSingleRow = (bool)$this->topBarSingleRow;
         $this->hideTopMenuOnScrollDown = (bool)$this->hideTopMenuOnScrollDown;
@@ -742,8 +769,8 @@ class Configuration extends Model
                 ? '"' . $this->$name . '", "HumHub Emoji", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
                 : $this->$name;
 
-            if (in_array($name, self::FONT_SIZE_ATTRIBUTES, true) && is_numeric($value)) {
-                [$value, $unit] = [static::pxToRem((float)$value), 'rem'];
+            if (in_array($name, self::FONT_SIZE_ATTRIBUTES, true)) {
+                $value = static::fontSizeToRem($value);
             }
 
             // Example for `$containerMaxWidth` attribute: `--container-max-width: 1600px;`
@@ -852,6 +879,69 @@ class Configuration extends Model
     public static function pxToRem(float $px): string
     {
         return rtrim(rtrim(number_format($px / 16, 4, '.', ''), '0'), '.');
+    }
+
+    /**
+     * A font size of `FONT_SIZE_ATTRIBUTES` in rem. Before 3.0.0 these sizes were in pixels: a value above
+     * `MAX_FONT_SIZE_REM` can only be one (a configuration exported from an earlier version, a setting written by
+     * another module) and is converted.
+     *
+     * @return string The size in rem, e.g. `0.875` for `0.875` or `14`
+     * @since 3.0.0
+     */
+    public static function fontSizeToRem(mixed $value): string
+    {
+        $value = trim((string)$value);
+
+        return is_numeric($value) && (float)$value > self::MAX_FONT_SIZE_REM ? static::pxToRem((float)$value) : $value;
+    }
+
+    /**
+     * @param mixed $em a heading size in em, as saved before 3.0.0
+     * @param string $baseRem the base font size in rem
+     * @return string The size in rem, e.g. `1.4875` for 1.7em of 0.875rem
+     * @since 3.0.0
+     */
+    public static function emToRem(mixed $em, string $baseRem): string
+    {
+        $em = trim((string)$em);
+        if (!is_numeric($em) || !is_numeric($baseRem)) {
+            return $em;
+        }
+
+        return rtrim(rtrim(number_format((float)$em * (float)$baseRem, 4, '.', ''), '0'), '.');
+    }
+
+    /**
+     * Converts the saved font sizes from the units of the versions before 3.0.0 to rem, once: the base, panel
+     * heading, menu and top bar sizes from pixels, the heading sizes from em (of the base font size). Called by the
+     * migration of this module and by the modules that write into this configuration, whichever runs first.
+     *
+     * @since 3.0.0
+     */
+    public static function convertFontSizesToRem(SettingsManager $settings): void
+    {
+        if ($settings->get(self::FONT_SIZES_IN_REM_SETTING)) {
+            return;
+        }
+
+        foreach (self::FONT_SIZE_ATTRIBUTES as $attributeName) {
+            $value = $settings->get($attributeName);
+            if ($value !== null) {
+                $settings->set($attributeName, static::fontSizeToRem($value));
+            }
+        }
+
+        // An em of the stored headings was relative to the base font size (14px if never changed)
+        $baseRem = (string)$settings->get('fontSize', (new static())->fontSize);
+        foreach (self::HEADING_FONT_SIZE_ATTRIBUTES as $attributeName) {
+            $value = $settings->get($attributeName);
+            if ($value !== null) {
+                $settings->set($attributeName, static::emToRem($value, $baseRem));
+            }
+        }
+
+        $settings->set(self::FONT_SIZES_IN_REM_SETTING, true);
     }
 
     public static function isDarkColorAttribute(string $name): bool

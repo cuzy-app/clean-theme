@@ -124,23 +124,23 @@ JS);
 
         <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Base fonts')) ?>
         <?= $form->field($model, 'fontFamily')->textInput() ?>
-        <?= $form->field($model, 'fontSize')->textInput(['type' => 'number', 'step' => 1, 'min' => 6]) ?>
+        <?= $form->field($model, 'fontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.375, 'max' => 4]) ?>
         <?= $form->field($model, 'fontWeight')->textInput() ?>
         <?= $form->field($model, 'fontBoldWeight')->textInput() ?>
         <?= $form->endCollapsibleFields() ?>
 
         <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Heading fonts')) ?>
         <?= $form->field($model, 'headingFontFamily')->textInput() ?>
-        <?= $form->field($model, 'phFontSize')->textInput(['type' => 'number', 'step' => 1, 'min' => 6]) ?>
+        <?= $form->field($model, 'phFontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.375, 'max' => 4]) ?>
         <?= $form->field($model, 'phFontWeight')->textInput() ?>
-        <?= $form->field($model, 'h1FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h1StreamFontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h2FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h2StreamFontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h3FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h4FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h5FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
-        <?= $form->field($model, 'h6FontSize')->textInput(['type' => 'number', 'step' => 0.01, 'min' => 0.5]) ?>
+        <?= $form->field($model, 'h1FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h1StreamFontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h2FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h2StreamFontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h3FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h4FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h5FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
+        <?= $form->field($model, 'h6FontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
         <?= $form->endCollapsibleFields() ?>
 
         <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Panel borders')) ?>
@@ -153,7 +153,7 @@ JS);
         <?= $form->endCollapsibleFields() ?>
 
         <?= $form->beginCollapsibleFields(Yii::t('CleanThemeModule.config', 'Menus')) ?>
-        <?= $form->field($model, 'menuFontSize')->textInput(['type' => 'number', 'step' => 1, 'min' => 6]) ?>
+        <?= $form->field($model, 'menuFontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.375, 'max' => 4]) ?>
         <?= $form->field($model, 'menuTextColor', $colorInputOptions)->colorInput()->label(null, $colorInputLabelOptions) ?>
         <?= $form->field($model, 'menuTextColorDark', $darkColorInputOptions)->colorInput()->label(null, $darkColorInputLabelOptions) ?>
         <?= $form->field($model, 'menuBorderColor', $colorInputOptions)->colorInput()->label(null, $colorInputLabelOptions) ?>
@@ -165,7 +165,7 @@ JS);
         <?= $form->field($model, 'topBarSingleRow')->checkbox() ?>
         <div id="clean-theme-top-bar-single-row-fields">
         <?= $form->field($model, 'topBarHeight')->textInput(['type' => 'number', 'step' => 1, 'min' => 50, 'max' => 150]) ?>
-        <?= $form->field($model, 'topBarFontSize')->textInput(['type' => 'number', 'step' => 1, 'min' => 4]) ?>
+        <?= $form->field($model, 'topBarFontSize')->textInput(['type' => 'number', 'step' => 'any', 'min' => 0.25, 'max' => 4]) ?>
         <?= $form->field($model, 'topMenuNavJustifyContent')->dropDownList(Configuration::getJustifyContentOptions()) ?>
         </div>
         <?= $form->field($model, 'hideTextInTopMenuItems')->checkbox() ?>

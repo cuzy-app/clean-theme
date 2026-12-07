@@ -102,6 +102,46 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertSame($linkColor, $this->newConfiguration()->linkColor, 'nothing is saved');
     }
 
+    public function testFontSizesSavedInPixelsAreConvertedToRem(): void
+    {
+        $this->assertSame('0.875', Configuration::fontSizeToRem('0.875'));
+        $this->assertSame('4', Configuration::fontSizeToRem('4'));
+        $this->assertSame('0.9375', Configuration::fontSizeToRem('15'), 'a size in pixels from before 3.0.0');
+        $this->assertSame('', Configuration::fontSizeToRem(''));
+
+        // A setting saved in pixels is shown in rem and written in rem
+        $settings = $this->getCleanThemeModule()->settings;
+        $settings->set('menuFontSize', '13');
+        $configuration = $this->newConfiguration();
+        $this->assertSame('0.8125', $configuration->menuFontSize);
+        $this->assertStringContainsString('    --hh-ct-menu-font-size: 0.8125rem;' . PHP_EOL, $configuration->getCss());
+
+        // A size in rem above 4 (64px) is refused
+        $configuration->fontSize = '14';
+        $this->assertFalse($configuration->validate(['fontSize']));
+    }
+
+    public function testFontSizesOfEarlierVersionsAreConvertedOnce(): void
+    {
+        $settings = $this->getCleanThemeModule()->settings;
+        $settings->delete(Configuration::FONT_SIZES_IN_REM_SETTING);
+        $settings->set('fontSize', '16'); // px
+        $settings->set('menuFontSize', '13'); // px
+        $settings->set('h1FontSize', '1.5'); // em of the base font size
+        $settings->delete('h2FontSize'); // never saved: keeps the default
+
+        Configuration::convertFontSizesToRem($settings);
+        Configuration::convertFontSizesToRem($settings); // a second call changes nothing
+
+        $this->assertSame('1', (string)$settings->get('fontSize'));
+        $this->assertSame('0.8125', (string)$settings->get('menuFontSize'));
+        $this->assertSame('1.5', (string)$settings->get('h1FontSize'), '1.5em of 1rem');
+        $this->assertNull($settings->get('h2FontSize'));
+        $this->assertTrue((bool)$settings->get(Configuration::FONT_SIZES_IN_REM_SETTING));
+
+        $this->assertSame('1.4875', Configuration::emToRem('1.7', '0.875'));
+    }
+
     public function testCssVariables(): void
     {
         $configuration = new Configuration(['settingsManager' => $this->getCleanThemeModule()->settings]);
@@ -113,8 +153,8 @@ class ConfigurationTest extends CleanThemeTestCase
         [$root, $dark] = $this->getCssBlocks($css);
 
         $this->assertStringContainsString('    --hh-ct-container-max-width: 1600px;' . PHP_EOL, $root);
-        $this->assertStringContainsString('    --hh-ct-h1-font-size: 1.7em;' . PHP_EOL, $root);
-        // The font sizes entered in pixels are written in rem (1rem = 16px)
+        $this->assertStringContainsString('    --hh-ct-h1-font-size: 1.4875rem;' . PHP_EOL, $root);
+        // The font sizes are in rem (1rem = 16px)
         $this->assertStringContainsString('    --hh-ct-font-size: 0.875rem;' . PHP_EOL, $root);
         $this->assertStringContainsString('    --hh-ct-ph-font-size: 1rem;' . PHP_EOL, $root);
         $this->assertStringContainsString('    --hh-ct-menu-font-size: 0.75rem;' . PHP_EOL, $root);
@@ -241,6 +281,10 @@ class ConfigurationTest extends CleanThemeTestCase
         $json['unknownAttribute'] = 'ignored';
         // An option without a field since HumHub 1.20 (no token to drive), as in the exports of earlier versions
         $json['textColorSoft3'] = '#abcdef';
+        // A font size in pixels, as in the exports of earlier versions
+        $json['phFontSize'] = '18';
+        $this->assertTrue($json[Configuration::FONT_SIZES_IN_REM_SETTING], 'the export says its sizes are in rem');
+        $json['h1FontSize'] = '1.5';
 
         $file = tempnam(sys_get_temp_dir(), 'clean-theme');
         file_put_contents($file, json_encode($json));
@@ -264,6 +308,36 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertSame('#123456', $reloaded->linkColor);
         $this->assertTrue($reloaded->hideTopMenuOnScrollDown);
         $this->assertSame('#abcdef', $reloaded->textColorSoft3, 'still imported, though it has no field');
+        $this->assertSame('1.125', $reloaded->phFontSize, 'converted to rem');
+        $this->assertSame('1.5', $reloaded->h1FontSize, 'already in rem');
+    }
+
+    public function testHeadingSizesOfAnEarlierExportAreConvertedFromEm(): void
+    {
+        $json = ['fontSize' => '16', 'h1FontSize' => '1.5', 'h2FontSize' => '1.25']; // px and em, no rem marker
+
+        $file = tempnam(sys_get_temp_dir(), 'clean-theme');
+        file_put_contents($file, json_encode($json));
+        $_FILES = ['UploadConfiguration' => [
+            'name' => ['jsonConfigurationFile' => 'humhub-clean-theme-configuration.json'],
+            'type' => ['jsonConfigurationFile' => 'application/json'],
+            'tmp_name' => ['jsonConfigurationFile' => $file],
+            'error' => ['jsonConfigurationFile' => UPLOAD_ERR_OK],
+            'size' => ['jsonConfigurationFile' => filesize($file)],
+        ]];
+        UploadedFile::reset();
+        try {
+            $this->assertTrue((new UploadConfiguration())->save());
+        } finally {
+            $_FILES = [];
+            UploadedFile::reset();
+            unlink($file);
+        }
+
+        $reloaded = $this->newConfiguration();
+        $this->assertSame('1', $reloaded->fontSize);
+        $this->assertSame('1.5', $reloaded->h1FontSize, '1.5em of 16px = 1.5rem');
+        $this->assertSame('1.25', $reloaded->h2FontSize);
     }
 
     /**
