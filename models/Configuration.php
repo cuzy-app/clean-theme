@@ -678,6 +678,11 @@ class Configuration extends Model
      */
     public function isTopBarSingleRowRendered(): bool
     {
+        if (!Yii::$app->request instanceof \yii\web\Request) {
+            // A console request (the queue worker rendering an email) has no headers to detect a device from
+            return (bool)$this->topBarSingleRow;
+        }
+
         return $this->topBarSingleRow
             || DeviceDetectorHelper::isAppRequest()
             || (DeviceDetectorHelper::isMobile() && !DeviceDetectorHelper::isTablet()); // `isMobile()` includes tablets
