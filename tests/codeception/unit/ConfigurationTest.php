@@ -36,6 +36,24 @@ class ConfigurationTest extends CleanThemeTestCase
         }
     }
 
+    /**
+     * The queue worker renders emails in a console request, which has no headers: the top bar check must not read them
+     */
+    public function testTheTopBarCheckWorksInAConsoleRequest(): void
+    {
+        $request = Yii::$app->get('request');
+        Yii::$app->set('request', new \yii\console\Request());
+        try {
+            $configuration = $this->newConfiguration();
+            $configuration->topBarSingleRow = false;
+            $this->assertFalse($configuration->isTopBarSingleRowRendered());
+            $configuration->topBarSingleRow = true;
+            $this->assertTrue($configuration->isTopBarSingleRowRendered());
+        } finally {
+            Yii::$app->set('request', $request);
+        }
+    }
+
     public function testBooleanSettingsAreBooleansAfterLoading(): void
     {
         $settings = $this->getCleanThemeModule()->settings;
