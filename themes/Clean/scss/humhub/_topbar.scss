@@ -185,7 +185,10 @@
                 }
             }
 
+            // The unread count stays solid, as in the core's top bar (whose rule does not reach `#topbar`)
             .btn-group > .badge {
+                --bs-badge-color: var(--hh-danger-contrast);
+                background-color: var(--bs-danger);
                 position: absolute;
                 top: -3px;
                 right: -2px;
