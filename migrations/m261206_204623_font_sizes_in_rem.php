@@ -11,7 +11,7 @@ class m261206_204623_font_sizes_in_rem extends Migration
      */
     public function safeUp()
     {
-        // Since 3.0.0: the font sizes of the configuration are in rem instead of pixels, the heading sizes instead of em
+        // Since 2.7.0: the font sizes of the configuration are in rem instead of pixels, the heading sizes instead of em
         /** @var Module|null $module */
         $module = Yii::$app->getModule('clean-theme');
         if ($module) {

@@ -39,13 +39,13 @@ class Configuration extends Model
     public const TOP_BAR_HEIGHT_SM = 50;
     /**
      * Height of the two-row top bar (HumHub core `_topbar.scss`: 2 rows of `--hh-topbar-height`), see `isTopBarSingleRowRendered()`
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public const TOP_BAR_HEIGHT_TWO_ROWS = 'calc(var(--hh-topbar-height) * 2)';
     public const TOP_BAR_BOTTOM_SPACING_SM = 5;
     /**
      * Classes of the `html` tag for the top bar rendered for the request (see `isTopBarSingleRowRendered()`)
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public const HTML_CLASS_TOP_BAR_SINGLE_ROW = 'hh-ct-top-bar-single-row';
     public const HTML_CLASS_TOP_BAR_TWO_ROWS = 'hh-ct-top-bar-two-rows';
@@ -65,7 +65,7 @@ class Configuration extends Model
      * or `--hh-*` for the roles Bootstrap lacks): the former `--hh-text-color-*` and `--hh-background-color-*`
      * variables are no longer read by the core, which declares them as aliases of these tokens. The other attributes
      * use their prefix (`CSS_ATTRIBUTE_PREFIXES`) and name. Same names for the dark mode attributes.
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public const CSS_VARIABLE_NAMES = [
         'textColorMain' => '--bs-body-color',
@@ -81,21 +81,21 @@ class Configuration extends Model
 
     /**
      * Font sizes in rem (1rem being the browser's font size, 16px by default), so that the text follows the font size
-     * chosen in the browser. Values saved in pixels before 3.0.0 are converted, see `fontSizeToRem()`
-     * @since 3.0.0
+     * chosen in the browser. Values saved in pixels before 2.7.0 are converted, see `fontSizeToRem()`
+     * @since 2.7.0
      */
     public const FONT_SIZE_ATTRIBUTES = ['fontSize', 'phFontSize', 'menuFontSize', 'topBarFontSize'];
 
     /**
      * Largest font size in rem accepted for `FONT_SIZE_ATTRIBUTES` (64px); a larger value is a size in pixels
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public const MAX_FONT_SIZE_REM = 4;
 
     /**
-     * Heading font sizes in rem; before 3.0.0 they were in em (relative to the base font size), see
+     * Heading font sizes in rem; before 2.7.0 they were in em (relative to the base font size), see
      * `convertFontSizesToRem()`
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public const HEADING_FONT_SIZE_ATTRIBUTES = [
         'h1FontSize', 'h1StreamFontSize', 'h2FontSize', 'h2StreamFontSize',
@@ -104,14 +104,14 @@ class Configuration extends Model
 
     /**
      * Setting (and key of the exported configuration) set once the font sizes are in rem: base, panel heading,
-     * menu and top bar sizes were in pixels before 3.0.0, the heading sizes in em
-     * @since 3.0.0
+     * menu and top bar sizes were in pixels before 2.7.0, the heading sizes in em
+     * @since 2.7.0
      */
     public const FONT_SIZES_IN_REM_SETTING = 'fontSizesInRem';
 
     /**
      * Bootstrap colors read by its utilities from an `r, g, b` list (`{name}-rgb`), generated with the color
-     * @since 3.0.0
+     * @since 2.7.0
      */
     private const CSS_VARIABLES_WITH_RGB = [
         '--bs-body-color',
@@ -327,7 +327,7 @@ class Configuration extends Model
     /**
      * Logo, navigation and account menu in a single top bar. If false, the HumHub core two-row top bar is used
      * on computers and tablets (see `isTopBarSingleRowRendered()`).
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public string|bool $topBarSingleRow = true;
     public string $topBarHeight = '50';
@@ -344,7 +344,7 @@ class Configuration extends Model
     public string|bool $hideTextInBottomMenuItems = false;
     /**
      * On large screens, the top menu buttons show only their icon, their text being shown in a tooltip
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public string|bool $hideTextInTopMenuItems = false;
 
@@ -475,7 +475,7 @@ class Configuration extends Model
      * @param string $name Configuration attribute name
      * @return string CSS variable name; a dark mode attribute without a design token keeps the `-dark` suffix of its
      * name, which the caller removes
-     * @since 3.0.0
+     * @since 2.7.0
      */
     private static function getCssVariableName(string $name): string
     {
@@ -674,7 +674,7 @@ class Configuration extends Model
      * The top bar is chosen from the device, not from the screen width: both are usable at every width, so a
      * resized window keeps a working top bar until the next page load.
      *
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public function isTopBarSingleRowRendered(): bool
     {
@@ -879,7 +879,7 @@ class Configuration extends Model
 
     /**
      * @return string The size in rem, e.g. `0.875` for 14 (px)
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public static function pxToRem(float $px): string
     {
@@ -887,12 +887,12 @@ class Configuration extends Model
     }
 
     /**
-     * A font size of `FONT_SIZE_ATTRIBUTES` in rem. Before 3.0.0 these sizes were in pixels: a value above
+     * A font size of `FONT_SIZE_ATTRIBUTES` in rem. Before 2.7.0 these sizes were in pixels: a value above
      * `MAX_FONT_SIZE_REM` can only be one (a configuration exported from an earlier version, a setting written by
      * another module) and is converted.
      *
      * @return string The size in rem, e.g. `0.875` for `0.875` or `14`
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public static function fontSizeToRem(mixed $value): string
     {
@@ -902,10 +902,10 @@ class Configuration extends Model
     }
 
     /**
-     * @param mixed $em a heading size in em, as saved before 3.0.0
+     * @param mixed $em a heading size in em, as saved before 2.7.0
      * @param string $baseRem the base font size in rem
      * @return string The size in rem, e.g. `1.4875` for 1.7em of 0.875rem
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public static function emToRem(mixed $em, string $baseRem): string
     {
@@ -918,11 +918,11 @@ class Configuration extends Model
     }
 
     /**
-     * Converts the saved font sizes from the units of the versions before 3.0.0 to rem, once: the base, panel
+     * Converts the saved font sizes from the units of the versions before 2.7.0 to rem, once: the base, panel
      * heading, menu and top bar sizes from pixels, the heading sizes from em (of the base font size). Called by the
      * migration of this module and by the modules that write into this configuration, whichever runs first.
      *
-     * @since 3.0.0
+     * @since 2.7.0
      */
     public static function convertFontSizesToRem(SettingsManager $settings): void
     {

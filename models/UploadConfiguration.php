@@ -50,7 +50,7 @@ class UploadConfiguration extends Model
         $module = Yii::$app->getModule('clean-theme');
         $configuration = $module->getConfiguration();
 
-        // A configuration exported before 3.0.0 has its heading font sizes in em of the base font size
+        // A configuration exported before 2.7.0 has its heading font sizes in em of the base font size
         if (empty($configurationValues[Configuration::FONT_SIZES_IN_REM_SETTING])) {
             $baseRem = Configuration::fontSizeToRem($configurationValues['fontSize'] ?? $configuration->fontSize);
             foreach (Configuration::HEADING_FONT_SIZE_ATTRIBUTES as $attributeName) {
@@ -62,7 +62,7 @@ class UploadConfiguration extends Model
 
         foreach ($configurationValues as $attributeName => $value) {
             if (isset($configuration->$attributeName)) {
-                // A configuration exported before 3.0.0 has its font sizes in pixels
+                // A configuration exported before 2.7.0 has its font sizes in pixels
                 $configuration->$attributeName = in_array($attributeName, Configuration::FONT_SIZE_ATTRIBUTES, true)
                     ? Configuration::fontSizeToRem($value)
                     : $value;

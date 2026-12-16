@@ -124,7 +124,7 @@ class ConfigurationTest extends CleanThemeTestCase
     {
         $this->assertSame('0.875', Configuration::fontSizeToRem('0.875'));
         $this->assertSame('4', Configuration::fontSizeToRem('4'));
-        $this->assertSame('0.9375', Configuration::fontSizeToRem('15'), 'a size in pixels from before 3.0.0');
+        $this->assertSame('0.9375', Configuration::fontSizeToRem('15'), 'a size in pixels from before 2.7.0');
         $this->assertSame('', Configuration::fontSizeToRem(''));
 
         // A setting saved in pixels is shown in rem and written in rem
