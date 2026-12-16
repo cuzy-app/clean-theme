@@ -185,15 +185,18 @@
                 }
             }
 
-            // The unread count stays solid, as in the core's top bar (whose rule does not reach `#topbar`)
+            // The unread count stays solid, as in the core's top bar (whose rule does not reach `#topbar`). Above the
+            // next button; a click on it reaches the button below (the badge is `aria-hidden`)
             .btn-group > .badge {
                 --bs-badge-color: var(--hh-danger-contrast);
                 background-color: var(--bs-danger);
                 position: absolute;
                 top: -3px;
                 right: -2px;
+                z-index: 1;
                 padding: 4px;
-                min-width: 18px; // Insure that the badge is round when only 1 digit
+                min-width: calc(1em + .5rem); // As wide as high: a single digit makes a circle
+                pointer-events: none;
             }
 
             .dropdown-menu {

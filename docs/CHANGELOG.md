@@ -32,6 +32,7 @@ Changelog
 - Chg: The reduced motion preference is handled by HumHub 1.20, which also applies the user's own "Reduce motion" option; the theme's own rules are removed
 - Chg: Removed the styles of markup HumHub 1.20 no longer renders (former module and space cards, contextual menus, left bar of the dropdown items, Spectrum color picker) and the `!important` declarations that only overrode the core
 - Fix: A data table inside a card (e.g. the transactions and discounts of an eCommerce order, Admin › Homepages, Admin › Settings › Topics) no longer gets a thick frame (white in dark mode)
+- Fix: Top bar: a click on the notification count opens the notifications, and a single digit is round
 
 2.6.1 (November 25, 2026)
 ------------------
