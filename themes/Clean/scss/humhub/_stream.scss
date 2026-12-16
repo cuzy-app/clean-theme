@@ -25,6 +25,13 @@
         line-height: normal; // Prevents from having 24px height because the line-height is inherited from a parent
     }
 
+    // As flex items, they take the height of their icon instead of the inherited line-height, so all icons are
+    // vertically centred on the same line
+    > reaction-link,
+    > .share-between-container {
+        display: flex;
+    }
+
     // Only the icons of the Comment and Like links (HumHub core), their text stays for screen readers
     a[data-action-click="comment.toggleComment"],
     .likeLinkContainer a.likeAnchor {
