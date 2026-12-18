@@ -1,3 +1,5 @@
+// TODO: HumHub 1.21 removes the `.panel` fallback of modules not converted yet (core `_bootstrap3.scss`): remove the
+// `.panel`, `.panel-heading` and `.panel-body` rules of this file then.
 .panel {
     border-width: var(--hh-ct-panel-border-width);
     border-style: var(--hh-ct-panel-border-style);
