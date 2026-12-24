@@ -11,7 +11,7 @@ humhub.module('cleanTheme.topMenuTexts', function (module, require, $) {
 
         // Delegated: the buttons moved back from the "Menu" dropdown get it too
         new bootstrap.Tooltip(nav, {
-            selector: '#top-menu-nav > li > a',
+            selector: '#top-menu-nav > li > a:not([data-bs-toggle])', // Not on dropdown toggles: Bootstrap allows one component per element, so a Tooltip would prevent the Dropdown from closing
             placement: 'bottom',
             container: 'body',
             title: function (el) {

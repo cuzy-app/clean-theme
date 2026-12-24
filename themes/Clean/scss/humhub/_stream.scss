@@ -31,7 +31,11 @@
     > .share-between-container {
         display: flex;
     }
+}
 
+// "Icons instead of texts in the links under the contents" option (`iconsInContentLinks`); when off, the links
+// keep the look of the core (icon and text)
+body.hh-ct-icons-in-content-links .wall-entry-controls {
     // Only the icons of the Comment and Like links (HumHub core), their text stays for screen readers
     a[data-action-click="comment.toggleComment"],
     .likeLinkContainer a.likeAnchor {

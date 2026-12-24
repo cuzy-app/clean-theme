@@ -347,6 +347,11 @@ class Configuration extends Model
      * @since 2.7.0
      */
     public string|bool $hideTextInTopMenuItems = false;
+    /**
+     * The links under the contents of the streams (Comment, Like…) show an icon instead of their text
+     * @since 2.7.0
+     */
+    public string|bool $iconsInContentLinks = true;
 
     /**
      * Whether the Google Fonts could not be downloaded on the last `save()` (see `GoogleFontsService::download()`)
@@ -424,6 +429,7 @@ class Configuration extends Model
             'hideBottomMenuOnScrollDown',
             'hideTextInBottomMenuItems',
             'hideTextInTopMenuItems',
+            'iconsInContentLinks',
         ]);
     }
 
@@ -512,7 +518,7 @@ class Configuration extends Model
         return [
             [array_merge(static::getCssAttributeNames(), ['menuStyle']), 'string'],
             [array_merge(self::FONT_SIZE_ATTRIBUTES, self::HEADING_FONT_SIZE_ATTRIBUTES), 'number', 'min' => 0.25, 'max' => self::MAX_FONT_SIZE_REM],
-            [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems', 'hideTextInTopMenuItems'], 'boolean'],
+            [['topBarSingleRow', 'hideTopMenuOnScrollDown', 'hideBottomMenuOnScrollDown', 'hideTextInBottomMenuItems', 'hideTextInTopMenuItems', 'iconsInContentLinks'], 'boolean'],
         ];
     }
 
@@ -578,6 +584,7 @@ class Configuration extends Model
             'hideBottomMenuOnScrollDown' => Yii::t('CleanThemeModule.config', 'Hide the bottom menu on scroll down'),
             'hideTextInBottomMenuItems' => Yii::t('CleanThemeModule.config', 'Hide the text of the bottom menu buttons'),
             'hideTextInTopMenuItems' => Yii::t('CleanThemeModule.config', 'Hide the text of the top menu buttons on large screens'),
+            'iconsInContentLinks' => Yii::t('CleanThemeModule.config', 'Icons instead of texts in the links under the contents'),
 
             // Dark mode colors
             'linkColorDark' => $variantForDarkModeLabel,
@@ -648,6 +655,7 @@ class Configuration extends Model
             'topBarHeight' => $inPx,
             'topBarFontSize' => $inRem,
             'hideTextInTopMenuItems' => Yii::t('CleanThemeModule.config', 'Only the icons are shown, the text appears when the mouse is over a button.'),
+            'iconsInContentLinks' => Yii::t('CleanThemeModule.config', 'E.g. "Comment", "Like", "Share", and the calendar event download and reminder links, with their counter.'),
         ];
     }
 
@@ -664,6 +672,7 @@ class Configuration extends Model
         $this->hideBottomMenuOnScrollDown = (bool)$this->hideBottomMenuOnScrollDown;
         $this->hideTextInBottomMenuItems = (bool)$this->hideTextInBottomMenuItems;
         $this->hideTextInTopMenuItems = (bool)$this->hideTextInTopMenuItems;
+        $this->iconsInContentLinks = (bool)$this->iconsInContentLinks;
     }
 
     /**
