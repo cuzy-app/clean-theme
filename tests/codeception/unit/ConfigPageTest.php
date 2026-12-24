@@ -49,6 +49,7 @@ class ConfigPageTest extends CleanThemeTestCase
         $this->assertStringContainsString('id="clean-theme-configuration-import-export"', $html);
         $this->assertStringNotContainsString('panel-heading', $html);
         $this->assertStringContainsString('[textColorMain]', $html);
+        $this->assertStringContainsString('[iconsInContentLinks]', $html);
         foreach (['textColorDefault', 'textColorSoft', 'textColorSoft3', 'textColorContrast'] as $attribute) {
             $this->assertStringNotContainsString('[' . $attribute . ']', $html, $attribute . ': no HumHub 1.20 token, no field');
             $this->assertStringNotContainsString('[' . $attribute . 'Dark]', $html);

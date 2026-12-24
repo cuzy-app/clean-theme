@@ -84,6 +84,7 @@ class ConfigurationTest extends CleanThemeTestCase
             'menuStyle' => Configuration::MENU_STYLE_SOFT,
             'hideTopMenuOnScrollDown' => '1',
             'hideBottomMenuOnScrollDown' => '0',
+            'iconsInContentLinks' => '0',
         ]]));
         $this->assertTrue($configuration->save(), json_encode($configuration->getErrors()));
         $this->assertFalse($configuration->hasGoogleFontsDownloadFailed(), 'Open Sans is hosted locally: nothing to download');
@@ -98,6 +99,7 @@ class ConfigurationTest extends CleanThemeTestCase
         $this->assertSame(Configuration::MENU_STYLE_SOFT, $reloaded->menuStyle);
         $this->assertTrue($reloaded->hideTopMenuOnScrollDown);
         $this->assertFalse($reloaded->hideBottomMenuOnScrollDown);
+        $this->assertFalse($reloaded->iconsInContentLinks, 'the icons in the links under the contents can be turned off');
 
         $cssVersion = $this->getCleanThemeModule()->settings->get(Configuration::CSS_VERSION_SETTING);
         $this->assertNotEmpty($cssVersion);
