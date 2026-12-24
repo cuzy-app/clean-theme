@@ -89,4 +89,7 @@ return [
     'You must authorize HumHub to download Google Fonts in the configuration file: {seeDocumentationLink}' => 'Vi devas permesi al HumHub elŝuti Google Fonts en la agorda dosiero: {seeDocumentationLink}',
     'documentation' => 'dokumentaro',
     'see documentation' => 'vidu la dokumentaron',
+    'E.g. "Comment", "Like", "Share", and the calendar event download and reminder links, with their counter.' => 'Ekzemple "Komenti", "Ŝati", "Kunhavigi", kaj la ligiloj por elŝuti kaj memorigi kalendaran okazon, kun ilia kalkulilo.',
+    'Icons instead of texts in the links under the contents' => 'Piktogramoj anstataŭ tekstoj en la ligiloj sub la enhavoj',
+    'Streams' => 'Fluoj',
 ];
