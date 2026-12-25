@@ -60,6 +60,7 @@
             #top-menu-nav {
                 position: fixed;
                 bottom: 0;
+                left: 0; // Not where the landmark around it stands in the top bar
                 height: calc(var(--hh-ct-top-bar-height) + var(--hh-mobile-app-safe-area-inset-bottom, env(safe-area-inset-bottom))); // for the web view space (safe area) on mobile devices
                 background-color: var(--hh-ct-bottom-menu-background-color);
                 width: auto;

@@ -14,7 +14,8 @@ b, strong {
     font-weight: var(--hh-ct-font-bold-weight);
 }
 
-.container {
+// Not the login, registration and password pages: the core gives them a narrow column, which the theme's layer would win over
+.container:where(:not(.container-login, .container-registration, .container-password)) {
     @include media-breakpoint-up(md) {
         width: 100%;
     }

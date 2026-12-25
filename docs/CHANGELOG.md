@@ -18,6 +18,7 @@ Changelog
 - Fix: Phones: the bottom menu buttons without text and the notifications follow the top bar height
 - Fix: Top bar: a click on the notification count opens the notifications, and a single digit is round
 - Fix: The Comment, Reaction and Share Between icons under the contents are vertically aligned
+- Fix: Space header: the lower part of the description's letters is no longer cut off
 - Fix: A data table inside a card no longer gets a thick frame (white in dark mode)
 - Fix: The dark overlay of the user and space hover cards (Popover VCard module) is shown again
 
